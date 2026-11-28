@@ -5,11 +5,39 @@
   <id>https://sjeap.github.io/web-feed/atom/feed-seekingalpha-notable-calls.xml</id>
   <link rel="alternate" href="https://seekingalpha.com/market-news/notable-calls"/>
   <link rel="self" type="application/atom+xml" href="https://sjeap.github.io/web-feed/atom/feed-seekingalpha-notable-calls.xml"/>
-  <updated>2026-11-28T10:53:12Z</updated>
+  <updated>2026-11-28T21:45:28Z</updated>
   <author>
     <name>Seeking Alpha – Notable Calls</name>
   </author>
   <generator uri="https://github.com/sjeap/web-feed">web-feed</generator>
+    <entry>
+      <title>AVLV Vs. VTV: I Like Active For Large-Cap Value</title>
+      <id>4972779</id>
+      <link rel="alternate" href="https://seekingalpha.com/article/4972779-avlv-vs-vtv-i-like-active-for-large-cap-value?source=feed_tag_etf_portfolio_strategy"/>
+      <updated>2026-11-28T21:45:28Z</updated>
+      <published>2026-11-28T21:45:28Z</published>
+    </entry>
+    <entry>
+      <title>Rumors Are That Targa Will Acquire Kinetik</title>
+      <id>4972778</id>
+      <link rel="alternate" href="https://seekingalpha.com/article/4972778-rumors-are-that-targa-will-acquire-kinetik?source=feed_tag_etf_portfolio_strategy"/>
+      <updated>2026-11-28T19:05:43Z</updated>
+      <published>2026-11-28T19:05:43Z</published>
+    </entry>
+    <entry>
+      <title>Investing For Children And Grandchildren: The 70/20/10 Portfolio That Outlasts Storms</title>
+      <id>4972518</id>
+      <link rel="alternate" href="https://seekingalpha.com/article/4972518-investing-for-children-and-grandchildren-the-702010-portfolio-that-outlasts-storms?source=feed_tag_etf_portfolio_strategy"/>
+      <updated>2026-11-28T13:30:00Z</updated>
+      <published>2026-11-28T13:30:00Z</published>
+    </entry>
+    <entry>
+      <title>SCHD: The Dividend Isn&apos;t Worth This Price</title>
+      <id>4972749</id>
+      <link rel="alternate" href="https://seekingalpha.com/article/4972749-schd-the-dividend-isnt-worth-this-price?source=feed_tag_etf_portfolio_strategy"/>
+      <updated>2026-11-28T13:30:00Z</updated>
+      <published>2026-11-28T13:30:00Z</published>
+    </entry>
     <entry>
       <title>ORR: Uncorrelated, Outperforming, Still A Buy</title>
       <id>4972752</id>
@@ -65,13 +93,6 @@
       <link rel="alternate" href="https://seekingalpha.com/article/4972685-tip-simple-effective-tips-etf-but-better-choices-out-there?source=feed_tag_etf_portfolio_strategy"/>
       <updated>2026-11-28T04:20:49Z</updated>
       <published>2026-11-28T04:20:49Z</published>
-    </entry>
-    <entry>
-      <title>UBS initiates coverage of OFG Bancorp at Sell, First BanCorp at Neutral</title>
-      <id>https://seekingalpha.com/news/4673179-ubs-initiates-coverage-of-ofg-bancorp-at-sell-first-bancorp-at-neutral#source=url_first_level%3Amarket-news%7Csection%3Anotable-calls%7Csection_asset%3Anews_title</id>
-      <link rel="alternate" href="https://seekingalpha.com/news/4673179-ubs-initiates-coverage-of-ofg-bancorp-at-sell-first-bancorp-at-neutral#source=url_first_level%3Amarket-news%7Csection%3Anotable-calls%7Csection_asset%3Anews_title"/>
-      <updated>2026-11-16T17:52:05Z</updated>
-      <published>2026-11-16T17:52:05Z</published>
     </entry>
     <entry>
       <title>Taiwan Semi&apos;s deal with power supplier provides long-term visibility for Arizona fab: BofA</title>
@@ -163,26 +184,5 @@
       <link rel="alternate" href="https://seekingalpha.com/article/4951551-joby-aviation-stock-revenue-growing-so-share-count?source=feed_symbol_JOBY"/>
       <updated>2026-10-02T11:30:23Z</updated>
       <published>2026-10-02T11:30:23Z</published>
-    </entry>
-    <entry>
-      <title>AAON, Inc.&apos;s Growth Makes 23x 2027 Earnings Look Reasonable</title>
-      <id>https://seekingalpha.com/Article:4945958</id>
-      <link rel="alternate" href="https://seekingalpha.com/article/4945958-aaon-stock-growth-makes-23x-2027-earnings-look-reasonable?source=feed_symbol_AAON"/>
-      <updated>2026-09-14T11:48:42Z</updated>
-      <published>2026-09-14T11:48:42Z</published>
-    </entry>
-    <entry>
-      <title>BICO Group AB GAAP EPS of -SEK 0.53, revenue of SEK 336.1M</title>
-      <id>https://seekingalpha.com/MarketCurrent:4634703</id>
-      <link rel="alternate" href="https://seekingalpha.com/symbol/CLLKF/news?source=feed_symbol_CLLKF#MarketCurrent:4634703"/>
-      <updated>2026-08-19T07:34:22Z</updated>
-      <published>2026-08-19T07:34:22Z</published>
-    </entry>
-    <entry>
-      <title>Enel appeal rejected by Brazil regulator in case that could lead to power concession loss</title>
-      <id>https://seekingalpha.com/MarketCurrent:4631634</id>
-      <link rel="alternate" href="https://seekingalpha.com/symbol/ENLAY/news?source=feed_symbol_ENLAY#MarketCurrent:4631634"/>
-      <updated>2026-08-12T15:49:35Z</updated>
-      <published>2026-08-12T15:49:35Z</published>
     </entry>
 </feed>
