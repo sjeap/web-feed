@@ -5,11 +5,29 @@
   <id>https://sjeap.github.io/web-feed/atom/feed-boersen-zeitung.xml</id>
   <link rel="alternate" href="https://www.boersen-zeitung.de/"/>
   <link rel="self" type="application/atom+xml" href="https://sjeap.github.io/web-feed/atom/feed-boersen-zeitung.xml"/>
-  <updated>2026-11-27T13:02:05Z</updated>
+  <updated>2026-11-29T12:25:36Z</updated>
   <author>
     <name>Börsen-Zeitung – Meinung &amp; Analyse</name>
   </author>
   <generator uri="https://github.com/sjeap/web-feed">web-feed</generator>
+    <entry>
+      <title>SAP und Co. wappnen sich für den iPhone-Moment</title>
+      <id>1b72db4b-7911-40d7-bb12-949b784d910a</id>
+      <link rel="alternate" href="https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/sap-und-co-wappnen-sich-fuer-den-iphone-moment"/>
+      <updated>2026-11-29T12:25:36Z</updated>
+      <published>2026-11-29T12:25:36Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/1b72db4b-7911-40d7-bb12-949b784d910a/thumbnails/2b2a74e3-b3b9-432b-a68d-bcb8c907c487-0-0-2560-1707.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
+      <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/1b72db4b-7911-40d7-bb12-949b784d910a/thumbnails/2b2a74e3-b3b9-432b-a68d-bcb8c907c487-0-0-2560-1707.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="SAP und Co. wappnen sich für den iPhone-Moment"/><p>SAP und Co. wappnen sich für den iPhone-Moment</p>]]></content>
+    </entry>
+    <entry>
+      <title>Lost in regulation</title>
+      <id>3612910f-0fd3-426c-8ee8-e6ff04295640</id>
+      <link rel="alternate" href="https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/lost-in-regulation"/>
+      <updated>2026-11-29T09:09:54Z</updated>
+      <published>2026-11-29T09:09:54Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/3612910f-0fd3-426c-8ee8-e6ff04295640/thumbnails/785a690a-73ac-499d-8abd-33bf73de01cd-0-0-2560-1708.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
+      <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/3612910f-0fd3-426c-8ee8-e6ff04295640/thumbnails/785a690a-73ac-499d-8abd-33bf73de01cd-0-0-2560-1708.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="Lost in regulation"/><p>Lost in regulation</p>]]></content>
+    </entry>
     <entry>
       <title>Die KI-Revolution frisst ihre Kinder</title>
       <id>9cab2ce4-1bb7-4c62-8412-a05d75cd3d4e</id>
@@ -153,23 +171,5 @@
       <published>2026-11-24T16:31:43Z</published>
       <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/90c515e4-56d5-47dc-bd50-752f1389fb4d/thumbnails/28f5e1e3-5b6f-4a7f-a0f9-3efac88a808c.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
       <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/90c515e4-56d5-47dc-bd50-752f1389fb4d/thumbnails/28f5e1e3-5b6f-4a7f-a0f9-3efac88a808c.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="Die UBS braucht ein neues Lied"/><p>Die UBS braucht ein neues Lied</p>]]></content>
-    </entry>
-    <entry>
-      <title>Wenn der Aufsichtsrat zur arbeitnehmerfreien Zone wird</title>
-      <id>c14512f0-bde3-4f02-8556-6c1c2415f393</id>
-      <link rel="alternate" href="https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/basf-agrar-ipo-wird-aktionaersfreundlich-durch-arbeitnehmerfreien-aufsichtsrat"/>
-      <updated>2026-11-24T15:20:51Z</updated>
-      <published>2026-11-24T15:20:51Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/c14512f0-bde3-4f02-8556-6c1c2415f393/thumbnails/b48be1e0-c99d-49ff-b640-f357e2bf8696-0-0-2560-1707.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
-      <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/c14512f0-bde3-4f02-8556-6c1c2415f393/thumbnails/b48be1e0-c99d-49ff-b640-f357e2bf8696-0-0-2560-1707.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="Wenn der Aufsichtsrat zur arbeitnehmerfreien Zone wird"/><p>Wenn der Aufsichtsrat zur arbeitnehmerfreien Zone wird</p>]]></content>
-    </entry>
-    <entry>
-      <title>Strategischer Fit mit Risiken</title>
-      <id>e00dc5d4-c563-4819-b022-71250b2b8e63</id>
-      <link rel="alternate" href="https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/strategischer-fit-mit-risiken"/>
-      <updated>2026-11-24T14:17:18Z</updated>
-      <published>2026-11-24T14:17:18Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/e00dc5d4-c563-4819-b022-71250b2b8e63/thumbnails/fdcbf254-e540-4714-a033-a480f481196f-0-0-2560-1707.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
-      <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/e00dc5d4-c563-4819-b022-71250b2b8e63/thumbnails/fdcbf254-e540-4714-a033-a480f481196f-0-0-2560-1707.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="Strategischer Fit mit Risiken"/><p>Strategischer Fit mit Risiken</p>]]></content>
     </entry>
 </feed>
