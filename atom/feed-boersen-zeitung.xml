@@ -5,11 +5,29 @@
   <id>https://sjeap.github.io/web-feed/atom/feed-boersen-zeitung.xml</id>
   <link rel="alternate" href="https://www.boersen-zeitung.de/"/>
   <link rel="self" type="application/atom+xml" href="https://sjeap.github.io/web-feed/atom/feed-boersen-zeitung.xml"/>
-  <updated>2026-11-29T12:25:36Z</updated>
+  <updated>2026-11-29T16:02:02Z</updated>
   <author>
     <name>Börsen-Zeitung – Meinung &amp; Analyse</name>
   </author>
   <generator uri="https://github.com/sjeap/web-feed">web-feed</generator>
+    <entry>
+      <title>„Last Christmas“ nach Quadratmetern</title>
+      <id>2b112170-bdca-440d-b919-2dea548ab6e9</id>
+      <link rel="alternate" href="https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/last-christmas-nach-quadratmetern"/>
+      <updated>2026-11-29T16:02:02Z</updated>
+      <published>2026-11-29T16:02:02Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/2b112170-bdca-440d-b919-2dea548ab6e9/thumbnails/13abd8b6-3ed8-480e-a638-1164d6cc703d-0-0-2560-1707.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
+      <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/2b112170-bdca-440d-b919-2dea548ab6e9/thumbnails/13abd8b6-3ed8-480e-a638-1164d6cc703d-0-0-2560-1707.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="„Last Christmas“ nach Quadratmetern"/><p>„Last Christmas“ nach Quadratmetern</p>]]></content>
+    </entry>
+    <entry>
+      <title>Aufschub, kein Freispruch</title>
+      <id>9b920ea9-21e8-439e-9ae1-76faa1dc1cfd</id>
+      <link rel="alternate" href="https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/aufschub-kein-freispruch"/>
+      <updated>2026-11-29T14:16:38Z</updated>
+      <published>2026-11-29T14:16:38Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/9b920ea9-21e8-439e-9ae1-76faa1dc1cfd/thumbnails/f6d40d3f-193b-4b1f-90e0-1ba86d52803f-0-0-2560-1707.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
+      <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/9b920ea9-21e8-439e-9ae1-76faa1dc1cfd/thumbnails/f6d40d3f-193b-4b1f-90e0-1ba86d52803f-0-0-2560-1707.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="Aufschub, kein Freispruch"/><p>Aufschub, kein Freispruch</p>]]></content>
+    </entry>
     <entry>
       <title>SAP und Co. wappnen sich für den iPhone-Moment</title>
       <id>1b72db4b-7911-40d7-bb12-949b784d910a</id>
@@ -162,14 +180,5 @@
       <published>2026-11-25T06:56:43Z</published>
       <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/5ad18586-7d77-4cc3-9c80-a94aa96c9f27/thumbnails/b9e956d6-8b5e-4d76-943e-cb8589fc3b66.png?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
       <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/5ad18586-7d77-4cc3-9c80-a94aa96c9f27/thumbnails/b9e956d6-8b5e-4d76-943e-cb8589fc3b66.png?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="Institutionelle Investoren versus Unicredit"/><p>Institutionelle Investoren versus Unicredit</p>]]></content>
-    </entry>
-    <entry>
-      <title>Die UBS braucht ein neues Lied</title>
-      <id>90c515e4-56d5-47dc-bd50-752f1389fb4d</id>
-      <link rel="alternate" href="https://www.boersen-zeitung.de/news/bz-all-rss/banken-finanzen/quo-vadis-ubs"/>
-      <updated>2026-11-24T16:31:43Z</updated>
-      <published>2026-11-24T16:31:43Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/90c515e4-56d5-47dc-bd50-752f1389fb4d/thumbnails/28f5e1e3-5b6f-4a7f-a0f9-3efac88a808c.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
-      <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/90c515e4-56d5-47dc-bd50-752f1389fb4d/thumbnails/28f5e1e3-5b6f-4a7f-a0f9-3efac88a808c.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="Die UBS braucht ein neues Lied"/><p>Die UBS braucht ein neues Lied</p>]]></content>
     </entry>
 </feed>
