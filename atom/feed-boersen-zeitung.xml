@@ -5,11 +5,29 @@
   <id>https://sjeap.github.io/web-feed/atom/feed-boersen-zeitung.xml</id>
   <link rel="alternate" href="https://www.boersen-zeitung.de/"/>
   <link rel="self" type="application/atom+xml" href="https://sjeap.github.io/web-feed/atom/feed-boersen-zeitung.xml"/>
-  <updated>2026-11-29T16:02:02Z</updated>
+  <updated>2026-11-30T13:12:30Z</updated>
   <author>
     <name>Börsen-Zeitung – Meinung &amp; Analyse</name>
   </author>
   <generator uri="https://github.com/sjeap/web-feed">web-feed</generator>
+    <entry>
+      <title>Totgesagte leben länger</title>
+      <id>af0e39cb-1793-4946-ab5e-d67b6aa2afda</id>
+      <link rel="alternate" href="https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/totgesagte-leben-laenger-3"/>
+      <updated>2026-11-30T13:12:30Z</updated>
+      <published>2026-11-30T13:12:30Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/af0e39cb-1793-4946-ab5e-d67b6aa2afda/thumbnails/50b7eea4-4ab8-4ade-9778-1417d984524b-18-14-2522-1891.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
+      <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/af0e39cb-1793-4946-ab5e-d67b6aa2afda/thumbnails/50b7eea4-4ab8-4ade-9778-1417d984524b-18-14-2522-1891.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="Totgesagte leben länger"/><p>Totgesagte leben länger</p>]]></content>
+    </entry>
+    <entry>
+      <title>Weil-Anwälte schlüpfen nach Liquidation bei Wettbewerbern unter</title>
+      <id>fe9204be-3dbf-424e-b5c3-9274abbe8149</id>
+      <link rel="alternate" href="https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/weil-anwaelte-schluepfen-nach-liquidation-bei-wettbewerbern-unter"/>
+      <updated>2026-11-30T09:56:10Z</updated>
+      <published>2026-11-30T09:56:10Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/fe9204be-3dbf-424e-b5c3-9274abbe8149/thumbnails/494ac92f-73ed-448a-8be7-80af81625808.jpeg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
+      <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/fe9204be-3dbf-424e-b5c3-9274abbe8149/thumbnails/494ac92f-73ed-448a-8be7-80af81625808.jpeg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="Weil-Anwälte schlüpfen nach Liquidation bei Wettbewerbern unter"/><p>Weil-Anwälte schlüpfen nach Liquidation bei Wettbewerbern unter</p>]]></content>
+    </entry>
     <entry>
       <title>„Last Christmas“ nach Quadratmetern</title>
       <id>2b112170-bdca-440d-b919-2dea548ab6e9</id>
@@ -153,32 +171,5 @@
       <published>2026-11-25T15:09:31Z</published>
       <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/2da2352c-faab-4607-b52b-945090be9035/thumbnails/3fdad037-dd08-420b-ac63-281b3fee73a3-0-0-2560-1707.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
       <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/2da2352c-faab-4607-b52b-945090be9035/thumbnails/3fdad037-dd08-420b-ac63-281b3fee73a3-0-0-2560-1707.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="Trump und seine zwielichtigen Meme-Coins"/><p>Trump und seine zwielichtigen Meme-Coins</p>]]></content>
-    </entry>
-    <entry>
-      <title>Staatlich alimentierter Aufschwung</title>
-      <id>9d50a0ee-ec90-45b4-ac99-55fa25db877e</id>
-      <link rel="alternate" href="https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/staatlich-alimentierter-aufschwung"/>
-      <updated>2026-11-25T12:45:09Z</updated>
-      <published>2026-11-25T12:45:09Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/9d50a0ee-ec90-45b4-ac99-55fa25db877e/thumbnails/c823d5e5-347a-47e6-a82b-bb2d68365b58-0-0-2560-1707.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
-      <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/9d50a0ee-ec90-45b4-ac99-55fa25db877e/thumbnails/c823d5e5-347a-47e6-a82b-bb2d68365b58-0-0-2560-1707.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="Staatlich alimentierter Aufschwung"/><p>Staatlich alimentierter Aufschwung</p>]]></content>
-    </entry>
-    <entry>
-      <title>Wenn das digitale Gedächtnis zum Einfallstor wird</title>
-      <id>e3dcd49f-ec3a-4368-a479-8c75d317a1d5</id>
-      <link rel="alternate" href="https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/einfallstor-digitales-gedaechtnis"/>
-      <updated>2026-11-25T10:47:20Z</updated>
-      <published>2026-11-25T10:47:20Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/e3dcd49f-ec3a-4368-a479-8c75d317a1d5/thumbnails/7e04f10a-561e-408b-8271-4285703bda40.png?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
-      <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/e3dcd49f-ec3a-4368-a479-8c75d317a1d5/thumbnails/7e04f10a-561e-408b-8271-4285703bda40.png?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="Wenn das digitale Gedächtnis zum Einfallstor wird"/><p>Wenn das digitale Gedächtnis zum Einfallstor wird</p>]]></content>
-    </entry>
-    <entry>
-      <title>Institutionelle Investoren versus Unicredit</title>
-      <id>5ad18586-7d77-4cc3-9c80-a94aa96c9f27</id>
-      <link rel="alternate" href="https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/institutionelle-investoren-erwaegen-klage-gegen-unicredit"/>
-      <updated>2026-11-25T06:56:43Z</updated>
-      <published>2026-11-25T06:56:43Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/5ad18586-7d77-4cc3-9c80-a94aa96c9f27/thumbnails/b9e956d6-8b5e-4d76-943e-cb8589fc3b66.png?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
-      <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/5ad18586-7d77-4cc3-9c80-a94aa96c9f27/thumbnails/b9e956d6-8b5e-4d76-943e-cb8589fc3b66.png?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="Institutionelle Investoren versus Unicredit"/><p>Institutionelle Investoren versus Unicredit</p>]]></content>
     </entry>
 </feed>
