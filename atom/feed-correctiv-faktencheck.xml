@@ -5,11 +5,20 @@
   <id>https://sjeap.github.io/web-feed/atom/feed-correctiv-faktencheck.xml</id>
   <link rel="alternate" href="https://correctiv.org/faktencheck/neueste-artikel/"/>
   <link rel="self" type="application/atom+xml" href="https://sjeap.github.io/web-feed/atom/feed-correctiv-faktencheck.xml"/>
-  <updated>2026-11-27T00:00:00Z</updated>
+  <updated>2026-11-30T00:00:00Z</updated>
   <author>
     <name>CORRECTIV – Neueste Faktenchecks</name>
   </author>
   <generator uri="https://github.com/sjeap/web-feed">web-feed</generator>
+    <entry>
+      <title>Anatomie eines Youtube-Scams: In einem Jahr reicher als der reichste Mann Deutschlands</title>
+      <id>https://correctiv.org/faktencheck/hintergrund/2026/11/30/betrug-in-youtube-kommentaren-netzwerk-susanne-denby/</id>
+      <link rel="alternate" href="https://correctiv.org/faktencheck/hintergrund/2026/11/30/betrug-in-youtube-kommentaren-netzwerk-susanne-denby/"/>
+      <updated>2026-11-30T00:00:00Z</updated>
+      <published>2026-11-30T00:00:00Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://correctiv.org/wp-content/uploads/2026/11/Youtbe-261130.png"/>
+      <content type="html"><![CDATA[<img src="https://correctiv.org/wp-content/uploads/2026/11/Youtbe-261130.png" alt="CORRECTIV.Faktencheck verfolgte die Spuren eines Anlagebetrugs, der in den Youtube-Kommentaren seine Anfänge nahm (Quelle: CORRECTIV.Studio)"/><p>Anatomie eines Youtube-Scams: In einem Jahr reicher als der reichste Mann Deutschlands</p>]]></content>
+    </entry>
     <entry>
       <title>Mann mit Hund ist kein Beweis, dass die Ukraine den Krieg inszeniert</title>
       <id>https://correctiv.org/faktencheck/2026/11/27/mann-mit-hund-ist-kein-beweis-dass-die-ukraine-den-krieg-inszeniert/</id>
@@ -216,15 +225,6 @@
       <published>2026-05-22T00:00:00Z</published>
       <link rel="enclosure" type="image/jpeg" href="https://correctiv.org/wp-content/uploads/2026/05/Donald-Trump-und-Xi-Jinping-USA-und-China_Daniel-Torok-White-House-Zuma-Press-Picture-Alliance-e1779447413370.jpg"/>
       <content type="html"><![CDATA[<img src="https://correctiv.org/wp-content/uploads/2026/05/Donald-Trump-und-Xi-Jinping-USA-und-China_Daniel-Torok-White-House-Zuma-Press-Picture-Alliance-e1779447413370.jpg" alt="Donald Trump und Xi Jinping stehen vor dem Himmelstempel in Peking (China) – eine Frau steht im Hintergrund"/><p>China und USA: Profile sammeln mit angeblichem Xi-Jinping-Zitat zu Trump Klicks</p>]]></content>
-    </entry>
-    <entry>
-      <title>Foto von Busfahrer ohne Maske hat keinen Bezug zu Hantavirus</title>
-      <id>https://correctiv.org/faktencheck/2026/05/22/foto-von-busfahrer-ohne-maske-hat-keinen-bezug-zu-hantavirus/</id>
-      <link rel="alternate" href="https://correctiv.org/faktencheck/2026/05/22/foto-von-busfahrer-ohne-maske-hat-keinen-bezug-zu-hantavirus/"/>
-      <updated>2026-05-22T00:00:00Z</updated>
-      <published>2026-05-22T00:00:00Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://correctiv.org/wp-content/uploads/2026/05/hantavirus-busfahrer-maske-schutzkleidung-2020-england-coronavirus-scaled-e1779439385140.jpeg"/>
-      <content type="html"><![CDATA[<img src="https://correctiv.org/wp-content/uploads/2026/05/hantavirus-busfahrer-maske-schutzkleidung-2020-england-coronavirus-scaled-e1779439385140.jpeg" alt="Nach dem Coronavirus-Ausbruch im Januar 2020 wurden Briten aus Wuhan, China, evakuiert und in diesem Konvoi von Reisebussen in ein Krankenhaus bei Liverpool gebracht (Symbolbild: Photoshot / Picture Alliance)"/><p>Foto von Busfahrer ohne Maske hat keinen Bezug zu Hantavirus</p>]]></content>
     </entry>
     <entry>
       <title>Parken beim Supermarkt: Keine deutschlandweite Gebühr geplant</title>
