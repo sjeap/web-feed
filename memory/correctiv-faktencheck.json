@@ -1,8 +1,11 @@
 {
   "version": 1,
-  "lastRunAt": "2026-11-30T15:56:45Z",
+  "lastRunAt": "2026-12-01T07:08:18Z",
   "lastFillAt": "2026-11-24T02:59:16Z",
   "items": [
+    {"id":"https://correctiv.org/faktencheck/2026/11/30/keine-neue-ueberweisungsgrenze-von-150-euro-ab-30-november/","title":"Keine neue Überweisungsgrenze von 150 Euro ab 30. November","date":"2026-11-30T00:00:00Z","shown":"2026-12-01T07:08:18Z"},
+    {"id":"https://correctiv.org/faktencheck/2026/11/30/nach-flugzeugabsturz-in-florida-gefaelschtes-bild-zeigt-groessere-schaeden/","title":"Nach Flugzeugabsturz in Florida: Gefälschtes Bild zeigt größere Schäden","date":"2026-11-30T00:00:00Z","shown":"2026-12-01T07:08:18Z"},
+    {"id":"https://correctiv.org/faktencheck/2026/11/30/rundfunkbeitrag-in-sachsen-anhalt-was-die-stellungnahme-von-bsw-und-afd-bedeutet/","title":"Rundfunkbeitrag in Sachsen-Anhalt: Was die Stellungnahme von BSW und AfD bedeutet","date":"2026-11-30T00:00:00Z","shown":"2026-12-01T07:08:18Z"},
     {"id":"https://correctiv.org/faktencheck/hintergrund/2026/11/30/betrug-in-youtube-kommentaren-netzwerk-susanne-denby/","title":"Anatomie eines Youtube-Scams: In einem Jahr reicher als der reichste Mann Deutschlands","date":"2026-11-30T00:00:00Z","shown":"2026-11-30T15:56:45Z"},
     {"id":"https://correctiv.org/faktencheck/2026/11/27/mann-mit-hund-ist-kein-beweis-dass-die-ukraine-den-krieg-inszeniert/","title":"Mann mit Hund ist kein Beweis, dass die Ukraine den Krieg inszeniert","date":"2026-11-27T00:00:00Z","shown":"2026-11-27T14:07:25Z"},
     {"id":"https://correctiv.org/faktencheck/2026/11/26/nein-dieter-nuhr-hat-bei-maischberger-keine-krypto-plattform-beworben/","title":"Nein, Dieter Nuhr hat bei „Maischberger“ keine Krypto-Plattform beworben","date":"2026-11-26T00:00:00Z","shown":"2026-11-27T00:42:30Z"},
