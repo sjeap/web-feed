@@ -5,11 +5,38 @@
   <id>https://sjeap.github.io/web-feed/atom/feed-boersen-zeitung.xml</id>
   <link rel="alternate" href="https://www.boersen-zeitung.de/"/>
   <link rel="self" type="application/atom+xml" href="https://sjeap.github.io/web-feed/atom/feed-boersen-zeitung.xml"/>
-  <updated>2026-11-30T13:12:30Z</updated>
+  <updated>2026-11-30T16:40:07Z</updated>
   <author>
     <name>Börsen-Zeitung – Meinung &amp; Analyse</name>
   </author>
   <generator uri="https://github.com/sjeap/web-feed">web-feed</generator>
+    <entry>
+      <title>VW und Mercedes droht eine unschöne Bescherung</title>
+      <id>fd51fb45-99ad-42cb-99ac-97e14f47a782</id>
+      <link rel="alternate" href="https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/vw-und-mercedes-droht-eine-unschoene-bescherung"/>
+      <updated>2026-11-30T16:40:07Z</updated>
+      <published>2026-11-30T16:40:07Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/fd51fb45-99ad-42cb-99ac-97e14f47a782/thumbnails/c199e386-64d0-445b-8b01-27605a549899-0-0-2560-1707.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
+      <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/fd51fb45-99ad-42cb-99ac-97e14f47a782/thumbnails/c199e386-64d0-445b-8b01-27605a549899-0-0-2560-1707.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="VW und Mercedes droht eine unschöne Bescherung"/><p>VW und Mercedes droht eine unschöne Bescherung</p>]]></content>
+    </entry>
+    <entry>
+      <title>Stecken Russen hinter dem Deutsche-Bank-Datenklau?</title>
+      <id>77ab37ef-5859-4065-a535-c86bf72f72ce</id>
+      <link rel="alternate" href="https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/stecken-russen-hinter-dem-deutsche-bank-datenklau"/>
+      <updated>2026-11-30T16:27:41Z</updated>
+      <published>2026-11-30T16:27:41Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/77ab37ef-5859-4065-a535-c86bf72f72ce/thumbnails/27dcefc1-3be7-492d-b8d2-3de715ed9bcf-25-17-2508-1672.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
+      <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/77ab37ef-5859-4065-a535-c86bf72f72ce/thumbnails/27dcefc1-3be7-492d-b8d2-3de715ed9bcf-25-17-2508-1672.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="Stecken Russen hinter dem Deutsche-Bank-Datenklau?"/><p>Stecken Russen hinter dem Deutsche-Bank-Datenklau?</p>]]></content>
+    </entry>
+    <entry>
+      <title>Merger von SpaceX und Tesla wäre ein fauler Deal zur Unzeit</title>
+      <id>2758f23b-59b3-4378-a5dd-2a275f22effc</id>
+      <link rel="alternate" href="https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/merger-von-spacex-und-tesla-waere-ein-fauler-deal-zur-unzeit"/>
+      <updated>2026-11-30T16:03:28Z</updated>
+      <published>2026-11-30T16:03:28Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/2758f23b-59b3-4378-a5dd-2a275f22effc/thumbnails/b62ba51e-6bc5-401c-949d-f7e57cd1eb2b-0-0-2560-1707.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
+      <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/2758f23b-59b3-4378-a5dd-2a275f22effc/thumbnails/b62ba51e-6bc5-401c-949d-f7e57cd1eb2b-0-0-2560-1707.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="Merger von SpaceX und Tesla wäre ein fauler Deal zur Unzeit"/><p>Merger von SpaceX und Tesla wäre ein fauler Deal zur Unzeit</p>]]></content>
+    </entry>
     <entry>
       <title>Totgesagte leben länger</title>
       <id>af0e39cb-1793-4946-ab5e-d67b6aa2afda</id>
