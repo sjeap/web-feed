@@ -5,11 +5,20 @@
   <id>https://sjeap.github.io/web-feed/atom/feed-correctiv-faktencheck.xml</id>
   <link rel="alternate" href="https://correctiv.org/faktencheck/neueste-artikel/"/>
   <link rel="self" type="application/atom+xml" href="https://sjeap.github.io/web-feed/atom/feed-correctiv-faktencheck.xml"/>
-  <updated>2026-11-30T00:00:00Z</updated>
+  <updated>2026-12-02T00:00:00Z</updated>
   <author>
     <name>CORRECTIV – Neueste Faktenchecks</name>
   </author>
   <generator uri="https://github.com/sjeap/web-feed">web-feed</generator>
+    <entry>
+      <title>Keine bundesweite Neuregelung zu Bußgeldern bei Fehlzeiten in der Schule</title>
+      <id>https://correctiv.org/faktencheck/2026/12/02/schulpflicht-keine-neue-regelung-zu-500-euro-bussgeld-pro-fehltag/</id>
+      <link rel="alternate" href="https://correctiv.org/faktencheck/2026/12/02/schulpflicht-keine-neue-regelung-zu-500-euro-bussgeld-pro-fehltag/"/>
+      <updated>2026-12-02T00:00:00Z</updated>
+      <published>2026-12-02T00:00:00Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://correctiv.org/wp-content/uploads/2026/12/555159281-scaled.jpg"/>
+      <content type="html"><![CDATA[<img src="https://correctiv.org/wp-content/uploads/2026/12/555159281-scaled.jpg" alt="Zu Fehlzeiten in Schulen kursieren Falschbehauptungen"/><p>Keine bundesweite Neuregelung zu Bußgeldern bei Fehlzeiten in der Schule</p>]]></content>
+    </entry>
     <entry>
       <title>Nach Flugzeugabsturz in Florida: Gefälschtes Bild zeigt größere Schäden</title>
       <id>https://correctiv.org/faktencheck/2026/11/30/nach-flugzeugabsturz-in-florida-gefaelschtes-bild-zeigt-groessere-schaeden/</id>
@@ -216,15 +225,6 @@
       <published>2026-05-29T00:00:00Z</published>
       <link rel="enclosure" type="image/jpeg" href="https://correctiv.org/wp-content/uploads/2026/05/mathepruefung-nrw-msa.jpg"/>
       <content type="html"><![CDATA[<img src="https://correctiv.org/wp-content/uploads/2026/05/mathepruefung-nrw-msa.jpg" alt="Leicht verkalkuliert: Beiträgen zu Matheprüfung aus NRW fehlt Kontext"/><p>Leicht verkalkuliert: Beiträgen zu Matheprüfung aus NRW fehlt Kontext</p>]]></content>
-    </entry>
-    <entry>
-      <title>Nein, es gibt keinen 3.500-Hektar-Solarpark bei Cottbus</title>
-      <id>https://correctiv.org/faktencheck/2026/05/28/cottbus-angeblichen-3500-hektar-solarpark-gibt-es-nicht/</id>
-      <link rel="alternate" href="https://correctiv.org/faktencheck/2026/05/28/cottbus-angeblichen-3500-hektar-solarpark-gibt-es-nicht/"/>
-      <updated>2026-05-28T00:00:00Z</updated>
-      <published>2026-05-28T00:00:00Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://correctiv.org/wp-content/uploads/2026/05/cottbus-solarpark-ostsee-e1779985631616.jpg"/>
-      <content type="html"><![CDATA[<img src="https://correctiv.org/wp-content/uploads/2026/05/cottbus-solarpark-ostsee-e1779985631616.jpg" alt="Nein, es gibt keinen 3.500-Hektar-Solarpark bei Cottbus"/><p>Nein, es gibt keinen 3.500-Hektar-Solarpark bei Cottbus</p>]]></content>
     </entry>
     <entry>
       <title>Parken beim Supermarkt: Keine deutschlandweite Gebühr geplant</title>
