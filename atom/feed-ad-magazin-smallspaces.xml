@@ -5,11 +5,20 @@
   <id>https://sjeap.github.io/web-feed/atom/feed-ad-magazin-smallspaces.xml</id>
   <link rel="alternate" href="https://www.ad-magazin.de/tag/smallspaces"/>
   <link rel="self" type="application/atom+xml" href="https://sjeap.github.io/web-feed/atom/feed-ad-magazin-smallspaces.xml"/>
-  <updated>2026-11-25T11:45:43Z</updated>
+  <updated>2026-12-02T15:27:34Z</updated>
   <author>
     <name>AD Magazin – Small Spaces</name>
   </author>
   <generator uri="https://github.com/sjeap/web-feed">web-feed</generator>
+    <entry>
+      <title>Clever geplant: So viel Platz schaffen smarte Raumtricks in dieser 26-Quadratmeter-Wohnung in Paris!</title>
+      <id>https://www.ad-magazin.de/artikel/clever-geplant-so-viel-platz-schafften-smarte-raumtricks-in-dieser-26-quadratmeter-wohnung-in-paris</id>
+      <link rel="alternate" href="https://www.ad-magazin.de/artikel/clever-geplant-so-viel-platz-schafften-smarte-raumtricks-in-dieser-26-quadratmeter-wohnung-in-paris"/>
+      <updated>2026-12-02T15:27:34Z</updated>
+      <published>2026-12-02T15:27:34Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://assets.ad-magazin.de/photos/6b06abeb6fa58320478ec49d/1:1/w_354%2Cc_limit/%25C2%25A9JUANJEREZ_ATELIER-PHILIBERT-CR-ROHAN-WEB-7303.jpg"/>
+      <content type="html"><![CDATA[<img src="https://assets.ad-magazin.de/photos/6b06abeb6fa58320478ec49d/1:1/w_354%2Cc_limit/%25C2%25A9JUANJEREZ_ATELIER-PHILIBERT-CR-ROHAN-WEB-7303.jpg" alt="Clever geplant: So viel Platz schaffen smarte Raumtricks in dieser 26-Quadratmeter-Wohnung in Paris!"/><p>Clever geplant: So viel Platz schaffen smarte Raumtricks in dieser 26-Quadratmeter-Wohnung in Paris!</p>]]></content>
+    </entry>
     <entry>
       <title>So smart strukturiert ein Würfel aus Messing diese 25-Quadratmeter-Wohnung in Warschau</title>
       <id>https://www.ad-magazin.de/artikel/so-smart-strukturiert-ein-wuerfel-aus-messing-diese-25-quadratmeter-wohnung-in-warschau</id>
@@ -171,14 +180,5 @@
       <published>2026-10-20T13:22:34Z</published>
       <link rel="enclosure" type="image/jpeg" href="https://assets.ad-magazin.de/photos/6ad5df8bad00578b27f71ae9/1:1/w_354%2Cc_limit/Bardo-021W.jpg"/>
       <content type="html"><![CDATA[<img src="https://assets.ad-magazin.de/photos/6ad5df8bad00578b27f71ae9/1:1/w_354%2Cc_limit/Bardo-021W.jpg" alt="Dieser raffinierte Wand-Trick macht aus 62 Quadratmetern in Madrid ein Zuhause mit großer Küche und Homeoffice"/><p>Dieser raffinierte Wand-Trick macht aus 62 Quadratmetern in Madrid ein Zuhause mit großer Küche und Homeoffice</p>]]></content>
-    </entry>
-    <entry>
-      <title>So erhielten 56 Quadratmeter in Madrid einen schummrig-schönen Look mit Skandi-Flair und japanischen Einflüssen</title>
-      <id>https://www.ad-magazin.de/artikel/so-erhielten-56-quadratmeter-in-madrid-einen-schummrig-schoenen-look-mit-japanischen-einfluessen</id>
-      <link rel="alternate" href="https://www.ad-magazin.de/artikel/so-erhielten-56-quadratmeter-in-madrid-einen-schummrig-schoenen-look-mit-japanischen-einfluessen"/>
-      <updated>2026-10-17T07:00:00Z</updated>
-      <published>2026-10-17T07:00:00Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://assets.ad-magazin.de/photos/6aba050c43f95e40f056aae5/1:1/w_354%2Cc_limit/03_Teleno_Salitre.jpg"/>
-      <content type="html"><![CDATA[<img src="https://assets.ad-magazin.de/photos/6aba050c43f95e40f056aae5/1:1/w_354%2Cc_limit/03_Teleno_Salitre.jpg" alt="So erhielten 56 Quadratmeter in Madrid einen schummrig-schönen Look mit Skandi-Flair und japanischen Einflüssen"/><p>So erhielten 56 Quadratmeter in Madrid einen schummrig-schönen Look mit Skandi-Flair und japanischen Einflüssen</p>]]></content>
     </entry>
 </feed>
