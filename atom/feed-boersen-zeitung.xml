@@ -5,11 +5,38 @@
   <id>https://sjeap.github.io/web-feed/atom/feed-boersen-zeitung.xml</id>
   <link rel="alternate" href="https://www.boersen-zeitung.de/"/>
   <link rel="self" type="application/atom+xml" href="https://sjeap.github.io/web-feed/atom/feed-boersen-zeitung.xml"/>
-  <updated>2026-12-03T19:14:10Z</updated>
+  <updated>2026-12-04T17:57:24Z</updated>
   <author>
     <name>Börsen-Zeitung – Meinung &amp; Analyse</name>
   </author>
   <generator uri="https://github.com/sjeap/web-feed">web-feed</generator>
+    <entry>
+      <title>Blinde Flecken in den Kreditbüchern</title>
+      <id>4464b84b-e678-47ae-8ef4-1da58b41faad</id>
+      <link rel="alternate" href="https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/blinde-flecken-in-den-kreditbuechern"/>
+      <updated>2026-12-04T17:57:24Z</updated>
+      <published>2026-12-04T17:57:24Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/4464b84b-e678-47ae-8ef4-1da58b41faad/thumbnails/db4f8983-6688-4949-aced-b85e3ddfe323.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
+      <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/4464b84b-e678-47ae-8ef4-1da58b41faad/thumbnails/db4f8983-6688-4949-aced-b85e3ddfe323.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="Blinde Flecken in den Kreditbüchern"/><p>Blinde Flecken in den Kreditbüchern</p>]]></content>
+    </entry>
+    <entry>
+      <title>Vor dem ökonomischen Infarkt?</title>
+      <id>2383c390-be0f-4e4c-939c-2d8e30a66418</id>
+      <link rel="alternate" href="https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/vor-dem-oekonomischen-infarkt"/>
+      <updated>2026-12-04T15:40:18Z</updated>
+      <published>2026-12-04T15:40:18Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/2383c390-be0f-4e4c-939c-2d8e30a66418/thumbnails/ab214efb-2805-4a5e-b034-5b6fa3378059.png?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
+      <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/2383c390-be0f-4e4c-939c-2d8e30a66418/thumbnails/ab214efb-2805-4a5e-b034-5b6fa3378059.png?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="Vor dem ökonomischen Infarkt?"/><p>Vor dem ökonomischen Infarkt?</p>]]></content>
+    </entry>
+    <entry>
+      <title>Fremder in einer fremden Welt: Der Kult des Elon Musk</title>
+      <id>48fc93f8-9d95-474c-8a02-ac7e15dd993f</id>
+      <link rel="alternate" href="https://www.boersen-zeitung.de/news/bz-all-rss/unternehmen-branchen/fremder-in-einer-fremden-welt-der-kult-des-elon-musk"/>
+      <updated>2026-12-04T14:43:32Z</updated>
+      <published>2026-12-04T14:43:32Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/48fc93f8-9d95-474c-8a02-ac7e15dd993f/thumbnails/1dcd61f9-6d2d-4b54-a18f-5e1ac7d47a6d-0-0-1602-989.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
+      <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/48fc93f8-9d95-474c-8a02-ac7e15dd993f/thumbnails/1dcd61f9-6d2d-4b54-a18f-5e1ac7d47a6d-0-0-1602-989.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="Fremder in einer fremden Welt: Der Kult des Elon Musk"/><p>Fremder in einer fremden Welt: Der Kult des Elon Musk</p>]]></content>
+    </entry>
     <entry>
       <title>Das armselige Schauspiel des Jensen Huang</title>
       <id>3cbc3696-c4dd-4dbe-b856-39412dfd3628</id>
@@ -162,41 +189,5 @@
       <published>2026-12-01T12:23:52Z</published>
       <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/aae9a7b3-5165-435a-bb11-60bb7c649bb2/thumbnails/3262dfdd-f1b6-43ca-a3b9-c63f2ef244b9-0-0-2560-1811.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
       <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/aae9a7b3-5165-435a-bb11-60bb7c649bb2/thumbnails/3262dfdd-f1b6-43ca-a3b9-c63f2ef244b9-0-0-2560-1811.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="Begründete Hoffnungen auf einen guten Abschluss"/><p>Begründete Hoffnungen auf einen guten Abschluss</p>]]></content>
-    </entry>
-    <entry>
-      <title>„Das Spektrum der KI-Profiteure weitet sich aus“</title>
-      <id>5e45197b-68e6-4b96-ab82-a2960ffe84b6</id>
-      <link rel="alternate" href="https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/das-spektrum-der-ki-profiteure-weitet-sich-aus"/>
-      <updated>2026-12-01T12:09:52Z</updated>
-      <published>2026-12-01T12:09:52Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/5e45197b-68e6-4b96-ab82-a2960ffe84b6/thumbnails/c8bcd434-13ea-477a-b3cf-1b29d67b3e07.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
-      <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/5e45197b-68e6-4b96-ab82-a2960ffe84b6/thumbnails/c8bcd434-13ea-477a-b3cf-1b29d67b3e07.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="„Das Spektrum der KI-Profiteure weitet sich aus“"/><p>„Das Spektrum der KI-Profiteure weitet sich aus“</p>]]></content>
-    </entry>
-    <entry>
-      <title>Beratung ist kein Nachteil</title>
-      <id>26e325f1-5c96-4c27-9f9a-f877937fbe56</id>
-      <link rel="alternate" href="https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/beratung-ist-kein-nachteil"/>
-      <updated>2026-12-01T10:48:08Z</updated>
-      <published>2026-12-01T10:48:08Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/26e325f1-5c96-4c27-9f9a-f877937fbe56/thumbnails/d4d620a3-49b4-4dd4-9fc3-ac456d84df8d-0-0-2560-1707.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
-      <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/26e325f1-5c96-4c27-9f9a-f877937fbe56/thumbnails/d4d620a3-49b4-4dd4-9fc3-ac456d84df8d-0-0-2560-1707.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="Beratung ist kein Nachteil"/><p>Beratung ist kein Nachteil</p>]]></content>
-    </entry>
-    <entry>
-      <title>Die Margenlücke der deutschen Autokonzerne</title>
-      <id>ee3f8364-3e74-49f3-b594-602bd4f9cb7b</id>
-      <link rel="alternate" href="https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/die-teure-wette-auf-die-stromer"/>
-      <updated>2026-12-01T10:31:15Z</updated>
-      <published>2026-12-01T10:31:15Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/ee3f8364-3e74-49f3-b594-602bd4f9cb7b/thumbnails/364680f3-ce73-41d1-b52a-33d43a029c9f-0-0-2523-1833.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
-      <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/ee3f8364-3e74-49f3-b594-602bd4f9cb7b/thumbnails/364680f3-ce73-41d1-b52a-33d43a029c9f-0-0-2523-1833.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="Die Margenlücke der deutschen Autokonzerne"/><p>Die Margenlücke der deutschen Autokonzerne</p>]]></content>
-    </entry>
-    <entry>
-      <title>Labubu-Blase – Ein Plüschmonster narrt die Wall-Street-Profis</title>
-      <id>952b98c8-81df-40f3-a4a3-ed0f9a6a0ece</id>
-      <link rel="alternate" href="https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/labubu-blase-ein-plueschmonster-narrt-die-wall-street-profis"/>
-      <updated>2026-12-01T09:18:26Z</updated>
-      <published>2026-12-01T09:18:26Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/952b98c8-81df-40f3-a4a3-ed0f9a6a0ece/thumbnails/20b19507-36c1-4244-ba33-bed117fc7457-0-0-2560-1707.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
-      <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/952b98c8-81df-40f3-a4a3-ed0f9a6a0ece/thumbnails/20b19507-36c1-4244-ba33-bed117fc7457-0-0-2560-1707.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="Labubu-Blase – Ein Plüschmonster narrt die Wall-Street-Profis"/><p>Labubu-Blase – Ein Plüschmonster narrt die Wall-Street-Profis</p>]]></content>
     </entry>
 </feed>
