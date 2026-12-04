@@ -5,11 +5,20 @@
   <id>https://sjeap.github.io/web-feed/atom/feed-ad-magazin-smallspaces.xml</id>
   <link rel="alternate" href="https://www.ad-magazin.de/tag/smallspaces"/>
   <link rel="self" type="application/atom+xml" href="https://sjeap.github.io/web-feed/atom/feed-ad-magazin-smallspaces.xml"/>
-  <updated>2026-12-02T15:27:34Z</updated>
+  <updated>2026-12-04T06:00:00Z</updated>
   <author>
     <name>AD Magazin – Small Spaces</name>
   </author>
   <generator uri="https://github.com/sjeap/web-feed">web-feed</generator>
+    <entry>
+      <title>15 Quadratmeter ohne Abstriche, sondern mit Wow-Effekt: Diese Mini-Wohnung zeigt, wie das stilvoll gelingt</title>
+      <id>https://www.ad-magazin.de/artikel/dieses-mikro-appartement-in-paris-zeigt-wie-funktional-man-auf-nur-15-quadratmetern-wohnen-kann</id>
+      <link rel="alternate" href="https://www.ad-magazin.de/artikel/dieses-mikro-appartement-in-paris-zeigt-wie-funktional-man-auf-nur-15-quadratmetern-wohnen-kann"/>
+      <updated>2026-12-04T06:00:00Z</updated>
+      <published>2026-12-04T06:00:00Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://assets.ad-magazin.de/photos/6b0804242e70b61ba3ee9f75/1:1/w_354%2Cc_limit/OK_Voirin_Dauphine_16.jpg"/>
+      <content type="html"><![CDATA[<img src="https://assets.ad-magazin.de/photos/6b0804242e70b61ba3ee9f75/1:1/w_354%2Cc_limit/OK_Voirin_Dauphine_16.jpg" alt="15 Quadratmeter ohne Abstriche, sondern mit Wow-Effekt: Diese Mini-Wohnung zeigt, wie das stilvoll gelingt"/><p>15 Quadratmeter ohne Abstriche, sondern mit Wow-Effekt: Diese Mini-Wohnung zeigt, wie das stilvoll gelingt</p>]]></content>
+    </entry>
     <entry>
       <title>Clever geplant: So viel Platz schaffen smarte Raumtricks in dieser 26-Quadratmeter-Wohnung in Paris!</title>
       <id>https://www.ad-magazin.de/artikel/clever-geplant-so-viel-platz-schafften-smarte-raumtricks-in-dieser-26-quadratmeter-wohnung-in-paris</id>
@@ -171,14 +180,5 @@
       <published>2026-10-27T16:52:30Z</published>
       <link rel="enclosure" type="image/jpeg" href="https://assets.ad-magazin.de/photos/6aa909aa93e8a9a70ab3b573/1:1/w_354%2Cc_limit/buttes-chaumont-51.jpg"/>
       <content type="html"><![CDATA[<img src="https://assets.ad-magazin.de/photos/6aa909aa93e8a9a70ab3b573/1:1/w_354%2Cc_limit/buttes-chaumont-51.jpg" alt="Smarter Raumtrick und viel Holz: Auf 47 Quadratmetern schuf sich eine Architektin ihr Zuhause in Paris mit Ausblick"/><p>Smarter Raumtrick und viel Holz: Auf 47 Quadratmetern schuf sich eine Architektin ihr Zuhause in Paris mit Ausblick</p>]]></content>
-    </entry>
-    <entry>
-      <title>Dieser raffinierte Wand-Trick macht aus 62 Quadratmetern in Madrid ein Zuhause mit großer Küche und Homeoffice</title>
-      <id>https://www.ad-magazin.de/artikel/eine-wand-wird-zum-bad-wie-eine-gruene-raumbox-diese-62-quadratmeter-wohnung-in-madrid-verwandelte</id>
-      <link rel="alternate" href="https://www.ad-magazin.de/artikel/eine-wand-wird-zum-bad-wie-eine-gruene-raumbox-diese-62-quadratmeter-wohnung-in-madrid-verwandelte"/>
-      <updated>2026-10-20T13:22:34Z</updated>
-      <published>2026-10-20T13:22:34Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://assets.ad-magazin.de/photos/6ad5df8bad00578b27f71ae9/1:1/w_354%2Cc_limit/Bardo-021W.jpg"/>
-      <content type="html"><![CDATA[<img src="https://assets.ad-magazin.de/photos/6ad5df8bad00578b27f71ae9/1:1/w_354%2Cc_limit/Bardo-021W.jpg" alt="Dieser raffinierte Wand-Trick macht aus 62 Quadratmetern in Madrid ein Zuhause mit großer Küche und Homeoffice"/><p>Dieser raffinierte Wand-Trick macht aus 62 Quadratmetern in Madrid ein Zuhause mit großer Küche und Homeoffice</p>]]></content>
     </entry>
 </feed>
