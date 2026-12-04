@@ -5,54 +5,54 @@
   <id>https://sjeap.github.io/web-feed/atom/feed-tagesschau-topthemen.xml</id>
   <link rel="alternate" href="https://www.tagesschau.de/"/>
   <link rel="self" type="application/atom+xml" href="https://sjeap.github.io/web-feed/atom/feed-tagesschau-topthemen.xml"/>
-  <updated>2026-12-03T18:20:46Z</updated>
+  <updated>2026-12-04T13:55:36Z</updated>
   <author>
     <name>tagesschau – Die wichtigsten Nachrichten</name>
   </author>
   <generator uri="https://github.com/sjeap/web-feed">web-feed</generator>
     <entry>
-      <title>ARD-DeutschlandTrend: Viele befürchten, im Alter nicht gut abgesichert zu sein</title>
-      <id>https://www.tagesschau.de/inland/deutschlandtrend/deutschlandtrend-dezember-104.html</id>
-      <link rel="alternate" href="https://www.tagesschau.de/inland/deutschlandtrend/deutschlandtrend-dezember-104.html"/>
-      <updated>2026-12-03T18:20:46Z</updated>
-      <published>2026-12-03T18:20:46Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/cc3708c1-f48c-43a9-ad65-499b2ce07d74/AAABmamZfiU/AAABnSSvrFg/16x9-big/deutschlandtrend-3337.jpg?width=1280"/>
-      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/cc3708c1-f48c-43a9-ad65-499b2ce07d74/AAABmamZfiU/AAABnSSvrFg/16x9-big/deutschlandtrend-3337.jpg?width=1280" alt="ARD-DeutschlandTrend: Viele befürchten, im Alter nicht gut abgesichert zu sein"/><p>ARD-DeutschlandTrend: Viele befürchten, im Alter nicht gut abgesichert zu sein</p>]]></content>
+      <title>Koalition einigt sich auf Änderungen an Pflegereform</title>
+      <id>https://www.tagesschau.de/inland/innenpolitik/koalition-aenderungen-pflegereform-100.html</id>
+      <link rel="alternate" href="https://www.tagesschau.de/inland/innenpolitik/koalition-aenderungen-pflegereform-100.html"/>
+      <updated>2026-12-04T13:55:36Z</updated>
+      <published>2026-12-04T13:55:36Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/82ac5e3f-5053-4d08-b912-445e86ca3fcd/AAABokC1Prk/AAABnSSvrFg/16x9-big/pflege-798.jpg?width=1280"/>
+      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/82ac5e3f-5053-4d08-b912-445e86ca3fcd/AAABokC1Prk/AAABnSSvrFg/16x9-big/pflege-798.jpg?width=1280" alt="Koalition einigt sich auf Änderungen an Pflegereform"/><p>Koalition einigt sich auf Änderungen an Pflegereform</p>]]></content>
+    </entry>
+    <entry>
+      <title>Facharzttermin in sieben Tagen - was ist geplant?</title>
+      <id>https://www.tagesschau.de/inland/innenpolitik/facharzttermine-garantie-plaene-linnemann-100.html</id>
+      <link rel="alternate" href="https://www.tagesschau.de/inland/innenpolitik/facharzttermine-garantie-plaene-linnemann-100.html"/>
+      <updated>2026-12-04T13:55:36Z</updated>
+      <published>2026-12-04T13:55:36Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/4b1d4b2d-0983-4595-8dd3-6876adf2a962/AAABnCPtFWc/AAABnSSvrFg/16x9-big/querschnittsbild-prostata-100.jpg?width=1280"/>
+      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/4b1d4b2d-0983-4595-8dd3-6876adf2a962/AAABnCPtFWc/AAABnSSvrFg/16x9-big/querschnittsbild-prostata-100.jpg?width=1280" alt="Facharzttermin in sieben Tagen - was ist geplant?"/><p>Facharzttermin in sieben Tagen - was ist geplant?</p>]]></content>
+    </entry>
+    <entry>
+      <title>Fünf Tote bei Unfall und Feuer auf Gelände von russischer Atomanlage</title>
+      <id>https://www.tagesschau.de/ausland/europa/zwischenfall-russland-atomanlage-100.html</id>
+      <link rel="alternate" href="https://www.tagesschau.de/ausland/europa/zwischenfall-russland-atomanlage-100.html"/>
+      <updated>2026-12-04T13:55:36Z</updated>
+      <published>2026-12-04T13:55:36Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/849054c7-acb5-48e7-9c93-f9ed7c543bba/AAABokB0IEI/AAABnSSvrFg/16x9-big/russland-nischni-nowgorod-sarow-100.jpg?width=1280"/>
+      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/849054c7-acb5-48e7-9c93-f9ed7c543bba/AAABokB0IEI/AAABnSSvrFg/16x9-big/russland-nischni-nowgorod-sarow-100.jpg?width=1280" alt="Fünf Tote bei Unfall und Feuer auf Gelände von russischer Atomanlage"/><p>Fünf Tote bei Unfall und Feuer auf Gelände von russischer Atomanlage</p>]]></content>
+    </entry>
+    <entry>
+      <title>Beginn des Parteitags: Die Grünen wollen raus aus der Nische</title>
+      <id>https://www.tagesschau.de/inland/innenpolitik/gruene-parteitag-banaszak-brantner-100.html</id>
+      <link rel="alternate" href="https://www.tagesschau.de/inland/innenpolitik/gruene-parteitag-banaszak-brantner-100.html"/>
+      <updated>2026-12-04T13:55:36Z</updated>
+      <published>2026-12-04T13:55:36Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/df71a6e4-46b5-4d43-a415-49a870388d43/AAABokDLQ8Y/AAABnSSvrFg/16x9-big/brantner-banaszak-106.jpg?width=1280"/>
+      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/df71a6e4-46b5-4d43-a415-49a870388d43/AAABokDLQ8Y/AAABnSSvrFg/16x9-big/brantner-banaszak-106.jpg?width=1280" alt="Beginn des Parteitags: Die Grünen wollen raus aus der Nische"/><p>Beginn des Parteitags: Die Grünen wollen raus aus der Nische</p>]]></content>
     </entry>
     <entry>
       <title>Sachsen-Anhalt: SPD und Grüne wollen Grimm-Benne als Ministerpräsidentin</title>
       <id>https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-wahl-ministerpraesidenten-100.html</id>
       <link rel="alternate" href="https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-wahl-ministerpraesidenten-100.html"/>
-      <updated>2026-12-03T18:20:46Z</updated>
-      <published>2026-12-03T18:20:46Z</published>
+      <updated>2026-12-04T13:55:36Z</updated>
+      <published>2026-12-04T13:55:36Z</published>
       <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/cd013d9a-98fc-4229-902f-39e9d91c5f70/AAABojytSas/AAABnSSvrFg/16x9-big/grimm-benne-136.jpg?width=1280"/>
       <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/cd013d9a-98fc-4229-902f-39e9d91c5f70/AAABojytSas/AAABnSSvrFg/16x9-big/grimm-benne-136.jpg?width=1280" alt="Sachsen-Anhalt: SPD und Grüne wollen Grimm-Benne als Ministerpräsidentin"/><p>Sachsen-Anhalt: SPD und Grüne wollen Grimm-Benne als Ministerpräsidentin</p>]]></content>
-    </entry>
-    <entry>
-      <title>Im November mehr reine E-Autos als Hybride verkauft</title>
-      <id>https://www.tagesschau.de/wirtschaft/verbraucher/kba-neuzulassungen-boom-e-autos-deutschland-100.html</id>
-      <link rel="alternate" href="https://www.tagesschau.de/wirtschaft/verbraucher/kba-neuzulassungen-boom-e-autos-deutschland-100.html"/>
-      <updated>2026-12-03T18:20:46Z</updated>
-      <published>2026-12-03T18:20:46Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/b2035dfc-093f-4d93-a839-5fc90bdaf459/AAABocT3EzY/AAABnSSvrFg/16x9-big/e-auto-258.jpg?width=1280"/>
-      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/b2035dfc-093f-4d93-a839-5fc90bdaf459/AAABocT3EzY/AAABnSSvrFg/16x9-big/e-auto-258.jpg?width=1280" alt="Im November mehr reine E-Autos als Hybride verkauft"/><p>Im November mehr reine E-Autos als Hybride verkauft</p>]]></content>
-    </entry>
-    <entry>
-      <title>Nach Angriff in Kiew: Bundesregierung bestellt russischen Botschafter ein</title>
-      <id>https://www.tagesschau.de/ausland/europa/angriff-deutsche-botschaft-kiew-100.html</id>
-      <link rel="alternate" href="https://www.tagesschau.de/ausland/europa/angriff-deutsche-botschaft-kiew-100.html"/>
-      <updated>2026-12-03T18:20:46Z</updated>
-      <published>2026-12-03T18:20:46Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/da710453-c337-40ac-820e-a44863497995/AAABojtAZsc/AAABnSSvrFg/16x9-big/kiew-deutsche-botschaft-explosion-100.jpg?width=1280"/>
-      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/da710453-c337-40ac-820e-a44863497995/AAABojtAZsc/AAABnSSvrFg/16x9-big/kiew-deutsche-botschaft-explosion-100.jpg?width=1280" alt="Nach Angriff in Kiew: Bundesregierung bestellt russischen Botschafter ein"/><p>Nach Angriff in Kiew: Bundesregierung bestellt russischen Botschafter ein</p>]]></content>
-    </entry>
-    <entry>
-      <title>EU droht Meta mit Milliardenstrafe wegen betrügerischer Werbeanzeigen</title>
-      <id>https://www.tagesschau.de/wirtschaft/digitales/eu-strafandrohung-meta-100.html</id>
-      <link rel="alternate" href="https://www.tagesschau.de/wirtschaft/digitales/eu-strafandrohung-meta-100.html"/>
-      <updated>2026-12-03T18:20:46Z</updated>
-      <published>2026-12-03T18:20:46Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/22c846b6-a8bf-4c8e-850f-a615e18b328b/AAABojuzN6U/AAABnSSvrFg/16x9-big/meta-logo-104.jpg?width=1280"/>
-      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/22c846b6-a8bf-4c8e-850f-a615e18b328b/AAABojuzN6U/AAABnSSvrFg/16x9-big/meta-logo-104.jpg?width=1280" alt="EU droht Meta mit Milliardenstrafe wegen betrügerischer Werbeanzeigen"/><p>EU droht Meta mit Milliardenstrafe wegen betrügerischer Werbeanzeigen</p>]]></content>
     </entry>
 </feed>
