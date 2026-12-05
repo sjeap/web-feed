@@ -5,18 +5,16 @@
   <id>https://sjeap.github.io/web-feed/atom/feed-sharedeals.xml</id>
   <link rel="alternate" href="https://www.sharedeals.de/"/>
   <link rel="self" type="application/atom+xml" href="https://sjeap.github.io/web-feed/atom/feed-sharedeals.xml"/>
-  <updated>2026-12-04T12:27:36Z</updated>
+  <updated>2026-12-02T11:02:35Z</updated>
   <author>
     <name>sharedeals.de – Meistgelesen &amp; Erfolgsstorys</name>
   </author>
   <generator uri="https://github.com/sjeap/web-feed">web-feed</generator>
     <entry>
-      <title>No Brainer Club liefert weiter: 3x schnelle Tradinggewinne von bis zu +50%</title>
-      <id>https://www.sharedeals.de/no-brainer-club-liefert-weiter-3x-schnelle-tradinggewinne-von-bis-zu-50/</id>
-      <link rel="alternate" href="https://www.sharedeals.de/no-brainer-club-liefert-weiter-3x-schnelle-tradinggewinne-von-bis-zu-50/"/>
-      <updated>2026-12-04T12:27:36Z</updated>
-      <published>2026-12-04T12:27:36Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://www.sharedeals.de/wp-content/uploads/2026/12/lucky_trader-540x350.jpg"/>
-      <content type="html"><![CDATA[<img src="https://www.sharedeals.de/wp-content/uploads/2026/12/lucky_trader-540x350.jpg" alt="Drei Trader präsentieren Kursdiagramme mit steigenden Linien."/><p>No Brainer Club liefert weiter: 3x schnelle Tradinggewinne von bis zu +50%</p>]]></content>
+      <title>Commerzbank-Aktie: 4,78 € unter dem UniCredit-Tauschwert – zu spät für Anleger?</title>
+      <id>https://www.sharedeals.de/commerzbank-aktie-478-e-unter-dem-unicredit-tauschwert-zu-spaet-fuer-anleger/</id>
+      <link rel="alternate" href="https://www.sharedeals.de/commerzbank-aktie-478-e-unter-dem-unicredit-tauschwert-zu-spaet-fuer-anleger/"/>
+      <updated>2026-12-02T11:02:35Z</updated>
+      <published>2026-12-02T11:02:35Z</published>
     </entry>
 </feed>
