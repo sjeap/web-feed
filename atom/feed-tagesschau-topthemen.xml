@@ -5,50 +5,54 @@
   <id>https://sjeap.github.io/web-feed/atom/feed-tagesschau-topthemen.xml</id>
   <link rel="alternate" href="https://www.tagesschau.de/"/>
   <link rel="self" type="application/atom+xml" href="https://sjeap.github.io/web-feed/atom/feed-tagesschau-topthemen.xml"/>
-  <updated>2026-12-05T13:36:40Z</updated>
+  <updated>2026-12-05T22:44:48Z</updated>
   <author>
     <name>tagesschau – Die wichtigsten Nachrichten</name>
   </author>
   <generator uri="https://github.com/sjeap/web-feed">web-feed</generator>
     <entry>
+      <title>Erste Militärhinrichtung in den USA seit 65 Jahren vollzogen</title>
+      <id>https://www.tagesschau.de/eilmeldung/hinrichtung-militaer-usa-100.html</id>
+      <link rel="alternate" href="https://www.tagesschau.de/eilmeldung/hinrichtung-militaer-usa-100.html"/>
+      <updated>2026-12-05T22:44:48Z</updated>
+      <published>2026-12-05T22:44:48Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/d69d1ea4-83ee-402d-af9f-e5d4bd41f69e/AAABojoGxQE/AAABnSSvrFg/16x9-big/fort-hood-100.jpg?width=1280"/>
+      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/d69d1ea4-83ee-402d-af9f-e5d4bd41f69e/AAABojoGxQE/AAABnSSvrFg/16x9-big/fort-hood-100.jpg?width=1280" alt="Erste Militärhinrichtung in den USA seit 65 Jahren vollzogen"/><p>Erste Militärhinrichtung in den USA seit 65 Jahren vollzogen</p>]]></content>
+    </entry>
+    <entry>
+      <title>Grünen-Vorsitzende Brantner und Banaszak wiedergewählt</title>
+      <id>https://www.tagesschau.de/eilmeldung/gruene-vorsitzende-banaszak-brantner-100.html</id>
+      <link rel="alternate" href="https://www.tagesschau.de/eilmeldung/gruene-vorsitzende-banaszak-brantner-100.html"/>
+      <updated>2026-12-05T22:44:48Z</updated>
+      <published>2026-12-05T22:44:48Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/9124b045-d584-443a-993c-0328b7f10496/AAABokePosw/AAABnSSvrFg/16x9-big/brantner-banaszak-110.jpg?width=1280"/>
+      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/9124b045-d584-443a-993c-0328b7f10496/AAABokePosw/AAABnSSvrFg/16x9-big/brantner-banaszak-110.jpg?width=1280" alt="Grünen-Vorsitzende Brantner und Banaszak wiedergewählt"/><p>Grünen-Vorsitzende Brantner und Banaszak wiedergewählt</p>]]></content>
+    </entry>
+    <entry>
+      <title>Mercedes-Benz will alle deutschen Werke erhalten</title>
+      <id>https://www.tagesschau.de/wirtschaft/unternehmen/mercedes-benz-werke-100.html</id>
+      <link rel="alternate" href="https://www.tagesschau.de/wirtschaft/unternehmen/mercedes-benz-werke-100.html"/>
+      <updated>2026-12-05T22:44:48Z</updated>
+      <published>2026-12-05T22:44:48Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/54a01eb4-b336-4d73-8b88-51df854cc8b9/AAABoK5E5BE/AAABnSSvrFg/16x9-big/mercedes-230.jpg?width=1280"/>
+      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/54a01eb4-b336-4d73-8b88-51df854cc8b9/AAABoK5E5BE/AAABnSSvrFg/16x9-big/mercedes-230.jpg?width=1280" alt="Mercedes-Benz will alle deutschen Werke erhalten"/><p>Mercedes-Benz will alle deutschen Werke erhalten</p>]]></content>
+    </entry>
+    <entry>
+      <title>Sachsen-Anhalt: Sepp Müller neuer CDU-Landeschef</title>
+      <id>https://www.tagesschau.de/inland/innenpolitik/cdu-sachsen-anhalt-vorsitz-mueller-100.html</id>
+      <link rel="alternate" href="https://www.tagesschau.de/inland/innenpolitik/cdu-sachsen-anhalt-vorsitz-mueller-100.html"/>
+      <updated>2026-12-05T22:44:48Z</updated>
+      <published>2026-12-05T22:44:48Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/5129803c-ff6c-4688-8e3b-819fa352ddfa/AAABokZjuWc/AAABnSSvrFg/16x9-big/mueller-576.jpg?width=1280"/>
+      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/5129803c-ff6c-4688-8e3b-819fa352ddfa/AAABokZjuWc/AAABnSSvrFg/16x9-big/mueller-576.jpg?width=1280" alt="Sachsen-Anhalt: Sepp Müller neuer CDU-Landeschef"/><p>Sachsen-Anhalt: Sepp Müller neuer CDU-Landeschef</p>]]></content>
+    </entry>
+    <entry>
       <title>US-Kampfflugzeug bei Straße von Hormus abgestürzt</title>
       <id>https://www.tagesschau.de/ausland/asien/us-kampfflugzeug-hormus-100.html</id>
       <link rel="alternate" href="https://www.tagesschau.de/ausland/asien/us-kampfflugzeug-hormus-100.html"/>
-      <updated>2026-12-05T13:36:40Z</updated>
-      <published>2026-12-05T13:36:40Z</published>
+      <updated>2026-12-05T22:44:48Z</updated>
+      <published>2026-12-05T22:44:48Z</published>
       <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/12001675-4261-4a81-9d26-9a94e8e478b8/AAABnmIoK6o/AAABnSSvrFg/16x9-big/strasse-von-hormus-satellitenfoto-102.jpg?width=1280"/>
       <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/12001675-4261-4a81-9d26-9a94e8e478b8/AAABnmIoK6o/AAABnSSvrFg/16x9-big/strasse-von-hormus-satellitenfoto-102.jpg?width=1280" alt="US-Kampfflugzeug bei Straße von Hormus abgestürzt"/><p>US-Kampfflugzeug bei Straße von Hormus abgestürzt</p>]]></content>
-    </entry>
-    <entry>
-      <title>Bundesparteitag: Grüne wählen Parteivorsitz neu</title>
-      <id>https://www.tagesschau.de/inland/innenpolitik/gruene-parteivorsitz-wahl-100.html</id>
-      <link rel="alternate" href="https://www.tagesschau.de/inland/innenpolitik/gruene-parteivorsitz-wahl-100.html"/>
-      <updated>2026-12-05T13:36:40Z</updated>
-      <published>2026-12-05T13:36:40Z</published>
-    </entry>
-    <entry>
-      <title>Klingbeil erhöht bei der Einkommensteuerreform den Druck</title>
-      <id>https://www.tagesschau.de/inland/innenpolitik/klingbeil-einkommensteuerreform-100.html</id>
-      <link rel="alternate" href="https://www.tagesschau.de/inland/innenpolitik/klingbeil-einkommensteuerreform-100.html"/>
-      <updated>2026-12-05T13:36:40Z</updated>
-      <published>2026-12-05T13:36:40Z</published>
-    </entry>
-    <entry>
-      <title>UN-Botschafter Waltz wird Trumps neuer Pressesprecher</title>
-      <id>https://www.tagesschau.de/ausland/amerika/trump-neuer-pressesprecher-100.html</id>
-      <link rel="alternate" href="https://www.tagesschau.de/ausland/amerika/trump-neuer-pressesprecher-100.html"/>
-      <updated>2026-12-05T13:36:40Z</updated>
-      <published>2026-12-05T13:36:40Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/6317d85d-77b2-4d57-91f0-b6d08f6d3813/AAABokTQ6L0/AAABnSSvrFg/16x9-big/mike-waltz-118.jpg?width=1280"/>
-      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/6317d85d-77b2-4d57-91f0-b6d08f6d3813/AAABokTQ6L0/AAABnSSvrFg/16x9-big/mike-waltz-118.jpg?width=1280" alt="UN-Botschafter Waltz wird Trumps neuer Pressesprecher"/><p>UN-Botschafter Waltz wird Trumps neuer Pressesprecher</p>]]></content>
-    </entry>
-    <entry>
-      <title>USA: Trumps Ex-Sicherheitsberater Bolton muss 6 Monate in Haft</title>
-      <id>https://www.tagesschau.de/ausland/amerika/usa-trump-sicherheitsberater-bolton-haft-100.html</id>
-      <link rel="alternate" href="https://www.tagesschau.de/ausland/amerika/usa-trump-sicherheitsberater-bolton-haft-100.html"/>
-      <updated>2026-12-05T13:36:40Z</updated>
-      <published>2026-12-05T13:36:40Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/52e02063-1788-4548-a4aa-c08e28e5995f/AAABokJbXoY/AAABnSSvrFg/16x9-big/bolton-154.jpg?width=1280"/>
-      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/52e02063-1788-4548-a4aa-c08e28e5995f/AAABokJbXoY/AAABnSSvrFg/16x9-big/bolton-154.jpg?width=1280" alt="USA: Trumps Ex-Sicherheitsberater Bolton muss 6 Monate in Haft"/><p>USA: Trumps Ex-Sicherheitsberater Bolton muss 6 Monate in Haft</p>]]></content>
     </entry>
 </feed>
