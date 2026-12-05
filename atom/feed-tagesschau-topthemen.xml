@@ -5,54 +5,50 @@
   <id>https://sjeap.github.io/web-feed/atom/feed-tagesschau-topthemen.xml</id>
   <link rel="alternate" href="https://www.tagesschau.de/"/>
   <link rel="self" type="application/atom+xml" href="https://sjeap.github.io/web-feed/atom/feed-tagesschau-topthemen.xml"/>
-  <updated>2026-12-04T23:24:55Z</updated>
+  <updated>2026-12-05T13:36:40Z</updated>
   <author>
     <name>tagesschau – Die wichtigsten Nachrichten</name>
   </author>
   <generator uri="https://github.com/sjeap/web-feed">web-feed</generator>
     <entry>
-      <title>Schlagerkomponist und Produzent Ralph Siegel mit 81 Jahren gestorben</title>
-      <id>https://www.tagesschau.de/inland/ralph-siegel-tot-106.html</id>
-      <link rel="alternate" href="https://www.tagesschau.de/inland/ralph-siegel-tot-106.html"/>
-      <updated>2026-12-04T23:24:55Z</updated>
-      <published>2026-12-04T23:24:55Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/60d37b3f-224f-42b6-8140-d2a316963a31/AAABokKo0vk/AAABnSSvrFg/16x9-big/ralph-siegel-298.jpg?width=1280"/>
-      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/60d37b3f-224f-42b6-8140-d2a316963a31/AAABokKo0vk/AAABnSSvrFg/16x9-big/ralph-siegel-298.jpg?width=1280" alt="Schlagerkomponist und Produzent Ralph Siegel mit 81 Jahren gestorben"/><p>Schlagerkomponist und Produzent Ralph Siegel mit 81 Jahren gestorben</p>]]></content>
+      <title>US-Kampfflugzeug bei Straße von Hormus abgestürzt</title>
+      <id>https://www.tagesschau.de/ausland/asien/us-kampfflugzeug-hormus-100.html</id>
+      <link rel="alternate" href="https://www.tagesschau.de/ausland/asien/us-kampfflugzeug-hormus-100.html"/>
+      <updated>2026-12-05T13:36:40Z</updated>
+      <published>2026-12-05T13:36:40Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/12001675-4261-4a81-9d26-9a94e8e478b8/AAABnmIoK6o/AAABnSSvrFg/16x9-big/strasse-von-hormus-satellitenfoto-102.jpg?width=1280"/>
+      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/12001675-4261-4a81-9d26-9a94e8e478b8/AAABnmIoK6o/AAABnSSvrFg/16x9-big/strasse-von-hormus-satellitenfoto-102.jpg?width=1280" alt="US-Kampfflugzeug bei Straße von Hormus abgestürzt"/><p>US-Kampfflugzeug bei Straße von Hormus abgestürzt</p>]]></content>
+    </entry>
+    <entry>
+      <title>Bundesparteitag: Grüne wählen Parteivorsitz neu</title>
+      <id>https://www.tagesschau.de/inland/innenpolitik/gruene-parteivorsitz-wahl-100.html</id>
+      <link rel="alternate" href="https://www.tagesschau.de/inland/innenpolitik/gruene-parteivorsitz-wahl-100.html"/>
+      <updated>2026-12-05T13:36:40Z</updated>
+      <published>2026-12-05T13:36:40Z</published>
+    </entry>
+    <entry>
+      <title>Klingbeil erhöht bei der Einkommensteuerreform den Druck</title>
+      <id>https://www.tagesschau.de/inland/innenpolitik/klingbeil-einkommensteuerreform-100.html</id>
+      <link rel="alternate" href="https://www.tagesschau.de/inland/innenpolitik/klingbeil-einkommensteuerreform-100.html"/>
+      <updated>2026-12-05T13:36:40Z</updated>
+      <published>2026-12-05T13:36:40Z</published>
+    </entry>
+    <entry>
+      <title>UN-Botschafter Waltz wird Trumps neuer Pressesprecher</title>
+      <id>https://www.tagesschau.de/ausland/amerika/trump-neuer-pressesprecher-100.html</id>
+      <link rel="alternate" href="https://www.tagesschau.de/ausland/amerika/trump-neuer-pressesprecher-100.html"/>
+      <updated>2026-12-05T13:36:40Z</updated>
+      <published>2026-12-05T13:36:40Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/6317d85d-77b2-4d57-91f0-b6d08f6d3813/AAABokTQ6L0/AAABnSSvrFg/16x9-big/mike-waltz-118.jpg?width=1280"/>
+      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/6317d85d-77b2-4d57-91f0-b6d08f6d3813/AAABokTQ6L0/AAABnSSvrFg/16x9-big/mike-waltz-118.jpg?width=1280" alt="UN-Botschafter Waltz wird Trumps neuer Pressesprecher"/><p>UN-Botschafter Waltz wird Trumps neuer Pressesprecher</p>]]></content>
     </entry>
     <entry>
       <title>USA: Trumps Ex-Sicherheitsberater Bolton muss 6 Monate in Haft</title>
       <id>https://www.tagesschau.de/ausland/amerika/usa-trump-sicherheitsberater-bolton-haft-100.html</id>
       <link rel="alternate" href="https://www.tagesschau.de/ausland/amerika/usa-trump-sicherheitsberater-bolton-haft-100.html"/>
-      <updated>2026-12-04T23:24:55Z</updated>
-      <published>2026-12-04T23:24:55Z</published>
+      <updated>2026-12-05T13:36:40Z</updated>
+      <published>2026-12-05T13:36:40Z</published>
       <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/52e02063-1788-4548-a4aa-c08e28e5995f/AAABokJbXoY/AAABnSSvrFg/16x9-big/bolton-154.jpg?width=1280"/>
       <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/52e02063-1788-4548-a4aa-c08e28e5995f/AAABokJbXoY/AAABnSSvrFg/16x9-big/bolton-154.jpg?width=1280" alt="USA: Trumps Ex-Sicherheitsberater Bolton muss 6 Monate in Haft"/><p>USA: Trumps Ex-Sicherheitsberater Bolton muss 6 Monate in Haft</p>]]></content>
-    </entry>
-    <entry>
-      <title>EZB-Chefin Christine Lagarde wechselt zu Weltwirtschaftsforum</title>
-      <id>https://www.tagesschau.de/ausland/europa/weltwirtschaftsforum-davos-lagarde-100.html</id>
-      <link rel="alternate" href="https://www.tagesschau.de/ausland/europa/weltwirtschaftsforum-davos-lagarde-100.html"/>
-      <updated>2026-12-04T23:24:55Z</updated>
-      <published>2026-12-04T23:24:55Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/d76634b7-6317-4e2b-92d5-5882910934ed/AAABokIwWOQ/AAABnSSvrFg/16x9-big/lagarde-336.jpg?width=1280"/>
-      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/d76634b7-6317-4e2b-92d5-5882910934ed/AAABokIwWOQ/AAABnSSvrFg/16x9-big/lagarde-336.jpg?width=1280" alt="EZB-Chefin Christine Lagarde wechselt zu Weltwirtschaftsforum"/><p>EZB-Chefin Christine Lagarde wechselt zu Weltwirtschaftsforum</p>]]></content>
-    </entry>
-    <entry>
-      <title>Fünf Tote bei Unfall und Feuer auf Gelände von russischer Atomanlage</title>
-      <id>https://www.tagesschau.de/ausland/europa/zwischenfall-russland-atomanlage-100.html</id>
-      <link rel="alternate" href="https://www.tagesschau.de/ausland/europa/zwischenfall-russland-atomanlage-100.html"/>
-      <updated>2026-12-04T23:24:55Z</updated>
-      <published>2026-12-04T23:24:55Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/45ac91f8-ae9a-404f-920f-b7f5d9c4e52e/AAABokGFruQ/AAABnSSvrFg/16x9-big/satellitenbild-sarow-100.jpg?width=1280"/>
-      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/45ac91f8-ae9a-404f-920f-b7f5d9c4e52e/AAABokGFruQ/AAABnSSvrFg/16x9-big/satellitenbild-sarow-100.jpg?width=1280" alt="Fünf Tote bei Unfall und Feuer auf Gelände von russischer Atomanlage"/><p>Fünf Tote bei Unfall und Feuer auf Gelände von russischer Atomanlage</p>]]></content>
-    </entry>
-    <entry>
-      <title>Sanktionen gegen Russische Schattenflotte sollen ausgeweitet werden</title>
-      <id>https://www.tagesschau.de/ausland/europa/europaeische-sanktionen-gegen-russlands-schattenflotte-ausgeweitet-100.html</id>
-      <link rel="alternate" href="https://www.tagesschau.de/ausland/europa/europaeische-sanktionen-gegen-russlands-schattenflotte-ausgeweitet-100.html"/>
-      <updated>2026-12-04T23:24:55Z</updated>
-      <published>2026-12-04T23:24:55Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/58f3ba3b-8cc9-439c-8cc0-db63557765ca/AAABokE52OI/AAABnSSvrFg/16x9-big/schattenflotte-162.jpg?width=1280"/>
-      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/58f3ba3b-8cc9-439c-8cc0-db63557765ca/AAABokE52OI/AAABnSSvrFg/16x9-big/schattenflotte-162.jpg?width=1280" alt="Sanktionen gegen Russische Schattenflotte sollen ausgeweitet werden"/><p>Sanktionen gegen Russische Schattenflotte sollen ausgeweitet werden</p>]]></content>
     </entry>
 </feed>
