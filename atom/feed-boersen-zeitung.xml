@@ -5,11 +5,29 @@
   <id>https://sjeap.github.io/web-feed/atom/feed-boersen-zeitung.xml</id>
   <link rel="alternate" href="https://www.boersen-zeitung.de/"/>
   <link rel="self" type="application/atom+xml" href="https://sjeap.github.io/web-feed/atom/feed-boersen-zeitung.xml"/>
-  <updated>2026-12-04T17:57:24Z</updated>
+  <updated>2026-12-06T12:46:42Z</updated>
   <author>
     <name>Börsen-Zeitung – Meinung &amp; Analyse</name>
   </author>
   <generator uri="https://github.com/sjeap/web-feed">web-feed</generator>
+    <entry>
+      <title>Ein faires Angebot an die Banken</title>
+      <id>ffc5ca95-170f-43df-8445-a6263b837e5a</id>
+      <link rel="alternate" href="https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/ein-faires-angebot-an-die-banken"/>
+      <updated>2026-12-06T12:46:42Z</updated>
+      <published>2026-12-06T12:46:42Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/ffc5ca95-170f-43df-8445-a6263b837e5a/thumbnails/aea82d92-9907-4246-b111-edf99c5796b3-0-0-2560-1770.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
+      <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/ffc5ca95-170f-43df-8445-a6263b837e5a/thumbnails/aea82d92-9907-4246-b111-edf99c5796b3-0-0-2560-1770.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="Ein faires Angebot an die Banken"/><p>Ein faires Angebot an die Banken</p>]]></content>
+    </entry>
+    <entry>
+      <title>Orlopp spielt Doppelkopf, Orcel spielt Schach</title>
+      <id>97615b83-6a3d-4373-9123-9cc2eb3e6e6e</id>
+      <link rel="alternate" href="https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/orcel-spielt-dreidimensionales-schach"/>
+      <updated>2026-12-06T08:15:00Z</updated>
+      <published>2026-12-06T08:15:00Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/97615b83-6a3d-4373-9123-9cc2eb3e6e6e/thumbnails/e4e97366-3470-489a-80c5-6fb5b840d8d2-0-0-2560-1749.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
+      <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/97615b83-6a3d-4373-9123-9cc2eb3e6e6e/thumbnails/e4e97366-3470-489a-80c5-6fb5b840d8d2-0-0-2560-1749.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="Orlopp spielt Doppelkopf, Orcel spielt Schach"/><p>Orlopp spielt Doppelkopf, Orcel spielt Schach</p>]]></content>
+    </entry>
     <entry>
       <title>Blinde Flecken in den Kreditbüchern</title>
       <id>4464b84b-e678-47ae-8ef4-1da58b41faad</id>
@@ -171,23 +189,5 @@
       <published>2026-12-01T15:59:03Z</published>
       <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/5d05ef86-692b-4391-90fb-7ae7c0f34ee7/thumbnails/1e698c03-dacb-43d0-be2a-8c34f547f727-0-0-2560-1707.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
       <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/5d05ef86-692b-4391-90fb-7ae7c0f34ee7/thumbnails/1e698c03-dacb-43d0-be2a-8c34f547f727-0-0-2560-1707.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="Die Story bleibt unklar"/><p>Die Story bleibt unklar</p>]]></content>
-    </entry>
-    <entry>
-      <title>Der Trump-Clan hält sich mit Notverkäufen über Wasser</title>
-      <id>c391ecaf-c59f-48db-b4b8-1608e323bfc1</id>
-      <link rel="alternate" href="https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/der-trump-clan-haelt-sich-mit-notverkaeufen-ueber-wasser"/>
-      <updated>2026-12-01T12:48:54Z</updated>
-      <published>2026-12-01T12:48:54Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/c391ecaf-c59f-48db-b4b8-1608e323bfc1/thumbnails/9694c427-e595-4496-8f9d-123503763e36-0-0-2560-1711.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
-      <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/c391ecaf-c59f-48db-b4b8-1608e323bfc1/thumbnails/9694c427-e595-4496-8f9d-123503763e36-0-0-2560-1711.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="Der Trump-Clan hält sich mit Notverkäufen über Wasser"/><p>Der Trump-Clan hält sich mit Notverkäufen über Wasser</p>]]></content>
-    </entry>
-    <entry>
-      <title>Begründete Hoffnungen auf einen guten Abschluss</title>
-      <id>aae9a7b3-5165-435a-bb11-60bb7c649bb2</id>
-      <link rel="alternate" href="https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/begruendete-hoffnungen-auf-einen-guten-beschluss"/>
-      <updated>2026-12-01T12:23:52Z</updated>
-      <published>2026-12-01T12:23:52Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/aae9a7b3-5165-435a-bb11-60bb7c649bb2/thumbnails/3262dfdd-f1b6-43ca-a3b9-c63f2ef244b9-0-0-2560-1811.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
-      <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/aae9a7b3-5165-435a-bb11-60bb7c649bb2/thumbnails/3262dfdd-f1b6-43ca-a3b9-c63f2ef244b9-0-0-2560-1811.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="Begründete Hoffnungen auf einen guten Abschluss"/><p>Begründete Hoffnungen auf einen guten Abschluss</p>]]></content>
     </entry>
 </feed>
