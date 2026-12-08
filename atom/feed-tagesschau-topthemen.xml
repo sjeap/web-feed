@@ -5,54 +5,54 @@
   <id>https://sjeap.github.io/web-feed/atom/feed-tagesschau-topthemen.xml</id>
   <link rel="alternate" href="https://www.tagesschau.de/"/>
   <link rel="self" type="application/atom+xml" href="https://sjeap.github.io/web-feed/atom/feed-tagesschau-topthemen.xml"/>
-  <updated>2026-12-07T15:56:23Z</updated>
+  <updated>2026-12-08T05:17:39Z</updated>
   <author>
     <name>tagesschau – Die wichtigsten Nachrichten</name>
   </author>
   <generator uri="https://github.com/sjeap/web-feed">web-feed</generator>
     <entry>
+      <title>SPD und Grüne in Sachsen-Anhalt unterstützen CDU-Kandidatin Zieschang</title>
+      <id>https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-ministerpraesident-wahl-102.html</id>
+      <link rel="alternate" href="https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-ministerpraesident-wahl-102.html"/>
+      <updated>2026-12-08T05:17:39Z</updated>
+      <published>2026-12-08T05:17:39Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/f0ee00b6-6ee3-47ca-b6ec-6c9f60b52724/AAABok1qpd4/AAABnSSvrFg/16x9-big/zieschang-144.jpg?width=1280"/>
+      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/f0ee00b6-6ee3-47ca-b6ec-6c9f60b52724/AAABok1qpd4/AAABnSSvrFg/16x9-big/zieschang-144.jpg?width=1280" alt="SPD und Grüne in Sachsen-Anhalt unterstützen CDU-Kandidatin Zieschang"/><p>SPD und Grüne in Sachsen-Anhalt unterstützen CDU-Kandidatin Zieschang</p>]]></content>
+    </entry>
+    <entry>
+      <title>Medienberichte: Rentenpaket offenbar verschoben</title>
+      <id>https://www.tagesschau.de/inland/innenpolitik/rentenpaket-verschoben-102.html</id>
+      <link rel="alternate" href="https://www.tagesschau.de/inland/innenpolitik/rentenpaket-verschoben-102.html"/>
+      <updated>2026-12-08T05:17:39Z</updated>
+      <published>2026-12-08T05:17:39Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/18dd909e-efb3-422e-aea3-a6c927bd2d10/AAABolOExdI/AAABnSSvrFg/16x9-big/merz-schweitzer-100.jpg?width=1280"/>
+      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/18dd909e-efb3-422e-aea3-a6c927bd2d10/AAABolOExdI/AAABnSSvrFg/16x9-big/merz-schweitzer-100.jpg?width=1280" alt="Medienberichte: Rentenpaket offenbar verschoben"/><p>Medienberichte: Rentenpaket offenbar verschoben</p>]]></content>
+    </entry>
+    <entry>
+      <title>Bei möglichem Shutdown: Trump droht mit Truppenabzug aus Europa</title>
+      <id>https://www.tagesschau.de/ausland/usa-shutdown-europa-100.html</id>
+      <link rel="alternate" href="https://www.tagesschau.de/ausland/usa-shutdown-europa-100.html"/>
+      <updated>2026-12-08T05:17:39Z</updated>
+      <published>2026-12-08T05:17:39Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/babbe193-a0e8-4675-b06e-01c1a79df650/AAABolOxnrY/AAABnSSvrFg/16x9-big/trump-5468.jpg?width=1280"/>
+      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/babbe193-a0e8-4675-b06e-01c1a79df650/AAABolOxnrY/AAABnSSvrFg/16x9-big/trump-5468.jpg?width=1280" alt="Bei möglichem Shutdown: Trump droht mit Truppenabzug aus Europa"/><p>Bei möglichem Shutdown: Trump droht mit Truppenabzug aus Europa</p>]]></content>
+    </entry>
+    <entry>
+      <title>Erneut Hackerangriffe auf große Unternehmen</title>
+      <id>https://www.tagesschau.de/wirtschaft/unternehmen/hackerangriff-munich-re-100.html</id>
+      <link rel="alternate" href="https://www.tagesschau.de/wirtschaft/unternehmen/hackerangriff-munich-re-100.html"/>
+      <updated>2026-12-08T05:17:39Z</updated>
+      <published>2026-12-08T05:17:39Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/6a8cc718-660f-4879-b39d-e8fdb05d129e/AAABolMUvjQ/AAABnSSvrFg/16x9-big/munich-re-104.jpg?width=1280"/>
+      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/6a8cc718-660f-4879-b39d-e8fdb05d129e/AAABolMUvjQ/AAABnSSvrFg/16x9-big/munich-re-104.jpg?width=1280" alt="Erneut Hackerangriffe auf große Unternehmen"/><p>Erneut Hackerangriffe auf große Unternehmen</p>]]></content>
+    </entry>
+    <entry>
       <title>Tanken war noch nie so teuer wie in diesem Jahr</title>
       <id>https://www.tagesschau.de/wirtschaft/energie/spritpreis-rekord-2026-100.html</id>
       <link rel="alternate" href="https://www.tagesschau.de/wirtschaft/energie/spritpreis-rekord-2026-100.html"/>
-      <updated>2026-12-07T15:56:23Z</updated>
-      <published>2026-12-07T15:56:23Z</published>
+      <updated>2026-12-08T05:17:39Z</updated>
+      <published>2026-12-08T05:17:39Z</published>
       <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/51c77e91-55be-4d0c-a47f-94772134fd65/AAABnWdYBks/AAABnSSvrFg/16x9-big/tankstelle-230.jpg?width=1280"/>
       <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/51c77e91-55be-4d0c-a47f-94772134fd65/AAABnWdYBks/AAABnSSvrFg/16x9-big/tankstelle-230.jpg?width=1280" alt="Tanken war noch nie so teuer wie in diesem Jahr"/><p>Tanken war noch nie so teuer wie in diesem Jahr</p>]]></content>
-    </entry>
-    <entry>
-      <title>Neuneinhalb Jahre Haft für Pädokriminellen im &quot;White Tiger&quot;-Prozess</title>
-      <id>https://www.tagesschau.de/eilmeldung/white-tiger-mordprozess-hamburg-100.html</id>
-      <link rel="alternate" href="https://www.tagesschau.de/eilmeldung/white-tiger-mordprozess-hamburg-100.html"/>
-      <updated>2026-12-07T15:56:23Z</updated>
-      <published>2026-12-07T15:56:23Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/d09b32b5-9ce3-4d87-8d45-b4d3d761e6f7/AAABolA4VE4/AAABnSSvrFg/16x9-big/white-tiger-prozess-104.jpg?width=1280"/>
-      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/d09b32b5-9ce3-4d87-8d45-b4d3d761e6f7/AAABolA4VE4/AAABnSSvrFg/16x9-big/white-tiger-prozess-104.jpg?width=1280" alt="Neuneinhalb Jahre Haft für Pädokriminellen im "White Tiger"-Prozess"/><p>Neuneinhalb Jahre Haft für Pädokriminellen im &quot;White Tiger&quot;-Prozess</p>]]></content>
-    </entry>
-    <entry>
-      <title>Sachsen-Anhalt: Einigt sich die demokratische Mitte noch?</title>
-      <id>https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-afd-wahl-reaktionen-bundespolitik-100.html</id>
-      <link rel="alternate" href="https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-afd-wahl-reaktionen-bundespolitik-100.html"/>
-      <updated>2026-12-07T15:56:23Z</updated>
-      <published>2026-12-07T15:56:23Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/ebdc156c-3cb6-421f-8d57-ecc4cb1ec8bd/AAABolEIO5E/AAABnSSvrFg/16x9-big/spd-gruene-sachsen-anhalt-100.jpg?width=1280"/>
-      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/ebdc156c-3cb6-421f-8d57-ecc4cb1ec8bd/AAABolEIO5E/AAABnSSvrFg/16x9-big/spd-gruene-sachsen-anhalt-100.jpg?width=1280" alt="Sachsen-Anhalt: Einigt sich die demokratische Mitte noch?"/><p>Sachsen-Anhalt: Einigt sich die demokratische Mitte noch?</p>]]></content>
-    </entry>
-    <entry>
-      <title>Israel: Eisenkots wackeliges Regierungskonstrukt</title>
-      <id>https://www.tagesschau.de/ausland/asien/israel-eisenkot-regierungsbildung-108.html</id>
-      <link rel="alternate" href="https://www.tagesschau.de/ausland/asien/israel-eisenkot-regierungsbildung-108.html"/>
-      <updated>2026-12-07T15:56:23Z</updated>
-      <published>2026-12-07T15:56:23Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/6681d0d0-560c-43ba-8274-0953a624c08c/AAABolCcjTo/AAABnSSvrFg/16x9-big/eisenkot-130.jpg?width=1280"/>
-      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/6681d0d0-560c-43ba-8274-0953a624c08c/AAABolCcjTo/AAABnSSvrFg/16x9-big/eisenkot-130.jpg?width=1280" alt="Israel: Eisenkots wackeliges Regierungskonstrukt"/><p>Israel: Eisenkots wackeliges Regierungskonstrukt</p>]]></content>
-    </entry>
-    <entry>
-      <title>Russischer Angriffskrieg - BND bereitet sich auf Ukraine-Einsatz vor</title>
-      <id>https://www.tagesschau.de/investigativ/wdr/bnd-ukraine-108.html</id>
-      <link rel="alternate" href="https://www.tagesschau.de/investigativ/wdr/bnd-ukraine-108.html"/>
-      <updated>2026-12-07T15:56:23Z</updated>
-      <published>2026-12-07T15:56:23Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/24a86c51-6f87-461a-abd1-a96790528c81/AAABok8H39A/AAABnSSvrFg/16x9-big/deutsche-botschaft-kiew-101.jpg?width=1280"/>
-      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/24a86c51-6f87-461a-abd1-a96790528c81/AAABok8H39A/AAABnSSvrFg/16x9-big/deutsche-botschaft-kiew-101.jpg?width=1280" alt="Russischer Angriffskrieg - BND bereitet sich auf Ukraine-Einsatz vor"/><p>Russischer Angriffskrieg - BND bereitet sich auf Ukraine-Einsatz vor</p>]]></content>
     </entry>
 </feed>
