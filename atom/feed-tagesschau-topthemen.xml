@@ -5,54 +5,54 @@
   <id>https://sjeap.github.io/web-feed/atom/feed-tagesschau-topthemen.xml</id>
   <link rel="alternate" href="https://www.tagesschau.de/"/>
   <link rel="self" type="application/atom+xml" href="https://sjeap.github.io/web-feed/atom/feed-tagesschau-topthemen.xml"/>
-  <updated>2026-12-08T05:17:39Z</updated>
+  <updated>2026-12-09T01:59:05Z</updated>
   <author>
     <name>tagesschau – Die wichtigsten Nachrichten</name>
   </author>
   <generator uri="https://github.com/sjeap/web-feed">web-feed</generator>
     <entry>
-      <title>SPD und Grüne in Sachsen-Anhalt unterstützen CDU-Kandidatin Zieschang</title>
-      <id>https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-ministerpraesident-wahl-102.html</id>
-      <link rel="alternate" href="https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-ministerpraesident-wahl-102.html"/>
-      <updated>2026-12-08T05:17:39Z</updated>
-      <published>2026-12-08T05:17:39Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/f0ee00b6-6ee3-47ca-b6ec-6c9f60b52724/AAABok1qpd4/AAABnSSvrFg/16x9-big/zieschang-144.jpg?width=1280"/>
-      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/f0ee00b6-6ee3-47ca-b6ec-6c9f60b52724/AAABok1qpd4/AAABnSSvrFg/16x9-big/zieschang-144.jpg?width=1280" alt="SPD und Grüne in Sachsen-Anhalt unterstützen CDU-Kandidatin Zieschang"/><p>SPD und Grüne in Sachsen-Anhalt unterstützen CDU-Kandidatin Zieschang</p>]]></content>
+      <title>AfD-Kandidat Siegmund ist Ministerpräsident von Sachsen-Anhalt</title>
+      <id>https://www.tagesschau.de/inland/sachsen-anhalt-siegmund-gewaehlt-100.html</id>
+      <link rel="alternate" href="https://www.tagesschau.de/inland/sachsen-anhalt-siegmund-gewaehlt-100.html"/>
+      <updated>2026-12-09T01:59:05Z</updated>
+      <published>2026-12-09T01:59:05Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/a76f7521-6b77-4057-b214-5dae9c9cbd34/AAABolV0uR4/AAABnSSvrFg/16x9-big/siegmund-220.jpg?width=1280"/>
+      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/a76f7521-6b77-4057-b214-5dae9c9cbd34/AAABolV0uR4/AAABnSSvrFg/16x9-big/siegmund-220.jpg?width=1280" alt="AfD-Kandidat Siegmund ist Ministerpräsident von Sachsen-Anhalt"/><p>AfD-Kandidat Siegmund ist Ministerpräsident von Sachsen-Anhalt</p>]]></content>
     </entry>
     <entry>
-      <title>Medienberichte: Rentenpaket offenbar verschoben</title>
+      <title>Nach Wahl in Sachsen-Anhalt: Merz setzt auf die Institutionen der Demokratie</title>
+      <id>https://www.tagesschau.de/inland/innenpolitik/reaktionen-wahl-siegmund-100.html</id>
+      <link rel="alternate" href="https://www.tagesschau.de/inland/innenpolitik/reaktionen-wahl-siegmund-100.html"/>
+      <updated>2026-12-09T01:59:05Z</updated>
+      <published>2026-12-09T01:59:05Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/af4e17de-f21d-4406-b139-f7312c1b7c20/AAABolcPHAA/AAABnSSvrFg/16x9-big/merz-1850.jpg?width=1280"/>
+      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/af4e17de-f21d-4406-b139-f7312c1b7c20/AAABolcPHAA/AAABnSSvrFg/16x9-big/merz-1850.jpg?width=1280" alt="Nach Wahl in Sachsen-Anhalt: Merz setzt auf die Institutionen der Demokratie"/><p>Nach Wahl in Sachsen-Anhalt: Merz setzt auf die Institutionen der Demokratie</p>]]></content>
+    </entry>
+    <entry>
+      <title>Liveblog Sachsen-Anhalt: ++ Siegmund will Migrationspolitik schnell ändern ++</title>
+      <id>https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-100.html</id>
+      <link rel="alternate" href="https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-100.html"/>
+      <updated>2026-12-09T01:59:05Z</updated>
+      <published>2026-12-09T01:59:05Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/68ca7627-0419-46d9-9d11-832fee21a471/AAABolcpivE/AAABnSSvrFg/16x9-big/siegmund-268.jpg?width=1280"/>
+      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/68ca7627-0419-46d9-9d11-832fee21a471/AAABolcpivE/AAABnSSvrFg/16x9-big/siegmund-268.jpg?width=1280" alt="Liveblog Sachsen-Anhalt: ++ Siegmund will Migrationspolitik schnell ändern ++"/><p>Liveblog Sachsen-Anhalt: ++ Siegmund will Migrationspolitik schnell ändern ++</p>]]></content>
+    </entry>
+    <entry>
+      <title>Zehn Bundesländer wollen Optionen für Umgang mit AfD prüfen</title>
+      <id>https://www.tagesschau.de/eilmeldung/parteien-afd-pruefverfahren-100.html</id>
+      <link rel="alternate" href="https://www.tagesschau.de/eilmeldung/parteien-afd-pruefverfahren-100.html"/>
+      <updated>2026-12-09T01:59:05Z</updated>
+      <published>2026-12-09T01:59:05Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/7aa953f3-a335-4d4a-8052-84f37599464f/AAABolXx1vc/AAABnSSvrFg/16x9-big/afd-buehne-erfurt-100.jpg?width=1280"/>
+      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/7aa953f3-a335-4d4a-8052-84f37599464f/AAABolXx1vc/AAABnSSvrFg/16x9-big/afd-buehne-erfurt-100.jpg?width=1280" alt="Zehn Bundesländer wollen Optionen für Umgang mit AfD prüfen"/><p>Zehn Bundesländer wollen Optionen für Umgang mit AfD prüfen</p>]]></content>
+    </entry>
+    <entry>
+      <title>Schwarz-rote Koalition kippt Zeitplan für Rentenpaket</title>
       <id>https://www.tagesschau.de/inland/innenpolitik/rentenpaket-verschoben-102.html</id>
       <link rel="alternate" href="https://www.tagesschau.de/inland/innenpolitik/rentenpaket-verschoben-102.html"/>
-      <updated>2026-12-08T05:17:39Z</updated>
-      <published>2026-12-08T05:17:39Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/18dd909e-efb3-422e-aea3-a6c927bd2d10/AAABolOExdI/AAABnSSvrFg/16x9-big/merz-schweitzer-100.jpg?width=1280"/>
-      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/18dd909e-efb3-422e-aea3-a6c927bd2d10/AAABolOExdI/AAABnSSvrFg/16x9-big/merz-schweitzer-100.jpg?width=1280" alt="Medienberichte: Rentenpaket offenbar verschoben"/><p>Medienberichte: Rentenpaket offenbar verschoben</p>]]></content>
-    </entry>
-    <entry>
-      <title>Bei möglichem Shutdown: Trump droht mit Truppenabzug aus Europa</title>
-      <id>https://www.tagesschau.de/ausland/usa-shutdown-europa-100.html</id>
-      <link rel="alternate" href="https://www.tagesschau.de/ausland/usa-shutdown-europa-100.html"/>
-      <updated>2026-12-08T05:17:39Z</updated>
-      <published>2026-12-08T05:17:39Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/babbe193-a0e8-4675-b06e-01c1a79df650/AAABolOxnrY/AAABnSSvrFg/16x9-big/trump-5468.jpg?width=1280"/>
-      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/babbe193-a0e8-4675-b06e-01c1a79df650/AAABolOxnrY/AAABnSSvrFg/16x9-big/trump-5468.jpg?width=1280" alt="Bei möglichem Shutdown: Trump droht mit Truppenabzug aus Europa"/><p>Bei möglichem Shutdown: Trump droht mit Truppenabzug aus Europa</p>]]></content>
-    </entry>
-    <entry>
-      <title>Erneut Hackerangriffe auf große Unternehmen</title>
-      <id>https://www.tagesschau.de/wirtschaft/unternehmen/hackerangriff-munich-re-100.html</id>
-      <link rel="alternate" href="https://www.tagesschau.de/wirtschaft/unternehmen/hackerangriff-munich-re-100.html"/>
-      <updated>2026-12-08T05:17:39Z</updated>
-      <published>2026-12-08T05:17:39Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/6a8cc718-660f-4879-b39d-e8fdb05d129e/AAABolMUvjQ/AAABnSSvrFg/16x9-big/munich-re-104.jpg?width=1280"/>
-      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/6a8cc718-660f-4879-b39d-e8fdb05d129e/AAABolMUvjQ/AAABnSSvrFg/16x9-big/munich-re-104.jpg?width=1280" alt="Erneut Hackerangriffe auf große Unternehmen"/><p>Erneut Hackerangriffe auf große Unternehmen</p>]]></content>
-    </entry>
-    <entry>
-      <title>Tanken war noch nie so teuer wie in diesem Jahr</title>
-      <id>https://www.tagesschau.de/wirtschaft/energie/spritpreis-rekord-2026-100.html</id>
-      <link rel="alternate" href="https://www.tagesschau.de/wirtschaft/energie/spritpreis-rekord-2026-100.html"/>
-      <updated>2026-12-08T05:17:39Z</updated>
-      <published>2026-12-08T05:17:39Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/51c77e91-55be-4d0c-a47f-94772134fd65/AAABnWdYBks/AAABnSSvrFg/16x9-big/tankstelle-230.jpg?width=1280"/>
-      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/51c77e91-55be-4d0c-a47f-94772134fd65/AAABnWdYBks/AAABnSSvrFg/16x9-big/tankstelle-230.jpg?width=1280" alt="Tanken war noch nie so teuer wie in diesem Jahr"/><p>Tanken war noch nie so teuer wie in diesem Jahr</p>]]></content>
+      <updated>2026-12-09T01:59:05Z</updated>
+      <published>2026-12-09T01:59:05Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/98180dbe-c7a2-4099-b24a-d4463ea0c659/AAABolUcgy0/AAABnSSvrFg/16x9-big/merz-schweitzer-102.jpg?width=1280"/>
+      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/98180dbe-c7a2-4099-b24a-d4463ea0c659/AAABolUcgy0/AAABnSSvrFg/16x9-big/merz-schweitzer-102.jpg?width=1280" alt="Schwarz-rote Koalition kippt Zeitplan für Rentenpaket"/><p>Schwarz-rote Koalition kippt Zeitplan für Rentenpaket</p>]]></content>
     </entry>
 </feed>
