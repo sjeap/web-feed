@@ -5,54 +5,54 @@
   <id>https://sjeap.github.io/web-feed/atom/feed-tagesschau-topthemen.xml</id>
   <link rel="alternate" href="https://www.tagesschau.de/"/>
   <link rel="self" type="application/atom+xml" href="https://sjeap.github.io/web-feed/atom/feed-tagesschau-topthemen.xml"/>
-  <updated>2026-12-09T01:59:05Z</updated>
+  <updated>2026-12-09T18:12:00Z</updated>
   <author>
     <name>tagesschau – Die wichtigsten Nachrichten</name>
   </author>
   <generator uri="https://github.com/sjeap/web-feed">web-feed</generator>
     <entry>
-      <title>AfD-Kandidat Siegmund ist Ministerpräsident von Sachsen-Anhalt</title>
-      <id>https://www.tagesschau.de/inland/sachsen-anhalt-siegmund-gewaehlt-100.html</id>
-      <link rel="alternate" href="https://www.tagesschau.de/inland/sachsen-anhalt-siegmund-gewaehlt-100.html"/>
-      <updated>2026-12-09T01:59:05Z</updated>
-      <published>2026-12-09T01:59:05Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/a76f7521-6b77-4057-b214-5dae9c9cbd34/AAABolV0uR4/AAABnSSvrFg/16x9-big/siegmund-220.jpg?width=1280"/>
-      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/a76f7521-6b77-4057-b214-5dae9c9cbd34/AAABolV0uR4/AAABnSSvrFg/16x9-big/siegmund-220.jpg?width=1280" alt="AfD-Kandidat Siegmund ist Ministerpräsident von Sachsen-Anhalt"/><p>AfD-Kandidat Siegmund ist Ministerpräsident von Sachsen-Anhalt</p>]]></content>
+      <title>Nach Siegmund-Wahl in Sachsen-Anhalt: Tumulte im Bundestag</title>
+      <id>https://www.tagesschau.de/inland/innenpolitik/merz-befragung-tumulte-100.html</id>
+      <link rel="alternate" href="https://www.tagesschau.de/inland/innenpolitik/merz-befragung-tumulte-100.html"/>
+      <updated>2026-12-09T18:12:00Z</updated>
+      <published>2026-12-09T18:12:00Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/920e28ab-b0d9-43cc-a162-7c2afd6d7d38/AAABoluijlY/AAABnSSvrFg/16x9-big/bundestag-linke-100.jpg?width=1280"/>
+      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/920e28ab-b0d9-43cc-a162-7c2afd6d7d38/AAABoluijlY/AAABnSSvrFg/16x9-big/bundestag-linke-100.jpg?width=1280" alt="Nach Siegmund-Wahl in Sachsen-Anhalt: Tumulte im Bundestag"/><p>Nach Siegmund-Wahl in Sachsen-Anhalt: Tumulte im Bundestag</p>]]></content>
     </entry>
     <entry>
-      <title>Nach Wahl in Sachsen-Anhalt: Merz setzt auf die Institutionen der Demokratie</title>
-      <id>https://www.tagesschau.de/inland/innenpolitik/reaktionen-wahl-siegmund-100.html</id>
-      <link rel="alternate" href="https://www.tagesschau.de/inland/innenpolitik/reaktionen-wahl-siegmund-100.html"/>
-      <updated>2026-12-09T01:59:05Z</updated>
-      <published>2026-12-09T01:59:05Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/af4e17de-f21d-4406-b139-f7312c1b7c20/AAABolcPHAA/AAABnSSvrFg/16x9-big/merz-1850.jpg?width=1280"/>
-      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/af4e17de-f21d-4406-b139-f7312c1b7c20/AAABolcPHAA/AAABnSSvrFg/16x9-big/merz-1850.jpg?width=1280" alt="Nach Wahl in Sachsen-Anhalt: Merz setzt auf die Institutionen der Demokratie"/><p>Nach Wahl in Sachsen-Anhalt: Merz setzt auf die Institutionen der Demokratie</p>]]></content>
+      <title>Debatte um Stimmen für Siegmund aus anderen Fraktionen</title>
+      <id>https://www.tagesschau.de/inland/wahl-siegmund-ministerpraesident-stimmen-100.html</id>
+      <link rel="alternate" href="https://www.tagesschau.de/inland/wahl-siegmund-ministerpraesident-stimmen-100.html"/>
+      <updated>2026-12-09T18:12:00Z</updated>
+      <published>2026-12-09T18:12:00Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/85436bb3-e195-4876-b78b-77d374179c52/AAABolqOLYY/AAABnSSvrFg/16x9-big/sachsen-anhalt-ministerpraesidentenwahl-urne-100.jpg?width=1280"/>
+      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/85436bb3-e195-4876-b78b-77d374179c52/AAABolqOLYY/AAABnSSvrFg/16x9-big/sachsen-anhalt-ministerpraesidentenwahl-urne-100.jpg?width=1280" alt="Debatte um Stimmen für Siegmund aus anderen Fraktionen"/><p>Debatte um Stimmen für Siegmund aus anderen Fraktionen</p>]]></content>
     </entry>
     <entry>
-      <title>Liveblog Sachsen-Anhalt: ++ Siegmund will Migrationspolitik schnell ändern ++</title>
-      <id>https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-100.html</id>
-      <link rel="alternate" href="https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-100.html"/>
-      <updated>2026-12-09T01:59:05Z</updated>
-      <published>2026-12-09T01:59:05Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/68ca7627-0419-46d9-9d11-832fee21a471/AAABolcpivE/AAABnSSvrFg/16x9-big/siegmund-268.jpg?width=1280"/>
-      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/68ca7627-0419-46d9-9d11-832fee21a471/AAABolcpivE/AAABnSSvrFg/16x9-big/siegmund-268.jpg?width=1280" alt="Liveblog Sachsen-Anhalt: ++ Siegmund will Migrationspolitik schnell ändern ++"/><p>Liveblog Sachsen-Anhalt: ++ Siegmund will Migrationspolitik schnell ändern ++</p>]]></content>
+      <title>AfD will &quot;einschneidende Veränderungen&quot; - erst im Land, dann im Bund</title>
+      <id>https://www.tagesschau.de/inland/afd-weidel-wahl-siegmund-100.html</id>
+      <link rel="alternate" href="https://www.tagesschau.de/inland/afd-weidel-wahl-siegmund-100.html"/>
+      <updated>2026-12-09T18:12:00Z</updated>
+      <published>2026-12-09T18:12:00Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/495c0234-31e1-4fb9-a7d3-7d05627dc4e2/AAABolsJ2_o/AAABnSSvrFg/16x9-big/afd-weidel-116.jpg?width=1280"/>
+      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/495c0234-31e1-4fb9-a7d3-7d05627dc4e2/AAABolsJ2_o/AAABnSSvrFg/16x9-big/afd-weidel-116.jpg?width=1280" alt="AfD will "einschneidende Veränderungen" - erst im Land, dann im Bund"/><p>AfD will &quot;einschneidende Veränderungen&quot; - erst im Land, dann im Bund</p>]]></content>
     </entry>
     <entry>
-      <title>Zehn Bundesländer wollen Optionen für Umgang mit AfD prüfen</title>
-      <id>https://www.tagesschau.de/eilmeldung/parteien-afd-pruefverfahren-100.html</id>
-      <link rel="alternate" href="https://www.tagesschau.de/eilmeldung/parteien-afd-pruefverfahren-100.html"/>
-      <updated>2026-12-09T01:59:05Z</updated>
-      <published>2026-12-09T01:59:05Z</published>
+      <title>Liveblog Sachsen-Anhalt: ++ Merkel spricht von &quot;Einschnitt in die Geschichte&quot; ++</title>
+      <id>https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-102.html</id>
+      <link rel="alternate" href="https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-102.html"/>
+      <updated>2026-12-09T18:12:00Z</updated>
+      <published>2026-12-09T18:12:00Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/bbea57af-a6b7-4dc1-a061-908a4595caf8/AAABolt31MQ/AAABnSSvrFg/16x9-big/merkel-3746.jpg?width=1280"/>
+      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/bbea57af-a6b7-4dc1-a061-908a4595caf8/AAABolt31MQ/AAABnSSvrFg/16x9-big/merkel-3746.jpg?width=1280" alt="Liveblog Sachsen-Anhalt: ++ Merkel spricht von "Einschnitt in die Geschichte" ++"/><p>Liveblog Sachsen-Anhalt: ++ Merkel spricht von &quot;Einschnitt in die Geschichte&quot; ++</p>]]></content>
+    </entry>
+    <entry>
+      <title>Diskussion über AfD-Verbotsverfahren: Wissenschaftler warnen vor Folgen</title>
+      <id>https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-110.html</id>
+      <link rel="alternate" href="https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-110.html"/>
+      <updated>2026-12-09T18:12:00Z</updated>
+      <published>2026-12-09T18:12:00Z</published>
       <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/7aa953f3-a335-4d4a-8052-84f37599464f/AAABolXx1vc/AAABnSSvrFg/16x9-big/afd-buehne-erfurt-100.jpg?width=1280"/>
-      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/7aa953f3-a335-4d4a-8052-84f37599464f/AAABolXx1vc/AAABnSSvrFg/16x9-big/afd-buehne-erfurt-100.jpg?width=1280" alt="Zehn Bundesländer wollen Optionen für Umgang mit AfD prüfen"/><p>Zehn Bundesländer wollen Optionen für Umgang mit AfD prüfen</p>]]></content>
-    </entry>
-    <entry>
-      <title>Schwarz-rote Koalition kippt Zeitplan für Rentenpaket</title>
-      <id>https://www.tagesschau.de/inland/innenpolitik/rentenpaket-verschoben-102.html</id>
-      <link rel="alternate" href="https://www.tagesschau.de/inland/innenpolitik/rentenpaket-verschoben-102.html"/>
-      <updated>2026-12-09T01:59:05Z</updated>
-      <published>2026-12-09T01:59:05Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/98180dbe-c7a2-4099-b24a-d4463ea0c659/AAABolUcgy0/AAABnSSvrFg/16x9-big/merz-schweitzer-102.jpg?width=1280"/>
-      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/98180dbe-c7a2-4099-b24a-d4463ea0c659/AAABolUcgy0/AAABnSSvrFg/16x9-big/merz-schweitzer-102.jpg?width=1280" alt="Schwarz-rote Koalition kippt Zeitplan für Rentenpaket"/><p>Schwarz-rote Koalition kippt Zeitplan für Rentenpaket</p>]]></content>
+      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/7aa953f3-a335-4d4a-8052-84f37599464f/AAABolXx1vc/AAABnSSvrFg/16x9-big/afd-buehne-erfurt-100.jpg?width=1280" alt="Diskussion über AfD-Verbotsverfahren: Wissenschaftler warnen vor Folgen"/><p>Diskussion über AfD-Verbotsverfahren: Wissenschaftler warnen vor Folgen</p>]]></content>
     </entry>
 </feed>
