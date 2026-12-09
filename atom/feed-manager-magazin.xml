@@ -5,17 +5,26 @@
   <id>https://sjeap.github.io/web-feed/atom/feed-manager-magazin.xml</id>
   <link rel="alternate" href="https://www.manager-magazin.de/schlagzeilen/"/>
   <link rel="self" type="application/atom+xml" href="https://sjeap.github.io/web-feed/atom/feed-manager-magazin.xml"/>
-  <updated>2026-12-08T05:17:38Z</updated>
+  <updated>2026-12-09T01:59:09Z</updated>
   <author>
     <name>Manager Magazin – Der … im Überblick</name>
   </author>
   <generator uri="https://github.com/sjeap/web-feed">web-feed</generator>
     <entry>
+      <title>Der Dienstag im Überblick AfD regiert Sachsen-Anhalt, Ferrari mag Hellblau doch nicht Von Kai Lange 8. Dezember, 16.35 Uhr &amp;bull; Über uns &amp;bull; 4 Min Zur Merkliste hinzufügen</title>
+      <id>https://www.manager-magazin.de/ueber-uns/afd-regiert-sachsen-anhalt-ferrari-mag-hellblau-doch-nicht-a-8a5cefb1-d265-46eb-9b2b-dff73e75a4dc</id>
+      <link rel="alternate" href="https://www.manager-magazin.de/ueber-uns/afd-regiert-sachsen-anhalt-ferrari-mag-hellblau-doch-nicht-a-8a5cefb1-d265-46eb-9b2b-dff73e75a4dc"/>
+      <updated>2026-12-09T01:59:09Z</updated>
+      <published>2026-12-09T01:59:09Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://cdn.prod.www.manager-magazin.de/images/c5b9d9e0-afd7-4c89-a829-8af9be1828aa_w56_r1_fpx53_fpy49.jpg"/>
+      <content type="html"><![CDATA[<img src="https://cdn.prod.www.manager-magazin.de/images/c5b9d9e0-afd7-4c89-a829-8af9be1828aa_w56_r1_fpx53_fpy49.jpg" alt="Kai Lange"/><p>Der Dienstag im Überblick AfD regiert Sachsen-Anhalt, Ferrari mag Hellblau doch nicht Von Kai Lange 8. Dezember, 16.35 Uhr &amp;bull; Über uns &amp;bull; 4 Min Zur Merkliste hinzufügen</p>]]></content>
+    </entry>
+    <entry>
       <title>Der Montag im Überblick Flix in der Midlife-Crisis, Kahlschlag bei Audi Von Claudia Witte 7. Dezember, 16.51 Uhr &amp;bull; Über uns &amp;bull; 4 Min Zur Merkliste hinzufügen</title>
       <id>https://www.manager-magazin.de/ueber-uns/netzwerken-mit-weihnachtspost-wird-straeflich-unterschaetzt-a-02b6f8ae-d7d8-4726-954a-c03e9c2f9623</id>
       <link rel="alternate" href="https://www.manager-magazin.de/ueber-uns/netzwerken-mit-weihnachtspost-wird-straeflich-unterschaetzt-a-02b6f8ae-d7d8-4726-954a-c03e9c2f9623"/>
-      <updated>2026-12-08T05:17:38Z</updated>
-      <published>2026-12-08T05:17:38Z</published>
+      <updated>2026-12-09T01:59:09Z</updated>
+      <published>2026-12-09T01:59:09Z</published>
       <link rel="enclosure" type="image/jpeg" href="https://cdn.prod.www.manager-magazin.de/images/29db56c5-8e04-47f5-a85a-1dfa101802ad_w56_r1_fpx47_fpy51.jpg"/>
       <content type="html"><![CDATA[<img src="https://cdn.prod.www.manager-magazin.de/images/29db56c5-8e04-47f5-a85a-1dfa101802ad_w56_r1_fpx47_fpy51.jpg" alt="Claudia Witte"/><p>Der Montag im Überblick Flix in der Midlife-Crisis, Kahlschlag bei Audi Von Claudia Witte 7. Dezember, 16.51 Uhr &amp;bull; Über uns &amp;bull; 4 Min Zur Merkliste hinzufügen</p>]]></content>
     </entry>
