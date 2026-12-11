@@ -5,11 +5,20 @@
   <id>https://sjeap.github.io/web-feed/atom/feed-ad-magazin-smallspaces.xml</id>
   <link rel="alternate" href="https://www.ad-magazin.de/tag/smallspaces"/>
   <link rel="self" type="application/atom+xml" href="https://sjeap.github.io/web-feed/atom/feed-ad-magazin-smallspaces.xml"/>
-  <updated>2026-12-09T10:35:22Z</updated>
+  <updated>2026-12-11T15:27:19Z</updated>
   <author>
     <name>AD Magazin – Small Spaces</name>
   </author>
   <generator uri="https://github.com/sjeap/web-feed">web-feed</generator>
+    <entry>
+      <title>Auf 47 Quadratmetern entstand ein kleines Stück São Paulo mitten in Rom – mit rauem Beton und viel Grün</title>
+      <id>https://www.ad-magazin.de/artikel/rauer-beton-und-viel-grun-so-erhielt-diese-47-quadratmeter-wohnung-in-rom-schickes-tropen-flair</id>
+      <link rel="alternate" href="https://www.ad-magazin.de/artikel/rauer-beton-und-viel-grun-so-erhielt-diese-47-quadratmeter-wohnung-in-rom-schickes-tropen-flair"/>
+      <updated>2026-12-11T15:27:19Z</updated>
+      <published>2026-12-11T15:27:19Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://assets.ad-magazin.de/photos/6b12ab777eb2a817cbdda9de/1:1/w_354%2Cc_limit/Andrea%2520Cappelli_Via%2520Quintiliano_Paolo%2520Fusco_HI-003.jpg"/>
+      <content type="html"><![CDATA[<img src="https://assets.ad-magazin.de/photos/6b12ab777eb2a817cbdda9de/1:1/w_354%2Cc_limit/Andrea%2520Cappelli_Via%2520Quintiliano_Paolo%2520Fusco_HI-003.jpg" alt="Auf 47 Quadratmetern entstand ein kleines Stück São Paulo mitten in Rom &amp;#8211; mit rauem Beton und viel Grün"/><p>Auf 47 Quadratmetern entstand ein kleines Stück São Paulo mitten in Rom – mit rauem Beton und viel Grün</p>]]></content>
+    </entry>
     <entry>
       <title>Kleine Wohnung einrichten? Die überraschenden Einrichtungstricks der AD100-Profis</title>
       <id>https://www.ad-magazin.de/artikel/kleine-wohnung-einrichten-die-ueberraschenden-einrichtungstricks-der-ad100-profis</id>
@@ -171,14 +180,5 @@
       <published>2026-10-31T08:00:00Z</published>
       <link rel="enclosure" type="image/jpeg" href="https://assets.ad-magazin.de/photos/6ae455d0755d2714f9f83dbf/1:1/w_354%2Cc_limit/@ORACLE_IDA_ST_PAUL_%252021.jpg"/>
       <content type="html"><![CDATA[<img src="https://assets.ad-magazin.de/photos/6ae455d0755d2714f9f83dbf/1:1/w_354%2Cc_limit/@ORACLE_IDA_ST_PAUL_%252021.jpg" alt="Kleiner Kokon voller Kontraste: So entstand auf nur 25 Quadratmetern in Paris ein Gefühl von Weite und Romantik"/><p>Kleiner Kokon voller Kontraste: So entstand auf nur 25 Quadratmetern in Paris ein Gefühl von Weite und Romantik</p>]]></content>
-    </entry>
-    <entry>
-      <title>So elegant wurde diese 31 Quadratmeter große Wohnung in New York für nur 5.000 Dollar umgestaltet</title>
-      <id>https://www.ad-magazin.de/artikel/zuhause-auf-31-quadratmetern-mini-wohnung-in-new-york-funktional-und-gemuetlich-fuer-nur-5000-dollar</id>
-      <link rel="alternate" href="https://www.ad-magazin.de/artikel/zuhause-auf-31-quadratmetern-mini-wohnung-in-new-york-funktional-und-gemuetlich-fuer-nur-5000-dollar"/>
-      <updated>2026-10-28T12:02:15Z</updated>
-      <published>2026-10-28T12:02:15Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://assets.ad-magazin.de/photos/6adb2437d5771dd719445d47/1:1/w_354%2Cc_limit/DSC07000_HDR.jpg"/>
-      <content type="html"><![CDATA[<img src="https://assets.ad-magazin.de/photos/6adb2437d5771dd719445d47/1:1/w_354%2Cc_limit/DSC07000_HDR.jpg" alt="So elegant wurde diese 31 Quadratmeter große Wohnung in New York für nur 5.000 Dollar umgestaltet"/><p>So elegant wurde diese 31 Quadratmeter große Wohnung in New York für nur 5.000 Dollar umgestaltet</p>]]></content>
     </entry>
 </feed>
