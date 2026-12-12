@@ -5,54 +5,54 @@
   <id>https://sjeap.github.io/web-feed/atom/feed-tagesschau-topthemen.xml</id>
   <link rel="alternate" href="https://www.tagesschau.de/"/>
   <link rel="self" type="application/atom+xml" href="https://sjeap.github.io/web-feed/atom/feed-tagesschau-topthemen.xml"/>
-  <updated>2026-12-11T21:11:57Z</updated>
+  <updated>2026-12-12T19:56:03Z</updated>
   <author>
     <name>tagesschau – Die wichtigsten Nachrichten</name>
   </author>
   <generator uri="https://github.com/sjeap/web-feed">web-feed</generator>
     <entry>
-      <title>Klingbeil kandidiert nicht wieder als SPD-Chef</title>
-      <id>https://www.tagesschau.de/inland/klingbeil-spd-vorsitz-100.html</id>
-      <link rel="alternate" href="https://www.tagesschau.de/inland/klingbeil-spd-vorsitz-100.html"/>
-      <updated>2026-12-11T21:11:57Z</updated>
-      <published>2026-12-11T21:11:57Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/c6e13094-5432-406b-9649-3788c92e75a5/AAABomXjQ3k/AAABnSSvrFg/16x9-big/klingbeil-494.jpg?width=1280"/>
-      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/c6e13094-5432-406b-9649-3788c92e75a5/AAABomXjQ3k/AAABnSSvrFg/16x9-big/klingbeil-494.jpg?width=1280" alt="Klingbeil kandidiert nicht wieder als SPD-Chef"/><p>Klingbeil kandidiert nicht wieder als SPD-Chef</p>]]></content>
+      <title>Bundesweite Proteste: Zehntausende fordern AfD-Prüfverfahren</title>
+      <id>https://www.tagesschau.de/inland/gesellschaft/anti-afd-demonstrationen-100.html</id>
+      <link rel="alternate" href="https://www.tagesschau.de/inland/gesellschaft/anti-afd-demonstrationen-100.html"/>
+      <updated>2026-12-12T19:56:03Z</updated>
+      <published>2026-12-12T19:56:03Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/51d41dc4-712f-44fb-89a9-75160b3a4c3d/AAABomrI8Gg/AAABnSSvrFg/16x9-big/demonstration-hamburg-110.jpg?width=1280"/>
+      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/51d41dc4-712f-44fb-89a9-75160b3a4c3d/AAABomrI8Gg/AAABnSSvrFg/16x9-big/demonstration-hamburg-110.jpg?width=1280" alt="Bundesweite Proteste: Zehntausende fordern AfD-Prüfverfahren"/><p>Bundesweite Proteste: Zehntausende fordern AfD-Prüfverfahren</p>]]></content>
     </entry>
     <entry>
-      <title>Putin stimmt laut Trump zwei Feuerpausen zu</title>
-      <id>https://www.tagesschau.de/ausland/amerika/trump-putin-feuerpause-100.html</id>
-      <link rel="alternate" href="https://www.tagesschau.de/ausland/amerika/trump-putin-feuerpause-100.html"/>
-      <updated>2026-12-11T21:11:57Z</updated>
-      <published>2026-12-11T21:11:57Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/9529bd48-dd16-4734-a442-58358ce3336a/AAABohL7BTM/AAABnSSvrFg/16x9-big/donald-trump-1018.jpg?width=1280"/>
-      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/9529bd48-dd16-4734-a442-58358ce3336a/AAABohL7BTM/AAABnSSvrFg/16x9-big/donald-trump-1018.jpg?width=1280" alt="Putin stimmt laut Trump zwei Feuerpausen zu"/><p>Putin stimmt laut Trump zwei Feuerpausen zu</p>]]></content>
+      <title>Ist die Unabhängigkeit der Gerichte in Sachsen-Anhalt in Gefahr?</title>
+      <id>https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-gerichte-100.html</id>
+      <link rel="alternate" href="https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-gerichte-100.html"/>
+      <updated>2026-12-12T19:56:03Z</updated>
+      <published>2026-12-12T19:56:03Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/d856747c-6ab3-43df-a5ab-f151af4b15bb/AAABle-TsyM/AAABnSSvrFg/16x9-big/recht-symbol-101.jpg?width=1280"/>
+      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/d856747c-6ab3-43df-a5ab-f151af4b15bb/AAABle-TsyM/AAABnSSvrFg/16x9-big/recht-symbol-101.jpg?width=1280" alt="Ist die Unabhängigkeit der Gerichte in Sachsen-Anhalt in Gefahr?"/><p>Ist die Unabhängigkeit der Gerichte in Sachsen-Anhalt in Gefahr?</p>]]></content>
     </entry>
     <entry>
-      <title>Ukraine: Tote bei Angriff auf Bus - Autoexplosion in Kiew</title>
-      <id>https://www.tagesschau.de/ausland/europa/ukraine-bus-explosion-kiew-100.html</id>
-      <link rel="alternate" href="https://www.tagesschau.de/ausland/europa/ukraine-bus-explosion-kiew-100.html"/>
-      <updated>2026-12-11T21:11:57Z</updated>
-      <published>2026-12-11T21:11:57Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/75b41025-3669-4ec1-a882-303983bac068/AAABomZsCVs/AAABnSSvrFg/16x9-big/bus-saporischschja-100.jpg?width=1280"/>
-      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/75b41025-3669-4ec1-a882-303983bac068/AAABomZsCVs/AAABnSSvrFg/16x9-big/bus-saporischschja-100.jpg?width=1280" alt="Ukraine: Tote bei Angriff auf Bus - Autoexplosion in Kiew"/><p>Ukraine: Tote bei Angriff auf Bus - Autoexplosion in Kiew</p>]]></content>
+      <title>SPD-Präsidium: Schwesig darf ihren Co-Chef selbst vorschlagen</title>
+      <id>https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-suche-100.html</id>
+      <link rel="alternate" href="https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-suche-100.html"/>
+      <updated>2026-12-12T19:56:03Z</updated>
+      <published>2026-12-12T19:56:03Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/4a6a575e-5a2e-4100-b5c1-773f1d54f594/AAABompflLY/AAABnSSvrFg/16x9-big/schwesig-430.jpg?width=1280"/>
+      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/4a6a575e-5a2e-4100-b5c1-773f1d54f594/AAABompflLY/AAABnSSvrFg/16x9-big/schwesig-430.jpg?width=1280" alt="SPD-Präsidium: Schwesig darf ihren Co-Chef selbst vorschlagen"/><p>SPD-Präsidium: Schwesig darf ihren Co-Chef selbst vorschlagen</p>]]></content>
     </entry>
     <entry>
-      <title>Russische Teams werden von Sportwettbewerben in EU verbannt</title>
-      <id>https://www.tagesschau.de/ausland/europa/russland-sportler-eu-sanktionen-100.html</id>
-      <link rel="alternate" href="https://www.tagesschau.de/ausland/europa/russland-sportler-eu-sanktionen-100.html"/>
-      <updated>2026-12-11T21:11:57Z</updated>
-      <published>2026-12-11T21:11:57Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/6bd946cf-9805-40a8-a626-71542c358c35/AAABomY2H2E/AAABnSSvrFg/16x9-big/russland-sport-flagge-102.jpg?width=1280"/>
-      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/6bd946cf-9805-40a8-a626-71542c358c35/AAABomY2H2E/AAABnSSvrFg/16x9-big/russland-sport-flagge-102.jpg?width=1280" alt="Russische Teams werden von Sportwettbewerben in EU verbannt"/><p>Russische Teams werden von Sportwettbewerben in EU verbannt</p>]]></content>
+      <title>Serbien: Tote und mehr als 1.700 Verletzte bei Explosionen in Sprengstofffabrik</title>
+      <id>https://www.tagesschau.de/ausland/europa/serbien-explosion-ruestungsfabrik-tote-verletzte-100.html</id>
+      <link rel="alternate" href="https://www.tagesschau.de/ausland/europa/serbien-explosion-ruestungsfabrik-tote-verletzte-100.html"/>
+      <updated>2026-12-12T19:56:03Z</updated>
+      <published>2026-12-12T19:56:03Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/d003f220-443d-480a-9204-5bfe13b1df33/AAABommr9CE/AAABnSSvrFg/16x9-big/feuer-zerstoerter-gebauedekomplex-100.jpg?width=1280"/>
+      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/d003f220-443d-480a-9204-5bfe13b1df33/AAABommr9CE/AAABnSSvrFg/16x9-big/feuer-zerstoerter-gebauedekomplex-100.jpg?width=1280" alt="Serbien: Tote und mehr als 1.700 Verletzte bei Explosionen in Sprengstofffabrik"/><p>Serbien: Tote und mehr als 1.700 Verletzte bei Explosionen in Sprengstofffabrik</p>]]></content>
     </entry>
     <entry>
-      <title>Internationale Glückwünsche an Israels neuen Premier Eisenkot</title>
-      <id>https://www.tagesschau.de/ausland/asien/israel-regierungswechsel-eisenkot-reaktionen-100.html</id>
-      <link rel="alternate" href="https://www.tagesschau.de/ausland/asien/israel-regierungswechsel-eisenkot-reaktionen-100.html"/>
-      <updated>2026-12-11T21:11:57Z</updated>
-      <published>2026-12-11T21:11:57Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/37618555-fa22-4a5c-a06d-7401a68f034e/AAABomVsjSk/AAABnSSvrFg/16x9-big/israel-eisenkot-108.jpg?width=1280"/>
-      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/37618555-fa22-4a5c-a06d-7401a68f034e/AAABomVsjSk/AAABnSSvrFg/16x9-big/israel-eisenkot-108.jpg?width=1280" alt="Internationale Glückwünsche an Israels neuen Premier Eisenkot"/><p>Internationale Glückwünsche an Israels neuen Premier Eisenkot</p>]]></content>
+      <title>Belgien: Regierung von De Wever tritt nach Haushaltsstreit zurück</title>
+      <id>https://www.tagesschau.de/ausland/europa/belgien-ruecktritt-regierung-haushalt-100.html</id>
+      <link rel="alternate" href="https://www.tagesschau.de/ausland/europa/belgien-ruecktritt-regierung-haushalt-100.html"/>
+      <updated>2026-12-12T19:56:03Z</updated>
+      <published>2026-12-12T19:56:03Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/4a55202a-6bc9-4b40-b307-b206371b2818/AAABomq5QuI/AAABnSSvrFg/16x9-big/bart-de-wever-106.jpg?width=1280"/>
+      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/4a55202a-6bc9-4b40-b307-b206371b2818/AAABomq5QuI/AAABnSSvrFg/16x9-big/bart-de-wever-106.jpg?width=1280" alt="Belgien: Regierung von De Wever tritt nach Haushaltsstreit zurück"/><p>Belgien: Regierung von De Wever tritt nach Haushaltsstreit zurück</p>]]></content>
     </entry>
 </feed>
