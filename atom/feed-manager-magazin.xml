@@ -5,18 +5,27 @@
   <id>https://sjeap.github.io/web-feed/atom/feed-manager-magazin.xml</id>
   <link rel="alternate" href="https://www.manager-magazin.de/schlagzeilen/"/>
   <link rel="self" type="application/atom+xml" href="https://sjeap.github.io/web-feed/atom/feed-manager-magazin.xml"/>
-  <updated>2026-12-14T21:22:06Z</updated>
+  <updated>2026-12-16T00:36:39Z</updated>
   <author>
     <name>Manager Magazin – Der … im Überblick</name>
   </author>
   <generator uri="https://github.com/sjeap/web-feed">web-feed</generator>
     <entry>
-      <title>Der Tag im Überblick Einblick bei Helsing und enttäuschte BYD-Kunden Von Mirjam Hecking 16.28 Uhr &amp;bull; Über uns &amp;bull; 4 Min Zur Merkliste hinzufügen</title>
+      <title>Der Dienstag im Überblick Noch mehr Spardruck bei Cariad, weiterer Ärger um Reiches Altlasten Von Claudia Witte 15. Dezember, 15.51 Uhr &amp;bull; Über uns &amp;bull; 5 Min Zur Merkliste hinzufügen</title>
+      <id>https://www.manager-magazin.de/ueber-uns/cariad-in-noch-groesseren-schwierigkeiten-weiterer-aerger-um-reiches-altlasten-drama-um-einen-mittelstaendischen-hundefutterhersteller-a-0b162035-7c35-463b-91a8-84571726af18</id>
+      <link rel="alternate" href="https://www.manager-magazin.de/ueber-uns/cariad-in-noch-groesseren-schwierigkeiten-weiterer-aerger-um-reiches-altlasten-drama-um-einen-mittelstaendischen-hundefutterhersteller-a-0b162035-7c35-463b-91a8-84571726af18"/>
+      <updated>2026-12-16T00:36:39Z</updated>
+      <published>2026-12-16T00:36:39Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://cdn.prod.www.manager-magazin.de/images/29db56c5-8e04-47f5-a85a-1dfa101802ad_w56_r1_fpx47_fpy51.jpg"/>
+      <content type="html"><![CDATA[<img src="https://cdn.prod.www.manager-magazin.de/images/29db56c5-8e04-47f5-a85a-1dfa101802ad_w56_r1_fpx47_fpy51.jpg" alt="Claudia Witte"/><p>Der Dienstag im Überblick Noch mehr Spardruck bei Cariad, weiterer Ärger um Reiches Altlasten Von Claudia Witte 15. Dezember, 15.51 Uhr &amp;bull; Über uns &amp;bull; 5 Min Zur Merkliste hinzufügen</p>]]></content>
+    </entry>
+    <entry>
+      <title>Der Tag im Überblick Einblick bei Helsing und enttäuschte BYD-Kunden Von Mirjam Hecking 14. Dezember, 16.28 Uhr &amp;bull; Über uns &amp;bull; 4 Min Zur Merkliste hinzufügen</title>
       <id>https://www.manager-magazin.de/ueber-uns/byd-kommt-kunden-des-autohaendlers-koenig-offenbar-nicht-entgegen-neuer-designchef-bei-bmw-schoener-shoppen-lassen-im-kadewe-a-8c2bc5e3-779d-4929-9d08-944a7019b84e</id>
       <link rel="alternate" href="https://www.manager-magazin.de/ueber-uns/byd-kommt-kunden-des-autohaendlers-koenig-offenbar-nicht-entgegen-neuer-designchef-bei-bmw-schoener-shoppen-lassen-im-kadewe-a-8c2bc5e3-779d-4929-9d08-944a7019b84e"/>
-      <updated>2026-12-14T21:22:06Z</updated>
-      <published>2026-12-14T21:22:06Z</published>
+      <updated>2026-12-16T00:36:39Z</updated>
+      <published>2026-12-16T00:36:39Z</published>
       <link rel="enclosure" type="image/jpeg" href="https://cdn.prod.www.manager-magazin.de/images/0796c8ab-2113-4b8a-aaaf-9e00ccc69dec_w56_r1_fpx48.96_fpy44.99.jpg"/>
-      <content type="html"><![CDATA[<img src="https://cdn.prod.www.manager-magazin.de/images/0796c8ab-2113-4b8a-aaaf-9e00ccc69dec_w56_r1_fpx48.96_fpy44.99.jpg" alt="Mirjam Hecking"/><p>Der Tag im Überblick Einblick bei Helsing und enttäuschte BYD-Kunden Von Mirjam Hecking 16.28 Uhr &amp;bull; Über uns &amp;bull; 4 Min Zur Merkliste hinzufügen</p>]]></content>
+      <content type="html"><![CDATA[<img src="https://cdn.prod.www.manager-magazin.de/images/0796c8ab-2113-4b8a-aaaf-9e00ccc69dec_w56_r1_fpx48.96_fpy44.99.jpg" alt="Mirjam Hecking"/><p>Der Tag im Überblick Einblick bei Helsing und enttäuschte BYD-Kunden Von Mirjam Hecking 14. Dezember, 16.28 Uhr &amp;bull; Über uns &amp;bull; 4 Min Zur Merkliste hinzufügen</p>]]></content>
     </entry>
 </feed>
