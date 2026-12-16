@@ -5,44 +5,44 @@
   <id>https://sjeap.github.io/web-feed/atom/feed-tagesschau-topthemen.xml</id>
   <link rel="alternate" href="https://www.tagesschau.de/"/>
   <link rel="self" type="application/atom+xml" href="https://sjeap.github.io/web-feed/atom/feed-tagesschau-topthemen.xml"/>
-  <updated>2026-12-16T15:32:15Z</updated>
+  <updated>2026-12-16T23:09:26Z</updated>
   <author>
     <name>tagesschau – Die wichtigsten Nachrichten</name>
   </author>
   <generator uri="https://github.com/sjeap/web-feed">web-feed</generator>
     <entry>
-      <title>Sachsen-Anhalt: Landtag stimmt für Antrag zur Kündigung von Medienstaatsverträgen</title>
-      <id>https://www.tagesschau.de/eilmeldung/eilmeldung-afd-sachsen-anhalt-medienstaatsvertraege-kuendigung-100.html</id>
-      <link rel="alternate" href="https://www.tagesschau.de/eilmeldung/eilmeldung-afd-sachsen-anhalt-medienstaatsvertraege-kuendigung-100.html"/>
-      <updated>2026-12-16T15:32:15Z</updated>
-      <published>2026-12-16T15:32:15Z</published>
+      <title>Neue SPD-Führung: Schwesig tritt mit Heil für Doppelspitze an</title>
+      <id>https://www.tagesschau.de/inland/innenpolitik/schwesig-heil-spd-spitze-102.html</id>
+      <link rel="alternate" href="https://www.tagesschau.de/inland/innenpolitik/schwesig-heil-spd-spitze-102.html"/>
+      <updated>2026-12-16T23:09:26Z</updated>
+      <published>2026-12-16T23:09:26Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/65b2e04b-e548-4d0e-b94d-9d957d9fa5e1/AAABon5cZMk/AAABnSSvrFg/16x9-big/schwesig-heil-102.jpg?width=1280"/>
+      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/65b2e04b-e548-4d0e-b94d-9d957d9fa5e1/AAABon5cZMk/AAABnSSvrFg/16x9-big/schwesig-heil-102.jpg?width=1280" alt="Neue SPD-Führung: Schwesig tritt mit Heil für Doppelspitze an"/><p>Neue SPD-Führung: Schwesig tritt mit Heil für Doppelspitze an</p>]]></content>
+    </entry>
+    <entry>
+      <title>Sachsen-Anhalt: Landtag bringt Kündigung von Medienstaatsverträgen auf den Weg</title>
+      <id>https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-medienstaatsvertraege-kuendigung-100.html</id>
+      <link rel="alternate" href="https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-medienstaatsvertraege-kuendigung-100.html"/>
+      <updated>2026-12-16T23:09:26Z</updated>
+      <published>2026-12-16T23:09:26Z</published>
       <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/254bd01c-de4a-4708-8d3b-269d34309a37/AAABon9im84/AAABnSSvrFg/16x9-big/landtag-sachsen-anhalt-408.jpg?width=1280"/>
-      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/254bd01c-de4a-4708-8d3b-269d34309a37/AAABon9im84/AAABnSSvrFg/16x9-big/landtag-sachsen-anhalt-408.jpg?width=1280" alt="Sachsen-Anhalt: Landtag stimmt für Antrag zur Kündigung von Medienstaatsverträgen"/><p>Sachsen-Anhalt: Landtag stimmt für Antrag zur Kündigung von Medienstaatsverträgen</p>]]></content>
+      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/254bd01c-de4a-4708-8d3b-269d34309a37/AAABon9im84/AAABnSSvrFg/16x9-big/landtag-sachsen-anhalt-408.jpg?width=1280" alt="Sachsen-Anhalt: Landtag bringt Kündigung von Medienstaatsverträgen auf den Weg"/><p>Sachsen-Anhalt: Landtag bringt Kündigung von Medienstaatsverträgen auf den Weg</p>]]></content>
     </entry>
     <entry>
       <title>Reiche verstärkt Gasvorsorge für den Winter</title>
       <id>https://www.tagesschau.de/wirtschaft/energie/gasversorgung-reiche-winter-100.html</id>
       <link rel="alternate" href="https://www.tagesschau.de/wirtschaft/energie/gasversorgung-reiche-winter-100.html"/>
-      <updated>2026-12-16T15:32:15Z</updated>
-      <published>2026-12-16T15:32:15Z</published>
+      <updated>2026-12-16T23:09:26Z</updated>
+      <published>2026-12-16T23:09:26Z</published>
       <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/84b2782d-3ce0-41d3-b8fe-89aee6ccf69b/AAABon7PT7I/AAABnSSvrFg/16x9-big/reiche-260.jpg?width=1280"/>
       <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/84b2782d-3ce0-41d3-b8fe-89aee6ccf69b/AAABon7PT7I/AAABnSSvrFg/16x9-big/reiche-260.jpg?width=1280" alt="Reiche verstärkt Gasvorsorge für den Winter"/><p>Reiche verstärkt Gasvorsorge für den Winter</p>]]></content>
-    </entry>
-    <entry>
-      <title>Neue SPD-Führung: Schwesig für Doppelspitze mit Heil</title>
-      <id>https://www.tagesschau.de/inland/innenpolitik/schwesig-heil-spd-spitze-100.html</id>
-      <link rel="alternate" href="https://www.tagesschau.de/inland/innenpolitik/schwesig-heil-spd-spitze-100.html"/>
-      <updated>2026-12-16T15:32:15Z</updated>
-      <published>2026-12-16T15:32:15Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/65b2e04b-e548-4d0e-b94d-9d957d9fa5e1/AAABon5cZMk/AAABnSSvrFg/16x9-big/schwesig-heil-102.jpg?width=1280"/>
-      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/65b2e04b-e548-4d0e-b94d-9d957d9fa5e1/AAABon5cZMk/AAABnSSvrFg/16x9-big/schwesig-heil-102.jpg?width=1280" alt="Neue SPD-Führung: Schwesig für Doppelspitze mit Heil"/><p>Neue SPD-Führung: Schwesig für Doppelspitze mit Heil</p>]]></content>
     </entry>
     <entry>
       <title>Ab heute gilt der digitale Führerschein</title>
       <id>https://www.tagesschau.de/inland/innenpolitik/digitaler-fuehrerschein-116.html</id>
       <link rel="alternate" href="https://www.tagesschau.de/inland/innenpolitik/digitaler-fuehrerschein-116.html"/>
-      <updated>2026-12-16T15:32:15Z</updated>
-      <published>2026-12-16T15:32:15Z</published>
+      <updated>2026-12-16T23:09:26Z</updated>
+      <published>2026-12-16T23:09:26Z</published>
       <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/c2272841-d584-4b37-9464-09d35c515929/AAABon5OxGQ/AAABnSSvrFg/16x9-big/fuehrerschein-fahrzeugschein-digital-100.jpg?width=1280"/>
       <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/c2272841-d584-4b37-9464-09d35c515929/AAABon5OxGQ/AAABnSSvrFg/16x9-big/fuehrerschein-fahrzeugschein-digital-100.jpg?width=1280" alt="Ab heute gilt der digitale Führerschein"/><p>Ab heute gilt der digitale Führerschein</p>]]></content>
     </entry>
@@ -50,9 +50,9 @@
       <title>Gender Pay Gap 2026 leicht verringert</title>
       <id>https://www.tagesschau.de/wirtschaft/finanzen/gender-pay-gap-gesunken-100.html</id>
       <link rel="alternate" href="https://www.tagesschau.de/wirtschaft/finanzen/gender-pay-gap-gesunken-100.html"/>
-      <updated>2026-12-16T15:32:15Z</updated>
-      <published>2026-12-16T15:32:15Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/44ffc2c0-0bac-4a73-bf26-5cf22fc6aa4d/AAABon4G33Q/AAABnSSvrFg/16x9-big/gender-pay-gap-148.jpg?width=1280"/>
-      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/44ffc2c0-0bac-4a73-bf26-5cf22fc6aa4d/AAABon4G33Q/AAABnSSvrFg/16x9-big/gender-pay-gap-148.jpg?width=1280" alt="Gender Pay Gap 2026 leicht verringert"/><p>Gender Pay Gap 2026 leicht verringert</p>]]></content>
+      <updated>2026-12-16T23:09:26Z</updated>
+      <published>2026-12-16T23:09:26Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/69d2f50e-03a0-4dd7-a3c6-256ced5553ec/AAABldovaj8/AAABnSSvrFg/16x9-big/frauen-fuehrungskraefte-108.jpg?width=1280"/>
+      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/69d2f50e-03a0-4dd7-a3c6-256ced5553ec/AAABldovaj8/AAABnSSvrFg/16x9-big/frauen-fuehrungskraefte-108.jpg?width=1280" alt="Gender Pay Gap 2026 leicht verringert"/><p>Gender Pay Gap 2026 leicht verringert</p>]]></content>
     </entry>
 </feed>
