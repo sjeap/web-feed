@@ -5,11 +5,47 @@
   <id>https://sjeap.github.io/web-feed/atom/feed-correctiv-faktencheck.xml</id>
   <link rel="alternate" href="https://correctiv.org/faktencheck/neueste-artikel/"/>
   <link rel="self" type="application/atom+xml" href="https://sjeap.github.io/web-feed/atom/feed-correctiv-faktencheck.xml"/>
-  <updated>2026-12-11T00:00:00Z</updated>
+  <updated>2026-12-15T00:00:00Z</updated>
   <author>
     <name>CORRECTIV – Neueste Faktenchecks</name>
   </author>
   <generator uri="https://github.com/sjeap/web-feed">web-feed</generator>
+    <entry>
+      <title>Video mit Heidi Reichinnek, die auf AfD-Puppe einsticht, ist gefälscht</title>
+      <id>https://correctiv.org/faktencheck/2026/12/15/video-mit-heidi-reichinnek-die-auf-afd-puppe-einsticht-ist-gefaelscht/</id>
+      <link rel="alternate" href="https://correctiv.org/faktencheck/2026/12/15/video-mit-heidi-reichinnek-die-auf-afd-puppe-einsticht-ist-gefaelscht/"/>
+      <updated>2026-12-15T00:00:00Z</updated>
+      <published>2026-12-15T00:00:00Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://correctiv.org/wp-content/uploads/2026/12/heidi-reichinnek-bundestag-afd-siegmund-scaled-e1797351118788.jpg"/>
+      <content type="html"><![CDATA[<img src="https://correctiv.org/wp-content/uploads/2026/12/heidi-reichinnek-bundestag-afd-siegmund-scaled-e1797351118788.jpg" alt="Auf Tiktok kursiert ein gefälschtes Video über Heidi Reichinnek"/><p>Video mit Heidi Reichinnek, die auf AfD-Puppe einsticht, ist gefälscht</p>]]></content>
+    </entry>
+    <entry>
+      <title>Keine pauschale „Bratwurststeuer“ für Feuerwehr- und Schulfeste</title>
+      <id>https://correctiv.org/faktencheck/2026/12/15/keine-pauschale-bratwurststeuer-ehrenamtlicher-verkauf/</id>
+      <link rel="alternate" href="https://correctiv.org/faktencheck/2026/12/15/keine-pauschale-bratwurststeuer-ehrenamtlicher-verkauf/"/>
+      <updated>2026-12-15T00:00:00Z</updated>
+      <published>2026-12-15T00:00:00Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://correctiv.org/wp-content/uploads/2026/12/pexels-ilo-frey-couleur-37684019.jpg"/>
+      <content type="html"><![CDATA[<img src="https://correctiv.org/wp-content/uploads/2026/12/pexels-ilo-frey-couleur-37684019.jpg" alt="Keine pauschale „Bratwurststeuer“ für Feuerwehr- und Schulfeste"/><p>Keine pauschale „Bratwurststeuer“ für Feuerwehr- und Schulfeste</p>]]></content>
+    </entry>
+    <entry>
+      <title>Erneuter Krypto-Scam: Günter Wallraff wurde nicht verhaftet</title>
+      <id>https://correctiv.org/faktencheck/2026/12/15/erneuter-krypto-scam-guenter-wallraff-wurde-nicht-verhaftet/</id>
+      <link rel="alternate" href="https://correctiv.org/faktencheck/2026/12/15/erneuter-krypto-scam-guenter-wallraff-wurde-nicht-verhaftet/"/>
+      <updated>2026-12-15T00:00:00Z</updated>
+      <published>2026-12-15T00:00:00Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://correctiv.org/wp-content/uploads/2026/12/tinywow_320504615_92897686-scaled-e1797328083421.jpg"/>
+      <content type="html"><![CDATA[<img src="https://correctiv.org/wp-content/uploads/2026/12/tinywow_320504615_92897686-scaled-e1797328083421.jpg" alt="Erneuter Krypto-Scam: Günter Wallraff wurde nicht verhaftet"/><p>Erneuter Krypto-Scam: Günter Wallraff wurde nicht verhaftet</p>]]></content>
+    </entry>
+    <entry>
+      <title>Spanien: Videos faschistischer Kundgebungen sind nicht am Wahlabend entstanden</title>
+      <id>https://correctiv.org/faktencheck/2026/12/14/spanien-videos-faschistischer-kundgebungen-sind-nicht-am-wahlabend-entstanden/</id>
+      <link rel="alternate" href="https://correctiv.org/faktencheck/2026/12/14/spanien-videos-faschistischer-kundgebungen-sind-nicht-am-wahlabend-entstanden/"/>
+      <updated>2026-12-14T00:00:00Z</updated>
+      <published>2026-12-14T00:00:00Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://correctiv.org/wp-content/uploads/2026/12/spanien-demo-franco.jpg"/>
+      <content type="html"><![CDATA[<img src="https://correctiv.org/wp-content/uploads/2026/12/spanien-demo-franco.jpg" alt="Mehrere Menschen stehen versammelt mit erhobenem rechtem Arm"/><p>Spanien: Videos faschistischer Kundgebungen sind nicht am Wahlabend entstanden</p>]]></content>
+    </entry>
     <entry>
       <title>KI-Video verbreitet falsche Unwetterprognosen für Deutschland</title>
       <id>https://correctiv.org/faktencheck/2026/12/11/ki-video-verbreitet-falsche-unwetterprognosen-fuer-deutschland/</id>
@@ -189,42 +225,6 @@
       <published>2026-06-17T00:00:00Z</published>
       <link rel="enclosure" type="image/jpeg" href="https://correctiv.org/wp-content/uploads/2026/06/fussball-weltmeisterschaft-wm-2026-tuerkei-australien-warnung-bundesamt-bevoelkerungsschutz-katastrophenschutz-ruhestoerung-public-viewing-scaled-e1781706361312.jpeg"/>
       <content type="html"><![CDATA[<img src="https://correctiv.org/wp-content/uploads/2026/06/fussball-weltmeisterschaft-wm-2026-tuerkei-australien-warnung-bundesamt-bevoelkerungsschutz-katastrophenschutz-ruhestoerung-public-viewing-scaled-e1781706361312.jpeg" alt="Türkische Fußballfans beim Public-Viewing der Fußball-Weltmeisterschaft 2026 in Izmir, Türkei (Symbolbild: Murat Kocabas / Middle East Images / Picture Alliance)"/><p>Amtliche Mitteilung zu Ruhestörung wegen Türkei-Spiel bei Fußball-WM ist gefälscht</p>]]></content>
-    </entry>
-    <entry>
-      <title>Angebliche neue Anti-Islam-Gesetze in Japan gibt es nicht</title>
-      <id>https://correctiv.org/faktencheck/2026/06/17/angebliche-neue-anti-islam-gesetze-in-japan-gibt-es-nicht/</id>
-      <link rel="alternate" href="https://correctiv.org/faktencheck/2026/06/17/angebliche-neue-anti-islam-gesetze-in-japan-gibt-es-nicht/"/>
-      <updated>2026-06-17T00:00:00Z</updated>
-      <published>2026-06-17T00:00:00Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://correctiv.org/wp-content/uploads/2026/06/anti-islam-gesetze-japan-faktencheck-photoshot-picturealliance-e1781701812121.jpg"/>
-      <content type="html"><![CDATA[<img src="https://correctiv.org/wp-content/uploads/2026/06/anti-islam-gesetze-japan-faktencheck-photoshot-picturealliance-e1781701812121.jpg" alt="Sanae Takaichi Premierministerin von Japan auf einem Podium"/><p>Angebliche neue Anti-Islam-Gesetze in Japan gibt es nicht</p>]]></content>
-    </entry>
-    <entry>
-      <title>Video über angeblich geplante Impfpflicht in der Schweiz führt in die Irre</title>
-      <id>https://correctiv.org/faktencheck/2026/06/16/video-ueber-angeblich-geplante-impfpflicht-in-der-schweiz-fuehrt-in-die-irre/</id>
-      <link rel="alternate" href="https://correctiv.org/faktencheck/2026/06/16/video-ueber-angeblich-geplante-impfpflicht-in-der-schweiz-fuehrt-in-die-irre/"/>
-      <updated>2026-06-16T00:00:00Z</updated>
-      <published>2026-06-16T00:00:00Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://correctiv.org/wp-content/uploads/2026/06/impfpflicht-mufid-majnun-unsplash-e1781618952361.jpg"/>
-      <content type="html"><![CDATA[<img src="https://correctiv.org/wp-content/uploads/2026/06/impfpflicht-mufid-majnun-unsplash-e1781618952361.jpg" alt="Hand hält aufgezogene Spritze, an deren Kanüle sich ein Tropfen bildet"/><p>Video über angeblich geplante Impfpflicht in der Schweiz führt in die Irre</p>]]></content>
-    </entry>
-    <entry>
-      <title>Fifa-WM: Bild von Deutschland-Fan als Hitler ist nicht echt</title>
-      <id>https://correctiv.org/faktencheck/2026/06/15/fifa-wm-bild-von-deutschland-fan-als-hitler-ist-nicht-echt/</id>
-      <link rel="alternate" href="https://correctiv.org/faktencheck/2026/06/15/fifa-wm-bild-von-deutschland-fan-als-hitler-ist-nicht-echt/"/>
-      <updated>2026-06-15T00:00:00Z</updated>
-      <published>2026-06-15T00:00:00Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://correctiv.org/wp-content/uploads/2026/06/Deutschland-Spiel-Faktencheck-Fan-202606-CORRECTIV-Symbolbild-Picture-Alliance-scaled.jpg"/>
-      <content type="html"><![CDATA[<img src="https://correctiv.org/wp-content/uploads/2026/06/Deutschland-Spiel-Faktencheck-Fan-202606-CORRECTIV-Symbolbild-Picture-Alliance-scaled.jpg" alt="Fifa-WM: Bild von Deutschland-Fan als Hitler ist nicht echt"/><p>Fifa-WM: Bild von Deutschland-Fan als Hitler ist nicht echt</p>]]></content>
-    </entry>
-    <entry>
-      <title>Szene von in Einkaufswagen „eingesperrten“ Polizisten war gespielt</title>
-      <id>https://correctiv.org/faktencheck/2026/06/12/szene-von-in-einkaufswagen-eingesperrten-polizisten-war-gespielt/</id>
-      <link rel="alternate" href="https://correctiv.org/faktencheck/2026/06/12/szene-von-in-einkaufswagen-eingesperrten-polizisten-war-gespielt/"/>
-      <updated>2026-06-12T00:00:00Z</updated>
-      <published>2026-06-12T00:00:00Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://correctiv.org/wp-content/uploads/2026/06/Symbolbild_Faktencheck_CORRECTIV_Picture-Alliance-scaled.jpg"/>
-      <content type="html"><![CDATA[<img src="https://correctiv.org/wp-content/uploads/2026/06/Symbolbild_Faktencheck_CORRECTIV_Picture-Alliance-scaled.jpg" alt="Einkaufswagen"/><p>Szene von in Einkaufswagen „eingesperrten“ Polizisten war gespielt</p>]]></content>
     </entry>
     <entry>
       <title>Parken beim Supermarkt: Keine deutschlandweite Gebühr geplant</title>
