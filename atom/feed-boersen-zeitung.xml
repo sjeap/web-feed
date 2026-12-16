@@ -5,11 +5,74 @@
   <id>https://sjeap.github.io/web-feed/atom/feed-boersen-zeitung.xml</id>
   <link rel="alternate" href="https://www.boersen-zeitung.de/"/>
   <link rel="self" type="application/atom+xml" href="https://sjeap.github.io/web-feed/atom/feed-boersen-zeitung.xml"/>
-  <updated>2026-12-15T16:35:36Z</updated>
+  <updated>2026-12-16T14:56:19Z</updated>
   <author>
     <name>Börsen-Zeitung – Meinung &amp; Analyse</name>
   </author>
   <generator uri="https://github.com/sjeap/web-feed">web-feed</generator>
+    <entry>
+      <title>Schnäppchenjäger am Start</title>
+      <id>0d7eeaea-6b46-4e33-8487-28679936fefb</id>
+      <link rel="alternate" href="https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/gerresheimer-schnaeppchenjaeger-am-start"/>
+      <updated>2026-12-16T14:56:19Z</updated>
+      <published>2026-12-16T14:56:19Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/0d7eeaea-6b46-4e33-8487-28679936fefb/thumbnails/6c661019-fe9d-45de-8f32-ad2b5977cdb4.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
+      <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/0d7eeaea-6b46-4e33-8487-28679936fefb/thumbnails/6c661019-fe9d-45de-8f32-ad2b5977cdb4.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="Schnäppchenjäger am Start"/><p>Schnäppchenjäger am Start</p>]]></content>
+    </entry>
+    <entry>
+      <title>Der Dax verliert gegen das Sparbuch</title>
+      <id>2cd1269c-096e-4e49-8771-536e447d6c6a</id>
+      <link rel="alternate" href="https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/der-dax-verliert-gegen-das-sparbuch"/>
+      <updated>2026-12-16T14:31:44Z</updated>
+      <published>2026-12-16T14:31:44Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/2cd1269c-096e-4e49-8771-536e447d6c6a/thumbnails/7afef4b3-e9af-434c-8a42-b3fc79eafd3c-0-0-2560-1580.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
+      <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/2cd1269c-096e-4e49-8771-536e447d6c6a/thumbnails/7afef4b3-e9af-434c-8a42-b3fc79eafd3c-0-0-2560-1580.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="Der Dax verliert gegen das Sparbuch"/><p>Der Dax verliert gegen das Sparbuch</p>]]></content>
+    </entry>
+    <entry>
+      <title>Pragmatismus statt Glaubenskrieg</title>
+      <id>3dc177c3-d3cc-436c-804b-3505de9ded2c</id>
+      <link rel="alternate" href="https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/union-investment-pragmatismus-statt-glaubenskrieg"/>
+      <updated>2026-12-16T13:42:47Z</updated>
+      <published>2026-12-16T13:42:47Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/3dc177c3-d3cc-436c-804b-3505de9ded2c/thumbnails/7400bf34-1776-4af3-83ad-b315a9df4287.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
+      <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/3dc177c3-d3cc-436c-804b-3505de9ded2c/thumbnails/7400bf34-1776-4af3-83ad-b315a9df4287.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="Pragmatismus statt Glaubenskrieg"/><p>Pragmatismus statt Glaubenskrieg</p>]]></content>
+    </entry>
+    <entry>
+      <title>Japans Schiffbau versucht das Comeback</title>
+      <id>0bccbdec-2ebc-4366-b69e-37ad8f3977e2</id>
+      <link rel="alternate" href="https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/japans-schiffbau-versucht-comeback"/>
+      <updated>2026-12-16T08:46:33Z</updated>
+      <published>2026-12-16T08:46:33Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/0bccbdec-2ebc-4366-b69e-37ad8f3977e2/thumbnails/ba686091-d911-43b1-9d99-8c74908c4d07-0-0-2560-1547.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
+      <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/0bccbdec-2ebc-4366-b69e-37ad8f3977e2/thumbnails/ba686091-d911-43b1-9d99-8c74908c4d07-0-0-2560-1547.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="Japans Schiffbau versucht das Comeback"/><p>Japans Schiffbau versucht das Comeback</p>]]></content>
+    </entry>
+    <entry>
+      <title>Die Empire City erlebt einen gewalttätigen Advent</title>
+      <id>4b063ba7-7559-4c9e-8c87-5bd66b6fa7cb</id>
+      <link rel="alternate" href="https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/die-empire-city-erlebt-einen-gewalttaetigen-advent"/>
+      <updated>2026-12-16T08:34:18Z</updated>
+      <published>2026-12-16T08:34:18Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/4b063ba7-7559-4c9e-8c87-5bd66b6fa7cb/thumbnails/00657170-0cbf-4ef4-a716-1b09dc649fe5-0-0-2560-1707.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
+      <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/4b063ba7-7559-4c9e-8c87-5bd66b6fa7cb/thumbnails/00657170-0cbf-4ef4-a716-1b09dc649fe5-0-0-2560-1707.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="Die Empire City erlebt einen gewalttätigen Advent"/><p>Die Empire City erlebt einen gewalttätigen Advent</p>]]></content>
+    </entry>
+    <entry>
+      <title>Partner in der Krise</title>
+      <id>80467e1f-658d-4603-aaaa-1177532259f3</id>
+      <link rel="alternate" href="https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/partner-in-der-krise"/>
+      <updated>2026-12-16T08:28:49Z</updated>
+      <published>2026-12-16T08:28:49Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/80467e1f-658d-4603-aaaa-1177532259f3/thumbnails/09a5115e-b862-4bcf-828f-58404d63f1e2.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
+      <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/80467e1f-658d-4603-aaaa-1177532259f3/thumbnails/09a5115e-b862-4bcf-828f-58404d63f1e2.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="Partner in der Krise"/><p>Partner in der Krise</p>]]></content>
+    </entry>
+    <entry>
+      <title>Mangel an „investierbaren“ Großprojekten</title>
+      <id>1f48fce4-1569-4e4c-be22-ecbe5fd76140</id>
+      <link rel="alternate" href="https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/mangel-an-investierbaren-grossprojekten"/>
+      <updated>2026-12-16T07:03:00Z</updated>
+      <published>2026-12-16T07:03:00Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/1f48fce4-1569-4e4c-be22-ecbe5fd76140/thumbnails/b9e956d6-8b5e-4d76-943e-cb8589fc3b66.png?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
+      <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/1f48fce4-1569-4e4c-be22-ecbe5fd76140/thumbnails/b9e956d6-8b5e-4d76-943e-cb8589fc3b66.png?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="Mangel an „investierbaren“ Großprojekten"/><p>Mangel an „investierbaren“ Großprojekten</p>]]></content>
+    </entry>
     <entry>
       <title>Wie rette ich mein Immobilieninvestment in Berlin?</title>
       <id>aa73f6d0-1706-4577-85b3-00d93e29d1b5</id>
@@ -171,50 +234,5 @@
       <published>2026-12-11T16:56:12Z</published>
       <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/ffe0cf44-7847-44d0-8c9f-1850a43109a9/thumbnails/e56ce424-795e-41fa-b34a-d633a834c591-0-0-2560-1705.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
       <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/ffe0cf44-7847-44d0-8c9f-1850a43109a9/thumbnails/e56ce424-795e-41fa-b34a-d633a834c591-0-0-2560-1705.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="US-Regulatoren destabilisieren Finanzsystem ohne jede Not"/><p>US-Regulatoren destabilisieren Finanzsystem ohne jede Not</p>]]></content>
-    </entry>
-    <entry>
-      <title>Trumps Börsenpolitik findet nach Peking</title>
-      <id>63558e82-feec-4605-84ae-b9de597f530e</id>
-      <link rel="alternate" href="https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/trumps-boersenpolitik-findet-nach-peking"/>
-      <updated>2026-12-11T14:52:43Z</updated>
-      <published>2026-12-11T14:52:43Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/63558e82-feec-4605-84ae-b9de597f530e/thumbnails/78b3d5e1-289d-48ae-8b44-fab2cbf5a5d8-0-0-2560-1707.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
-      <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/63558e82-feec-4605-84ae-b9de597f530e/thumbnails/78b3d5e1-289d-48ae-8b44-fab2cbf5a5d8-0-0-2560-1707.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="Trumps Börsenpolitik findet nach Peking"/><p>Trumps Börsenpolitik findet nach Peking</p>]]></content>
-    </entry>
-    <entry>
-      <title>Europa geht in die Fusionsoffensive</title>
-      <id>f4d39f65-4d95-4c66-8f6f-4b7243e46829</id>
-      <link rel="alternate" href="https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/europa-geht-in-die-fusionsoffensive"/>
-      <updated>2026-12-11T10:21:33Z</updated>
-      <published>2026-12-11T10:21:33Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/f4d39f65-4d95-4c66-8f6f-4b7243e46829/thumbnails/c86cecd4-0880-45ae-b675-b2efe90110e1-0-943-2231-1616.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
-      <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/f4d39f65-4d95-4c66-8f6f-4b7243e46829/thumbnails/c86cecd4-0880-45ae-b675-b2efe90110e1-0-943-2231-1616.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="Europa geht in die Fusionsoffensive"/><p>Europa geht in die Fusionsoffensive</p>]]></content>
-    </entry>
-    <entry>
-      <title>Zeit gekauft, Probleme behalten</title>
-      <id>42ff5fa4-a3d0-4993-838f-cedbbd31cc43</id>
-      <link rel="alternate" href="https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/zeit-gekauft-probleme-behalten"/>
-      <updated>2026-12-10T15:55:15Z</updated>
-      <published>2026-12-10T15:55:15Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/42ff5fa4-a3d0-4993-838f-cedbbd31cc43/thumbnails/b170d548-a37e-4d27-aee7-449b9ebdaa68-0-0-2560-1707.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
-      <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/42ff5fa4-a3d0-4993-838f-cedbbd31cc43/thumbnails/b170d548-a37e-4d27-aee7-449b9ebdaa68-0-0-2560-1707.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="Zeit gekauft, Probleme behalten"/><p>Zeit gekauft, Probleme behalten</p>]]></content>
-    </entry>
-    <entry>
-      <title>Jensen Huang spielt mit seinem Gehalts-Dollar Kopf oder Zahl</title>
-      <id>d12ec6c3-79ed-46c7-b051-aec9732960f4</id>
-      <link rel="alternate" href="https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/jensen-huang-spielt-mit-seinem-gehalts-dollar-kopf-oder-zahl"/>
-      <updated>2026-12-10T15:05:42Z</updated>
-      <published>2026-12-10T15:05:42Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/d12ec6c3-79ed-46c7-b051-aec9732960f4/thumbnails/83025ef1-01aa-431a-acc8-cb9efcfe235f-0-0-2560-1763.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
-      <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/d12ec6c3-79ed-46c7-b051-aec9732960f4/thumbnails/83025ef1-01aa-431a-acc8-cb9efcfe235f-0-0-2560-1763.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="Jensen Huang spielt mit seinem Gehalts-Dollar Kopf oder Zahl"/><p>Jensen Huang spielt mit seinem Gehalts-Dollar Kopf oder Zahl</p>]]></content>
-    </entry>
-    <entry>
-      <title>In Österreich werden hohe Festbesitzanteile selbst bei Blue-Chips akzeptiert</title>
-      <id>d2abcdcc-6dda-4b18-a190-e8d587895cb1</id>
-      <link rel="alternate" href="https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/in-oesterreich-werden-hohe-festbesitzanteile-selbst-bei-blue-chips-akzeptiert"/>
-      <updated>2026-12-10T15:05:15Z</updated>
-      <published>2026-12-10T15:05:15Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/d2abcdcc-6dda-4b18-a190-e8d587895cb1/thumbnails/024b2a5c-7222-4eaf-bd11-7625958b8997.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
-      <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/d2abcdcc-6dda-4b18-a190-e8d587895cb1/thumbnails/024b2a5c-7222-4eaf-bd11-7625958b8997.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="In Österreich werden hohe Festbesitzanteile selbst bei Blue-Chips akzeptiert"/><p>In Österreich werden hohe Festbesitzanteile selbst bei Blue-Chips akzeptiert</p>]]></content>
     </entry>
 </feed>
