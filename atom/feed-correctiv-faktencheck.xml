@@ -5,11 +5,47 @@
   <id>https://sjeap.github.io/web-feed/atom/feed-correctiv-faktencheck.xml</id>
   <link rel="alternate" href="https://correctiv.org/faktencheck/neueste-artikel/"/>
   <link rel="self" type="application/atom+xml" href="https://sjeap.github.io/web-feed/atom/feed-correctiv-faktencheck.xml"/>
-  <updated>2026-12-15T00:00:00Z</updated>
+  <updated>2026-12-16T00:00:00Z</updated>
   <author>
     <name>CORRECTIV – Neueste Faktenchecks</name>
   </author>
   <generator uri="https://github.com/sjeap/web-feed">web-feed</generator>
+    <entry>
+      <title>Prügelattacke im Bus: Video ist KI-generiert</title>
+      <id>https://correctiv.org/faktencheck/2026/12/16/pruegelattacke-im-bus-video-ist-ki-generiert/</id>
+      <link rel="alternate" href="https://correctiv.org/faktencheck/2026/12/16/pruegelattacke-im-bus-video-ist-ki-generiert/"/>
+      <updated>2026-12-16T00:00:00Z</updated>
+      <published>2026-12-16T00:00:00Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://correctiv.org/wp-content/uploads/2026/12/bus-symbol-video-ki.jpg"/>
+      <content type="html"><![CDATA[<img src="https://correctiv.org/wp-content/uploads/2026/12/bus-symbol-video-ki.jpg" alt="bus-symbolbild-video-ki"/><p>Prügelattacke im Bus: Video ist KI-generiert</p>]]></content>
+    </entry>
+    <entry>
+      <title>Erzählung über Exekution in Thailand nach Vergewaltigung ist unbelegt</title>
+      <id>https://correctiv.org/faktencheck/2026/12/16/erzaehlung-ueber-exekution-in-thailand-nach-vergewaltigung-ist-unbelegt/</id>
+      <link rel="alternate" href="https://correctiv.org/faktencheck/2026/12/16/erzaehlung-ueber-exekution-in-thailand-nach-vergewaltigung-ist-unbelegt/"/>
+      <updated>2026-12-16T00:00:00Z</updated>
+      <published>2026-12-16T00:00:00Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://correctiv.org/wp-content/uploads/2026/12/unnamed-2-e1797426588158.png"/>
+      <content type="html"><![CDATA[<img src="https://correctiv.org/wp-content/uploads/2026/12/unnamed-2-e1797426588158.png" alt="Erzählung über Exekution in Thailand nach Vergewaltigung ist unbelegt"/><p>Erzählung über Exekution in Thailand nach Vergewaltigung ist unbelegt</p>]]></content>
+    </entry>
+    <entry>
+      <title>EU verbietet nicht privaten Handel mit gebrauchten PKW-Ersatzteilen</title>
+      <id>https://correctiv.org/faktencheck/2026/12/16/eu-autoersatzteile-handel/</id>
+      <link rel="alternate" href="https://correctiv.org/faktencheck/2026/12/16/eu-autoersatzteile-handel/"/>
+      <updated>2026-12-16T00:00:00Z</updated>
+      <published>2026-12-16T00:00:00Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://correctiv.org/wp-content/uploads/2026/12/automobil-mechaniker-kfz-1.jpg"/>
+      <content type="html"><![CDATA[<img src="https://correctiv.org/wp-content/uploads/2026/12/automobil-mechaniker-kfz-1.jpg" alt="Ein Mechaniker arbeitet an einer Autokarosserie in einer Halle"/><p>EU verbietet nicht privaten Handel mit gebrauchten PKW-Ersatzteilen</p>]]></content>
+    </entry>
+    <entry>
+      <title>Kein AfD-Aufmarsch: Videos zeigen Studierenden-Umzug in Frankreich</title>
+      <id>https://correctiv.org/faktencheck/2026/12/16/angeblicher-afd-aufmarsch-zeigt-studierende-in-frankreich/</id>
+      <link rel="alternate" href="https://correctiv.org/faktencheck/2026/12/16/angeblicher-afd-aufmarsch-zeigt-studierende-in-frankreich/"/>
+      <updated>2026-12-16T00:00:00Z</updated>
+      <published>2026-12-16T00:00:00Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://correctiv.org/wp-content/uploads/2026/12/AFP__20220825__32H37ZC__v1__MidRes__FranceLifestyleTourism.jpg"/>
+      <content type="html"><![CDATA[<img src="https://correctiv.org/wp-content/uploads/2026/12/AFP__20220825__32H37ZC__v1__MidRes__FranceLifestyleTourism.jpg" alt="Die Skyline von Metz (Quelle: Jean-Christophe Verhaegen / AFP)"/><p>Kein AfD-Aufmarsch: Videos zeigen Studierenden-Umzug in Frankreich</p>]]></content>
+    </entry>
     <entry>
       <title>Video mit Heidi Reichinnek, die auf AfD-Puppe einsticht, ist gefälscht</title>
       <id>https://correctiv.org/faktencheck/2026/12/15/video-mit-heidi-reichinnek-die-auf-afd-puppe-einsticht-ist-gefaelscht/</id>
@@ -189,42 +225,6 @@
       <published>2026-06-26T00:00:00Z</published>
       <link rel="enclosure" type="image/jpeg" href="https://correctiv.org/wp-content/uploads/2026/06/zvernec-jared-kushner-zaun-israel-albanien-scaled-e1782457105738.jpg"/>
       <content type="html"><![CDATA[<img src="https://correctiv.org/wp-content/uploads/2026/06/zvernec-jared-kushner-zaun-israel-albanien-scaled-e1782457105738.jpg" alt="Nahe Zvërnec waren am 6. Juni Betonfundamente eines Zaunes zu sehen"/><p>Landverkauf an Israel? Bild von Grenzschild in Albanien ist nicht echt</p>]]></content>
-    </entry>
-    <entry>
-      <title>Warum die Polizei das Trommeln auf einer Anti-Merz-Demo einschränkte</title>
-      <id>https://correctiv.org/faktencheck/hintergrund/2026/06/24/warum-die-polizei-das-trommeln-auf-einer-anti-merz-demo-einschraenkte/</id>
-      <link rel="alternate" href="https://correctiv.org/faktencheck/hintergrund/2026/06/24/warum-die-polizei-das-trommeln-auf-einer-anti-merz-demo-einschraenkte/"/>
-      <updated>2026-06-24T00:00:00Z</updated>
-      <published>2026-06-24T00:00:00Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://correctiv.org/wp-content/uploads/2026/06/trommeln-verbot-demos-faktencheck-e1782295392620.jpg"/>
-      <content type="html"><![CDATA[<img src="https://correctiv.org/wp-content/uploads/2026/06/trommeln-verbot-demos-faktencheck-e1782295392620.jpg" alt="Eine Frau auf einer Demo hält ein Schild mit der Aufschrift &quot;Weg mit der Regierung“"/><p>Warum die Polizei das Trommeln auf einer Anti-Merz-Demo einschränkte</p>]]></content>
-    </entry>
-    <entry>
-      <title>CSD Dresden: Video für Desinformation über Teilnehmendenzahl genutzt</title>
-      <id>https://correctiv.org/faktencheck/2026/06/19/csd-dresden-video-fuer-desinformation-ueber-teilnehmendenzahl-genutzt/</id>
-      <link rel="alternate" href="https://correctiv.org/faktencheck/2026/06/19/csd-dresden-video-fuer-desinformation-ueber-teilnehmendenzahl-genutzt/"/>
-      <updated>2026-06-19T00:00:00Z</updated>
-      <published>2026-06-19T00:00:00Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://correctiv.org/wp-content/uploads/2026/06/csd-dresden-teilnehmerzahl-faktencheck-juergen-loesel-dpa-picture-allaince.jpg"/>
-      <content type="html"><![CDATA[<img src="https://correctiv.org/wp-content/uploads/2026/06/csd-dresden-teilnehmerzahl-faktencheck-juergen-loesel-dpa-picture-allaince.jpg" alt="Ein Wagen und mehrere Besuchende des CSD Dresden 2026"/><p>CSD Dresden: Video für Desinformation über Teilnehmendenzahl genutzt</p>]]></content>
-    </entry>
-    <entry>
-      <title>Nein, Deutschland hat keine 233 Millionen Euro für Sozialwohnungen in der Ukraine zugesagt</title>
-      <id>https://correctiv.org/faktencheck/2026/06/18/nein-deutschland-hat-keine-233-millionen-euro-fuer-sozialwohnungen-in-der-ukraine-zugesagt/</id>
-      <link rel="alternate" href="https://correctiv.org/faktencheck/2026/06/18/nein-deutschland-hat-keine-233-millionen-euro-fuer-sozialwohnungen-in-der-ukraine-zugesagt/"/>
-      <updated>2026-06-18T00:00:00Z</updated>
-      <published>2026-06-18T00:00:00Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://correctiv.org/wp-content/uploads/2026/06/merz-selenskyj-ukaine-sozialer-wohnungsbau-233-millionen-scaled-e1781792893865.jpg"/>
-      <content type="html"><![CDATA[<img src="https://correctiv.org/wp-content/uploads/2026/06/merz-selenskyj-ukaine-sozialer-wohnungsbau-233-millionen-scaled-e1781792893865.jpg" alt="Der ukrainische Präsident Wolodymyr Selenskyj und Bundeskanzler Friedrich Merz am 14. April bei den Deutsch-Ukrainischen Regierungskonsultationen im Bundeskanzleramt in Berlin"/><p>Nein, Deutschland hat keine 233 Millionen Euro für Sozialwohnungen in der Ukraine zugesagt</p>]]></content>
-    </entry>
-    <entry>
-      <title>Amtliche Mitteilung zu Ruhestörung wegen Türkei-Spiel bei Fußball-WM ist gefälscht</title>
-      <id>https://correctiv.org/faktencheck/2026/06/17/amtliche-mitteilung-zu-ruhestoerung-wegen-tuerkei-spiel-bei-fussball-wm-ist-gefaelscht/</id>
-      <link rel="alternate" href="https://correctiv.org/faktencheck/2026/06/17/amtliche-mitteilung-zu-ruhestoerung-wegen-tuerkei-spiel-bei-fussball-wm-ist-gefaelscht/"/>
-      <updated>2026-06-17T00:00:00Z</updated>
-      <published>2026-06-17T00:00:00Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://correctiv.org/wp-content/uploads/2026/06/fussball-weltmeisterschaft-wm-2026-tuerkei-australien-warnung-bundesamt-bevoelkerungsschutz-katastrophenschutz-ruhestoerung-public-viewing-scaled-e1781706361312.jpeg"/>
-      <content type="html"><![CDATA[<img src="https://correctiv.org/wp-content/uploads/2026/06/fussball-weltmeisterschaft-wm-2026-tuerkei-australien-warnung-bundesamt-bevoelkerungsschutz-katastrophenschutz-ruhestoerung-public-viewing-scaled-e1781706361312.jpeg" alt="Türkische Fußballfans beim Public-Viewing der Fußball-Weltmeisterschaft 2026 in Izmir, Türkei (Symbolbild: Murat Kocabas / Middle East Images / Picture Alliance)"/><p>Amtliche Mitteilung zu Ruhestörung wegen Türkei-Spiel bei Fußball-WM ist gefälscht</p>]]></content>
     </entry>
     <entry>
       <title>Parken beim Supermarkt: Keine deutschlandweite Gebühr geplant</title>
