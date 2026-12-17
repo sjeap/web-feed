@@ -1,8 +1,16 @@
 {
   "version": 1,
-  "lastRunAt": "2026-12-17T11:09:24Z",
+  "lastRunAt": "2026-12-17T20:40:49Z",
   "lastFillAt": "2026-12-16T15:32:16Z",
   "items": [
+    {"id":"6848c7aa-c4a2-4ade-9664-9b2ef9a2a41d","link":"https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/fed-und-ezb-gehen-bald-getrennte-wege","title":"Fed und EZB gehen bald getrennte Wege","date":"2026-12-17T18:47:32Z","shown":"2026-12-17T20:40:49Z"},
+    {"id":"d8a4eeec-e1e8-43c7-877b-1ea0bfc18e88","link":"https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/die-schizophrenie-des-interventionisten-howard-lutnick","title":"Die Schizophrenie des Interventionisten Howard Lutnick","date":"2026-12-17T18:15:57Z","shown":"2026-12-17T20:40:49Z"},
+    {"id":"e204b4d5-fe36-434c-ac17-e243dcf8b3d0","link":"https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/kontrollverlust-der-us-konzerne-birgt-gewaltige-rechtsrisiken","title":"Kontrollverlust der US-Konzerne birgt gewaltige Rechtsrisiken","date":"2026-12-17T16:29:17Z","shown":"2026-12-17T20:40:49Z"},
+    {"id":"5cbbad32-5010-4392-8dde-55d99bce92e3","link":"https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/kommentar-bankenregeln-muehen-der-ebene","title":"Die Mühen der Ebene","date":"2026-12-17T16:16:33Z","shown":"2026-12-17T20:40:49Z"},
+    {"id":"a6a84851-4a98-4760-8157-2f90e13d4b4d","link":"https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/noch-ein-hort-der-stabilitaet","title":"Derzeit noch ein Hort der Stabilität","date":"2026-12-17T15:15:45Z","shown":"2026-12-17T20:40:49Z"},
+    {"id":"29e2e93f-2052-44b3-8187-be28ca7480ac","link":"https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/superintelligenz-hebelt-die-g20-aus","title":"Superintelligenz hebelt die G20 aus","date":"2026-12-17T15:07:04Z","shown":"2026-12-17T20:40:49Z"},
+    {"id":"085d884f-d64b-405f-81c5-f79141c42e00","link":"https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/nur-eine-kurze-verschnaufpause-fuer-europas-erdgaspreis","title":"Nur eine kurze Verschnaufpause für Europas Erdgaspreis","date":"2026-12-17T14:07:36Z","shown":"2026-12-17T20:40:49Z"},
+    {"id":"19979522-7019-42f2-b8b9-f0a027bbf108","link":"https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/die-eule-und-der-bienenfresser","title":"Die Eule und der Bienenfresser","date":"2026-12-17T12:57:50Z","shown":"2026-12-17T20:40:49Z"},
     {"id":"30e376e7-da8c-4ef8-bb1c-e7704e4b95eb","link":"https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/union-investment-wagt-sich-an-etfs","title":"Union Investment wagt sich an ETFs","date":"2026-12-17T07:08:16Z","shown":"2026-12-17T11:09:24Z"},
     {"id":"0d7eeaea-6b46-4e33-8487-28679936fefb","link":"https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/gerresheimer-schnaeppchenjaeger-am-start","title":"Schnäppchenjäger am Start","date":"2026-12-16T14:56:19Z","shown":"2026-12-16T15:32:16Z"},
     {"id":"2cd1269c-096e-4e49-8771-536e447d6c6a","link":"https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/der-dax-verliert-gegen-das-sparbuch","title":"Der Dax verliert gegen das Sparbuch","date":"2026-12-16T14:31:44Z","shown":"2026-12-16T15:32:16Z"},
