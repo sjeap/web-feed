@@ -5,11 +5,20 @@
   <id>https://sjeap.github.io/web-feed/atom/feed-boersen-zeitung.xml</id>
   <link rel="alternate" href="https://www.boersen-zeitung.de/"/>
   <link rel="self" type="application/atom+xml" href="https://sjeap.github.io/web-feed/atom/feed-boersen-zeitung.xml"/>
-  <updated>2026-12-16T14:56:19Z</updated>
+  <updated>2026-12-17T07:08:16Z</updated>
   <author>
     <name>Börsen-Zeitung – Meinung &amp; Analyse</name>
   </author>
   <generator uri="https://github.com/sjeap/web-feed">web-feed</generator>
+    <entry>
+      <title>Union Investment wagt sich an ETFs</title>
+      <id>30e376e7-da8c-4ef8-bb1c-e7704e4b95eb</id>
+      <link rel="alternate" href="https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/union-investment-wagt-sich-an-etfs"/>
+      <updated>2026-12-17T07:08:16Z</updated>
+      <published>2026-12-17T07:08:16Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/30e376e7-da8c-4ef8-bb1c-e7704e4b95eb/thumbnails/b9e956d6-8b5e-4d76-943e-cb8589fc3b66.png?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
+      <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/30e376e7-da8c-4ef8-bb1c-e7704e4b95eb/thumbnails/b9e956d6-8b5e-4d76-943e-cb8589fc3b66.png?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="Union Investment wagt sich an ETFs"/><p>Union Investment wagt sich an ETFs</p>]]></content>
+    </entry>
     <entry>
       <title>Schnäppchenjäger am Start</title>
       <id>0d7eeaea-6b46-4e33-8487-28679936fefb</id>
@@ -216,23 +225,5 @@
       <published>2026-12-13T12:03:15Z</published>
       <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/1f0b8a33-5106-4e51-bf1d-7b87ebe18655/thumbnails/58b7364a-75db-4707-83f5-89dcc65e0764-0-0-2560-1350.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
       <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/1f0b8a33-5106-4e51-bf1d-7b87ebe18655/thumbnails/58b7364a-75db-4707-83f5-89dcc65e0764-0-0-2560-1350.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="Zoff in Arizona"/><p>Zoff in Arizona</p>]]></content>
-    </entry>
-    <entry>
-      <title>Der neue Allianz-Chefkontrolleur muss erstmal aufräumen</title>
-      <id>85b7860b-e0e9-46b9-80c2-85e0e38c62e0</id>
-      <link rel="alternate" href="https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/der-neue-allianz-chefkontrolleur-muss-erstmal-aufraeumen"/>
-      <updated>2026-12-11T17:47:17Z</updated>
-      <published>2026-12-11T17:47:17Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/85b7860b-e0e9-46b9-80c2-85e0e38c62e0/thumbnails/19166746-215e-4eee-8749-84d08495cfaa.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
-      <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/85b7860b-e0e9-46b9-80c2-85e0e38c62e0/thumbnails/19166746-215e-4eee-8749-84d08495cfaa.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="Der neue Allianz-Chefkontrolleur muss erstmal aufräumen"/><p>Der neue Allianz-Chefkontrolleur muss erstmal aufräumen</p>]]></content>
-    </entry>
-    <entry>
-      <title>US-Regulatoren destabilisieren Finanzsystem ohne jede Not</title>
-      <id>ffe0cf44-7847-44d0-8c9f-1850a43109a9</id>
-      <link rel="alternate" href="https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/us-regulatoren-destabilisieren-finanzsystem-ohne-jede-not"/>
-      <updated>2026-12-11T16:56:12Z</updated>
-      <published>2026-12-11T16:56:12Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/ffe0cf44-7847-44d0-8c9f-1850a43109a9/thumbnails/e56ce424-795e-41fa-b34a-d633a834c591-0-0-2560-1705.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
-      <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/ffe0cf44-7847-44d0-8c9f-1850a43109a9/thumbnails/e56ce424-795e-41fa-b34a-d633a834c591-0-0-2560-1705.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="US-Regulatoren destabilisieren Finanzsystem ohne jede Not"/><p>US-Regulatoren destabilisieren Finanzsystem ohne jede Not</p>]]></content>
     </entry>
 </feed>
