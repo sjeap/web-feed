@@ -5,11 +5,20 @@
   <id>https://sjeap.github.io/web-feed/atom/feed-thepaypers-reports.xml</id>
   <link rel="alternate" href="https://thepaypers.com/reports"/>
   <link rel="self" type="application/atom+xml" href="https://sjeap.github.io/web-feed/atom/feed-thepaypers-reports.xml"/>
-  <updated>2026-12-10T00:00:00Z</updated>
+  <updated>2026-12-17T00:00:00Z</updated>
   <author>
     <name>The Paypers – Reports</name>
   </author>
   <generator uri="https://github.com/sjeap/web-feed">web-feed</generator>
+    <entry>
+      <title>Global Ecommerce Report 2027</title>
+      <id>https://thepaypers.com/payments/reports/global-ecommerce-report-2027</id>
+      <link rel="alternate" href="https://thepaypers.com/payments/reports/global-ecommerce-report-2027"/>
+      <updated>2026-12-17T00:00:00Z</updated>
+      <published>2026-12-17T00:00:00Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://assets.thepaypers.com/Reports2026/GER-2027-Twitter-1024x512.png?w=1152&amp;func=crop"/>
+      <content type="html"><![CDATA[<img src="https://assets.thepaypers.com/Reports2026/GER-2027-Twitter-1024x512.png?w=1152&amp;func=crop" alt="Global Ecommerce Report 2027"/><p>Global Ecommerce Report 2027</p>]]></content>
+    </entry>
     <entry>
       <title>Technology Readiness for AMLA: Five technology foundations every MLRO should be evaluating</title>
       <id>https://thepaypers.com/fraud-and-fincrime/reports/technology-readiness-for-amla-five-technology-foundations-every-mlro-should-be-evaluating</id>
@@ -36,15 +45,6 @@
       <published>2026-11-13T00:00:00Z</published>
       <link rel="enclosure" type="image/jpeg" href="https://assets.thepaypers.com/Reports2026/Forrester-TEI-study.jpg?w=1152&amp;func=crop"/>
       <content type="html"><![CDATA[<img src="https://assets.thepaypers.com/Reports2026/Forrester-TEI-study.jpg?w=1152&amp;func=crop" alt="The Total Economic Impact™ Of Thales Tokenization"/><p>The Total Economic Impact™ Of Thales Tokenization</p>]]></content>
-    </entry>
-    <entry>
-      <title>The LATAM payment performance guide</title>
-      <id>https://thepaypers.com/payments/reports/the-latam-payment-performance-guide</id>
-      <link rel="alternate" href="https://thepaypers.com/payments/reports/the-latam-payment-performance-guide"/>
-      <updated>2026-10-09T00:00:00Z</updated>
-      <published>2026-10-09T00:00:00Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://assets.thepaypers.com/Reports2026/PPRO055-SH-Optimisation%20Guide%20Banners.png?w=1152&amp;func=crop"/>
-      <content type="html"><![CDATA[<img src="https://assets.thepaypers.com/Reports2026/PPRO055-SH-Optimisation%20Guide%20Banners.png?w=1152&amp;func=crop" alt="The LATAM payment performance guide"/><p>The LATAM payment performance guide</p>]]></content>
     </entry>
     <entry>
       <title>Stablecoin Integration in Europe: A Strategic Decision Framework</title>
