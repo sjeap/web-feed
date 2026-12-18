@@ -5,11 +5,20 @@
   <id>https://sjeap.github.io/web-feed/atom/feed-boersen-zeitung.xml</id>
   <link rel="alternate" href="https://www.boersen-zeitung.de/"/>
   <link rel="self" type="application/atom+xml" href="https://sjeap.github.io/web-feed/atom/feed-boersen-zeitung.xml"/>
-  <updated>2026-12-18T06:55:19Z</updated>
+  <updated>2026-12-18T13:23:19Z</updated>
   <author>
     <name>Börsen-Zeitung – Meinung &amp; Analyse</name>
   </author>
   <generator uri="https://github.com/sjeap/web-feed">web-feed</generator>
+    <entry>
+      <title>Unrealistische Prognosen am Ölmarkt</title>
+      <id>218f18af-eafb-4a14-9507-19605db4d58f</id>
+      <link rel="alternate" href="https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/unrealistische-prognosen-am-oelmarkt"/>
+      <updated>2026-12-18T13:23:19Z</updated>
+      <published>2026-12-18T13:23:19Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/218f18af-eafb-4a14-9507-19605db4d58f/thumbnails/8d04c64a-7bd5-497c-b330-c37f09ede6b4-0-0-2560-1706.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
+      <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/218f18af-eafb-4a14-9507-19605db4d58f/thumbnails/8d04c64a-7bd5-497c-b330-c37f09ede6b4-0-0-2560-1706.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="Unrealistische Prognosen am Ölmarkt"/><p>Unrealistische Prognosen am Ölmarkt</p>]]></content>
+    </entry>
     <entry>
       <title>Brüssels Bußgeld ist für Tiktok ein Preisschild</title>
       <id>c36339ec-4cce-4003-95d1-fff3206d09ff</id>
@@ -207,32 +216,5 @@
       <published>2026-12-15T13:03:24Z</published>
       <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/996d5627-5841-4475-8e55-5a8ae65d2354/thumbnails/4a7aaa1b-9cc3-4281-8fac-19428052a5fc.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
       <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/996d5627-5841-4475-8e55-5a8ae65d2354/thumbnails/4a7aaa1b-9cc3-4281-8fac-19428052a5fc.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="Toxische Mischung für Bitcoin"/><p>Toxische Mischung für Bitcoin</p>]]></content>
-    </entry>
-    <entry>
-      <title>Private Equity mag Panettone</title>
-      <id>8a1619b1-1d46-4b5d-a065-d51f9caef06e</id>
-      <link rel="alternate" href="https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/italienische-lebensmittelindustrie-weckt-den-appetit-von-finanzinvestoren"/>
-      <updated>2026-12-15T09:52:23Z</updated>
-      <published>2026-12-15T09:52:23Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/8a1619b1-1d46-4b5d-a065-d51f9caef06e/thumbnails/b41fceaa-edfd-4d0b-bdf9-c8da67dfe151-0-0-1709-2560.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
-      <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/8a1619b1-1d46-4b5d-a065-d51f9caef06e/thumbnails/b41fceaa-edfd-4d0b-bdf9-c8da67dfe151-0-0-1709-2560.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="Private Equity mag Panettone"/><p>Private Equity mag Panettone</p>]]></content>
-    </entry>
-    <entry>
-      <title>Börse Wien gedeiht in der Nische</title>
-      <id>81364d54-4a93-484a-87c8-cdad75c048fc</id>
-      <link rel="alternate" href="https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/boerse-wien-gedeiht-in-der-nische"/>
-      <updated>2026-12-15T06:49:47Z</updated>
-      <published>2026-12-15T06:49:47Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/81364d54-4a93-484a-87c8-cdad75c048fc/thumbnails/b9e956d6-8b5e-4d76-943e-cb8589fc3b66.png?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
-      <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/81364d54-4a93-484a-87c8-cdad75c048fc/thumbnails/b9e956d6-8b5e-4d76-943e-cb8589fc3b66.png?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="Börse Wien gedeiht in der Nische"/><p>Börse Wien gedeiht in der Nische</p>]]></content>
-    </entry>
-    <entry>
-      <title>Risiken ohne Säulengrenzen</title>
-      <id>142f9caf-34a1-4a5d-b213-137c8bf089b6</id>
-      <link rel="alternate" href="https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/risiken-ohne-saeulengrenzen"/>
-      <updated>2026-12-14T16:06:31Z</updated>
-      <published>2026-12-14T16:06:31Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/142f9caf-34a1-4a5d-b213-137c8bf089b6/thumbnails/e4fd63c6-ba63-4db3-8040-49d075ca7226.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
-      <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/142f9caf-34a1-4a5d-b213-137c8bf089b6/thumbnails/e4fd63c6-ba63-4db3-8040-49d075ca7226.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="Risiken ohne Säulengrenzen"/><p>Risiken ohne Säulengrenzen</p>]]></content>
     </entry>
 </feed>
