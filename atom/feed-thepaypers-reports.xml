@@ -5,11 +5,20 @@
   <id>https://sjeap.github.io/web-feed/atom/feed-thepaypers-reports.xml</id>
   <link rel="alternate" href="https://thepaypers.com/reports"/>
   <link rel="self" type="application/atom+xml" href="https://sjeap.github.io/web-feed/atom/feed-thepaypers-reports.xml"/>
-  <updated>2026-12-17T00:00:00Z</updated>
+  <updated>2026-12-18T00:00:00Z</updated>
   <author>
     <name>The Paypers – Reports</name>
   </author>
   <generator uri="https://github.com/sjeap/web-feed">web-feed</generator>
+    <entry>
+      <title>Why fintechs are using both stablecoins and traditional payment rails</title>
+      <id>https://thepaypers.com/crypto-web3-and-cbdc/reports/why-fintechs-are-using-both-stablecoins-and-traditional-payment-rails</id>
+      <link rel="alternate" href="https://thepaypers.com/crypto-web3-and-cbdc/reports/why-fintechs-are-using-both-stablecoins-and-traditional-payment-rails"/>
+      <updated>2026-12-18T00:00:00Z</updated>
+      <published>2026-12-18T00:00:00Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://assets.thepaypers.com/Reports2026/Stripe%20Report%202026.png?w=1152&amp;func=crop"/>
+      <content type="html"><![CDATA[<img src="https://assets.thepaypers.com/Reports2026/Stripe%20Report%202026.png?w=1152&amp;func=crop" alt="Why fintechs are using both stablecoins and traditional payment rails"/><p>Why fintechs are using both stablecoins and traditional payment rails</p>]]></content>
+    </entry>
     <entry>
       <title>Global Ecommerce Report 2027</title>
       <id>https://thepaypers.com/payments/reports/global-ecommerce-report-2027</id>
@@ -63,15 +72,6 @@
       <published>2026-09-03T00:00:00Z</published>
       <link rel="enclosure" type="image/jpeg" href="https://assets.thepaypers.com/Reports2026/BPC_Report_Modernisation_Without_Disruption.jpg?w=1152&amp;func=crop"/>
       <content type="html"><![CDATA[<img src="https://assets.thepaypers.com/Reports2026/BPC_Report_Modernisation_Without_Disruption.jpg?w=1152&amp;func=crop" alt="Modernisation without Disruption"/><p>Modernisation without Disruption</p>]]></content>
-    </entry>
-    <entry>
-      <title>Global Stablecoins Report 2026</title>
-      <id>https://thepaypers.com/crypto-web3-and-cbdc/reports/global-stablecoins-report-2026</id>
-      <link rel="alternate" href="https://thepaypers.com/crypto-web3-and-cbdc/reports/global-stablecoins-report-2026"/>
-      <updated>2026-03-25T00:00:00Z</updated>
-      <published>2026-03-25T00:00:00Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://assets.thepaypers.com/Reports%202026/PAY276-Stablecoins-Report-2026-Twitter-1024x512_Peach.png?w=1152&amp;func=crop"/>
-      <content type="html"><![CDATA[<img src="https://assets.thepaypers.com/Reports%202026/PAY276-Stablecoins-Report-2026-Twitter-1024x512_Peach.png?w=1152&amp;func=crop" alt="Global Stablecoins Report 2026"/><p>Global Stablecoins Report 2026</p>]]></content>
     </entry>
     <entry>
       <title>Open Finance Report 2025</title>
