@@ -5,11 +5,20 @@
   <id>https://sjeap.github.io/web-feed/atom/feed-boersen-zeitung.xml</id>
   <link rel="alternate" href="https://www.boersen-zeitung.de/"/>
   <link rel="self" type="application/atom+xml" href="https://sjeap.github.io/web-feed/atom/feed-boersen-zeitung.xml"/>
-  <updated>2026-12-17T18:47:32Z</updated>
+  <updated>2026-12-18T06:55:19Z</updated>
   <author>
     <name>Börsen-Zeitung – Meinung &amp; Analyse</name>
   </author>
   <generator uri="https://github.com/sjeap/web-feed">web-feed</generator>
+    <entry>
+      <title>Brüssels Bußgeld ist für Tiktok ein Preisschild</title>
+      <id>c36339ec-4cce-4003-95d1-fff3206d09ff</id>
+      <link rel="alternate" href="https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/bruessels-bussgeld-ist-fuer-tiktok-ein-preisschild"/>
+      <updated>2026-12-18T06:55:19Z</updated>
+      <published>2026-12-18T06:55:19Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/c36339ec-4cce-4003-95d1-fff3206d09ff/thumbnails/b9e956d6-8b5e-4d76-943e-cb8589fc3b66.png?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
+      <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/c36339ec-4cce-4003-95d1-fff3206d09ff/thumbnails/b9e956d6-8b5e-4d76-943e-cb8589fc3b66.png?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="Brüssels Bußgeld ist für Tiktok ein Preisschild"/><p>Brüssels Bußgeld ist für Tiktok ein Preisschild</p>]]></content>
+    </entry>
     <entry>
       <title>Fed und EZB gehen bald getrennte Wege</title>
       <id>6848c7aa-c4a2-4ade-9664-9b2ef9a2a41d</id>
@@ -225,14 +234,5 @@
       <published>2026-12-14T16:06:31Z</published>
       <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/142f9caf-34a1-4a5d-b213-137c8bf089b6/thumbnails/e4fd63c6-ba63-4db3-8040-49d075ca7226.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
       <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/142f9caf-34a1-4a5d-b213-137c8bf089b6/thumbnails/e4fd63c6-ba63-4db3-8040-49d075ca7226.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="Risiken ohne Säulengrenzen"/><p>Risiken ohne Säulengrenzen</p>]]></content>
-    </entry>
-    <entry>
-      <title>Emily beflügelt Tourismusindustrie</title>
-      <id>472c383a-b791-4f35-bcd9-6255525ed69e</id>
-      <link rel="alternate" href="https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/emily-befluegelt-tourismusindustrie"/>
-      <updated>2026-12-14T15:45:33Z</updated>
-      <published>2026-12-14T15:45:33Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/472c383a-b791-4f35-bcd9-6255525ed69e/thumbnails/eb0cb306-36d8-4d4b-b7a1-bc7ee86797f3-0-0-1920-1080.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
-      <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/472c383a-b791-4f35-bcd9-6255525ed69e/thumbnails/eb0cb306-36d8-4d4b-b7a1-bc7ee86797f3-0-0-1920-1080.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="Emily beflügelt Tourismusindustrie"/><p>Emily beflügelt Tourismusindustrie</p>]]></content>
     </entry>
 </feed>
