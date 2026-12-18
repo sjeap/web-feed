@@ -5,11 +5,20 @@
   <id>https://sjeap.github.io/web-feed/atom/feed-correctiv-faktencheck.xml</id>
   <link rel="alternate" href="https://correctiv.org/faktencheck/neueste-artikel/"/>
   <link rel="self" type="application/atom+xml" href="https://sjeap.github.io/web-feed/atom/feed-correctiv-faktencheck.xml"/>
-  <updated>2026-12-17T00:00:00Z</updated>
+  <updated>2026-12-18T00:00:00Z</updated>
   <author>
     <name>CORRECTIV – Neueste Faktenchecks</name>
   </author>
   <generator uri="https://github.com/sjeap/web-feed">web-feed</generator>
+    <entry>
+      <title>Kein Großbrand im Europapark: Tiktok-Beitrag führt in die Irre</title>
+      <id>https://correctiv.org/faktencheck/2026/12/18/europapark-rust-kein-grossbrand-tiktok-beitrag-fuehrt-in-die-irre/</id>
+      <link rel="alternate" href="https://correctiv.org/faktencheck/2026/12/18/europapark-rust-kein-grossbrand-tiktok-beitrag-fuehrt-in-die-irre/"/>
+      <updated>2026-12-18T00:00:00Z</updated>
+      <published>2026-12-18T00:00:00Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://correctiv.org/wp-content/uploads/2026/12/Symbolbild-Europapark-picture-alliance-20261218-scaled-e1797602462321.jpg"/>
+      <content type="html"><![CDATA[<img src="https://correctiv.org/wp-content/uploads/2026/12/Symbolbild-Europapark-picture-alliance-20261218-scaled-e1797602462321.jpg" alt="Kein Großbrand im Europapark: Tiktok-Beitrag führt in die Irre"/><p>Kein Großbrand im Europapark: Tiktok-Beitrag führt in die Irre</p>]]></content>
+    </entry>
     <entry>
       <title>Stromhandel: Importe sind kein Zeichen für eine gescheiterte Energiewende</title>
       <id>https://correctiv.org/faktencheck/2026/12/17/stromhandel-importe-sind-kein-zeichen-fuer-eine-gescheiterte-energiewende/</id>
@@ -225,14 +234,5 @@
       <published>2026-11-30T00:00:00Z</published>
       <link rel="enclosure" type="image/jpeg" href="https://correctiv.org/wp-content/uploads/2026/11/Youtbe-261130.png"/>
       <content type="html"><![CDATA[<img src="https://correctiv.org/wp-content/uploads/2026/11/Youtbe-261130.png" alt="CORRECTIV.Faktencheck verfolgte die Spuren eines Anlagebetrugs, der in den Youtube-Kommentaren seine Anfänge nahm (Quelle: CORRECTIV.Studio)"/><p>Anatomie eines Youtube-Scams: In einem Jahr reicher als der reichste Mann Deutschlands</p>]]></content>
-    </entry>
-    <entry>
-      <title>Mann mit Hund ist kein Beweis, dass die Ukraine den Krieg inszeniert</title>
-      <id>https://correctiv.org/faktencheck/2026/11/27/mann-mit-hund-ist-kein-beweis-dass-die-ukraine-den-krieg-inszeniert/</id>
-      <link rel="alternate" href="https://correctiv.org/faktencheck/2026/11/27/mann-mit-hund-ist-kein-beweis-dass-die-ukraine-den-krieg-inszeniert/"/>
-      <updated>2026-11-27T00:00:00Z</updated>
-      <published>2026-11-27T00:00:00Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://correctiv.org/wp-content/uploads/2026/11/tinywow_635162677_92714169-scaled-e1795779028480.jpg"/>
-      <content type="html"><![CDATA[<img src="https://correctiv.org/wp-content/uploads/2026/11/tinywow_635162677_92714169-scaled-e1795779028480.jpg" alt="Frau mit Hund vor einem zerstörten Haus"/><p>Mann mit Hund ist kein Beweis, dass die Ukraine den Krieg inszeniert</p>]]></content>
     </entry>
 </feed>
