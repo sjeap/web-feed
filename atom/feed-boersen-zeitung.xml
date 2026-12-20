@@ -5,11 +5,20 @@
   <id>https://sjeap.github.io/web-feed/atom/feed-boersen-zeitung.xml</id>
   <link rel="alternate" href="https://www.boersen-zeitung.de/"/>
   <link rel="self" type="application/atom+xml" href="https://sjeap.github.io/web-feed/atom/feed-boersen-zeitung.xml"/>
-  <updated>2026-12-18T13:23:19Z</updated>
+  <updated>2026-12-20T10:30:23Z</updated>
   <author>
     <name>Börsen-Zeitung – Meinung &amp; Analyse</name>
   </author>
   <generator uri="https://github.com/sjeap/web-feed">web-feed</generator>
+    <entry>
+      <title>Jetzt trifft es die Zentralen</title>
+      <id>1d5c68e4-9aa2-4ce8-a43c-891f9c03c178</id>
+      <link rel="alternate" href="https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/jetzt-trifft-es-die-zentralen"/>
+      <updated>2026-12-20T10:30:23Z</updated>
+      <published>2026-12-20T10:30:23Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/1d5c68e4-9aa2-4ce8-a43c-891f9c03c178/thumbnails/1047eed0-c6ec-48ae-ae18-fb6564edf6b4-0-0-2560-1707.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
+      <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/1d5c68e4-9aa2-4ce8-a43c-891f9c03c178/thumbnails/1047eed0-c6ec-48ae-ae18-fb6564edf6b4-0-0-2560-1707.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="Jetzt trifft es die Zentralen"/><p>Jetzt trifft es die Zentralen</p>]]></content>
+    </entry>
     <entry>
       <title>Unrealistische Prognosen am Ölmarkt</title>
       <id>218f18af-eafb-4a14-9507-19605db4d58f</id>
@@ -180,14 +189,5 @@
       <published>2026-12-15T16:35:36Z</published>
       <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/aa73f6d0-1706-4577-85b3-00d93e29d1b5/thumbnails/a543555f-fde2-4f58-834b-bcfc1483ce98-0-0-2560-1707.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
       <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/aa73f6d0-1706-4577-85b3-00d93e29d1b5/thumbnails/a543555f-fde2-4f58-834b-bcfc1483ce98-0-0-2560-1707.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="Wie rette ich mein Immobilieninvestment in Berlin?"/><p>Wie rette ich mein Immobilieninvestment in Berlin?</p>]]></content>
-    </entry>
-    <entry>
-      <title>US-Banken setzen zu viel auf die falsche Karte</title>
-      <id>adb9f5b3-a18a-4dae-8e84-e07ca79a24b4</id>
-      <link rel="alternate" href="https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/us-banken-setzen-zu-viel-auf-die-falsche-karte"/>
-      <updated>2026-12-15T14:35:46Z</updated>
-      <published>2026-12-15T14:35:46Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/adb9f5b3-a18a-4dae-8e84-e07ca79a24b4/thumbnails/47f89ac9-b9fc-4f72-ba4a-80a165c022f6-0-0-2560-1707.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
-      <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/adb9f5b3-a18a-4dae-8e84-e07ca79a24b4/thumbnails/47f89ac9-b9fc-4f72-ba4a-80a165c022f6-0-0-2560-1707.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="US-Banken setzen zu viel auf die falsche Karte"/><p>US-Banken setzen zu viel auf die falsche Karte</p>]]></content>
     </entry>
 </feed>
