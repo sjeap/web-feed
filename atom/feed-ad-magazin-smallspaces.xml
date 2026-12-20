@@ -5,11 +5,20 @@
   <id>https://sjeap.github.io/web-feed/atom/feed-ad-magazin-smallspaces.xml</id>
   <link rel="alternate" href="https://www.ad-magazin.de/tag/smallspaces"/>
   <link rel="self" type="application/atom+xml" href="https://sjeap.github.io/web-feed/atom/feed-ad-magazin-smallspaces.xml"/>
-  <updated>2026-12-11T15:27:19Z</updated>
+  <updated>2026-12-20T06:00:00Z</updated>
   <author>
     <name>AD Magazin – Small Spaces</name>
   </author>
   <generator uri="https://github.com/sjeap/web-feed">web-feed</generator>
+    <entry>
+      <title>Platz sparen zu Weihnachten: 9 clevere Stauraum-Hacks für kleine Wohnungen</title>
+      <id>https://www.ad-magazin.de/artikel/platz-sparen-zu-weihnachten-9-clevere-stauraum-hacks-fur-kleine-wohnungen</id>
+      <link rel="alternate" href="https://www.ad-magazin.de/artikel/platz-sparen-zu-weihnachten-9-clevere-stauraum-hacks-fur-kleine-wohnungen"/>
+      <updated>2026-12-20T06:00:00Z</updated>
+      <published>2026-12-20T06:00:00Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://assets.ad-magazin.de/photos/69284175ae66657d855578b1/1:1/w_354%2Cc_limit/FermLiving_DecoratingTheHolidayHomeWithEarlofEast_8.jpg"/>
+      <content type="html"><![CDATA[<img src="https://assets.ad-magazin.de/photos/69284175ae66657d855578b1/1:1/w_354%2Cc_limit/FermLiving_DecoratingTheHolidayHomeWithEarlofEast_8.jpg" alt="Platz sparen zu Weihnachten: 9 clevere Stauraum-Hacks für kleine Wohnungen"/><p>Platz sparen zu Weihnachten: 9 clevere Stauraum-Hacks für kleine Wohnungen</p>]]></content>
+    </entry>
     <entry>
       <title>Auf 47 Quadratmetern entstand ein kleines Stück São Paulo mitten in Rom – mit rauem Beton und viel Grün</title>
       <id>https://www.ad-magazin.de/artikel/rauer-beton-und-viel-grun-so-erhielt-diese-47-quadratmeter-wohnung-in-rom-schickes-tropen-flair</id>
@@ -171,14 +180,5 @@
       <published>2026-11-01T08:00:00Z</published>
       <link rel="enclosure" type="image/jpeg" href="https://assets.ad-magazin.de/photos/6adf6157e64a8b8b8342af98/1:1/w_354%2Cc_limit/2.jpg"/>
       <content type="html"><![CDATA[<img src="https://assets.ad-magazin.de/photos/6adf6157e64a8b8b8342af98/1:1/w_354%2Cc_limit/2.jpg" alt="Zwischen Wellen, Kurven und Farben: So verspielt richtete ein junges Paar sein erstes Familien-Zuhause in Paris ein"/><p>Zwischen Wellen, Kurven und Farben: So verspielt richtete ein junges Paar sein erstes Familien-Zuhause in Paris ein</p>]]></content>
-    </entry>
-    <entry>
-      <title>Kleiner Kokon voller Kontraste: So entstand auf nur 25 Quadratmetern in Paris ein Gefühl von Weite und Romantik</title>
-      <id>https://www.ad-magazin.de/artikel/kleiner-kokon-voller-kontraste-so-entstand-auf-nur-25-quadratmetern-in-paris-ein-gefuehl-von-weite-und-romantik</id>
-      <link rel="alternate" href="https://www.ad-magazin.de/artikel/kleiner-kokon-voller-kontraste-so-entstand-auf-nur-25-quadratmetern-in-paris-ein-gefuehl-von-weite-und-romantik"/>
-      <updated>2026-10-31T08:00:00Z</updated>
-      <published>2026-10-31T08:00:00Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://assets.ad-magazin.de/photos/6ae455d0755d2714f9f83dbf/1:1/w_354%2Cc_limit/@ORACLE_IDA_ST_PAUL_%252021.jpg"/>
-      <content type="html"><![CDATA[<img src="https://assets.ad-magazin.de/photos/6ae455d0755d2714f9f83dbf/1:1/w_354%2Cc_limit/@ORACLE_IDA_ST_PAUL_%252021.jpg" alt="Kleiner Kokon voller Kontraste: So entstand auf nur 25 Quadratmetern in Paris ein Gefühl von Weite und Romantik"/><p>Kleiner Kokon voller Kontraste: So entstand auf nur 25 Quadratmetern in Paris ein Gefühl von Weite und Romantik</p>]]></content>
     </entry>
 </feed>
