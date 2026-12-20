@@ -5,54 +5,54 @@
   <id>https://sjeap.github.io/web-feed/atom/feed-tagesschau-topthemen.xml</id>
   <link rel="alternate" href="https://www.tagesschau.de/"/>
   <link rel="self" type="application/atom+xml" href="https://sjeap.github.io/web-feed/atom/feed-tagesschau-topthemen.xml"/>
-  <updated>2026-12-20T10:17:59Z</updated>
+  <updated>2026-12-20T20:13:09Z</updated>
   <author>
     <name>tagesschau – Die wichtigsten Nachrichten</name>
   </author>
   <generator uri="https://github.com/sjeap/web-feed">web-feed</generator>
     <entry>
-      <title>Angriffe auf Ecuadors Fischer: &quot;Das Meer ist zum Schlachtfeld geworden&quot;</title>
-      <id>https://www.tagesschau.de/ausland/amerika/ecuador-fischer-us-kampf-gegen-drogen-100.html</id>
-      <link rel="alternate" href="https://www.tagesschau.de/ausland/amerika/ecuador-fischer-us-kampf-gegen-drogen-100.html"/>
-      <updated>2026-12-20T10:17:59Z</updated>
-      <published>2026-12-20T10:17:59Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/e17e04e9-2e40-4c45-8968-db16726b264c/AAABopJqND8/AAABnSSvrFg/16x9-big/hafen-manta-ecuador-100.jpg?width=1280"/>
-      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/e17e04e9-2e40-4c45-8968-db16726b264c/AAABopJqND8/AAABnSSvrFg/16x9-big/hafen-manta-ecuador-100.jpg?width=1280" alt="Angriffe auf Ecuadors Fischer: "Das Meer ist zum Schlachtfeld geworden""/><p>Angriffe auf Ecuadors Fischer: &quot;Das Meer ist zum Schlachtfeld geworden&quot;</p>]]></content>
+      <title>Explosionen in Baric: Serbische Ermittler schweigen zur Rolle Russlands</title>
+      <id>https://www.tagesschau.de/ausland/europa/serbien-sprengstofffabrik-102.html</id>
+      <link rel="alternate" href="https://www.tagesschau.de/ausland/europa/serbien-sprengstofffabrik-102.html"/>
+      <updated>2026-12-20T20:13:09Z</updated>
+      <published>2026-12-20T20:13:09Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/1631399e-0b3b-4c1b-959b-d075d59a8c7f/AAABopRcJfQ/AAABnSSvrFg/16x9-big/serbien-fabrik-explosion-satellitenfoto-100.jpg?width=1280"/>
+      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/1631399e-0b3b-4c1b-959b-d075d59a8c7f/AAABopRcJfQ/AAABnSSvrFg/16x9-big/serbien-fabrik-explosion-satellitenfoto-100.jpg?width=1280" alt="Explosionen in Baric: Serbische Ermittler schweigen zur Rolle Russlands"/><p>Explosionen in Baric: Serbische Ermittler schweigen zur Rolle Russlands</p>]]></content>
     </entry>
     <entry>
-      <title>Medienbericht: US-Geheimdienste verdächtigen wohl Russland nach Explosionen in Serbien</title>
-      <id>https://www.tagesschau.de/ausland/europa/serbien-explosion-hintergrund-100.html</id>
-      <link rel="alternate" href="https://www.tagesschau.de/ausland/europa/serbien-explosion-hintergrund-100.html"/>
-      <updated>2026-12-20T10:17:59Z</updated>
-      <published>2026-12-20T10:17:59Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/8d8f51a3-ba26-4d62-b11f-81a222fccc90/AAABopD-C10/AAABnSSvrFg/16x9-big/serbien-298.jpg?width=1280"/>
-      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/8d8f51a3-ba26-4d62-b11f-81a222fccc90/AAABopD-C10/AAABnSSvrFg/16x9-big/serbien-298.jpg?width=1280" alt="Medienbericht: US-Geheimdienste verdächtigen wohl Russland nach Explosionen in Serbien"/><p>Medienbericht: US-Geheimdienste verdächtigen wohl Russland nach Explosionen in Serbien</p>]]></content>
+      <title>Hisbollah mobilisiert in Beirut zu Großkundgebung gegen Regierung</title>
+      <id>https://www.tagesschau.de/ausland/asien/proteste-im-libanon-worum-geht-es-der-hisbollah-100.html</id>
+      <link rel="alternate" href="https://www.tagesschau.de/ausland/asien/proteste-im-libanon-worum-geht-es-der-hisbollah-100.html"/>
+      <updated>2026-12-20T20:13:09Z</updated>
+      <published>2026-12-20T20:13:09Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/f3f4c9c9-e3fb-471d-9ae9-2a3ec0e5862b/AAABopPtS_M/AAABnSSvrFg/16x9-big/libanon-proteste-128.jpg?width=1280"/>
+      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/f3f4c9c9-e3fb-471d-9ae9-2a3ec0e5862b/AAABopPtS_M/AAABnSSvrFg/16x9-big/libanon-proteste-128.jpg?width=1280" alt="Hisbollah mobilisiert in Beirut zu Großkundgebung gegen Regierung"/><p>Hisbollah mobilisiert in Beirut zu Großkundgebung gegen Regierung</p>]]></content>
+    </entry>
+    <entry>
+      <title>Scharfe Kritik an Netanjahu nach Ausschreitungen in Israel</title>
+      <id>https://www.tagesschau.de/ausland/europa/israel-eisenkot-ausschreitungen-100.html</id>
+      <link rel="alternate" href="https://www.tagesschau.de/ausland/europa/israel-eisenkot-ausschreitungen-100.html"/>
+      <updated>2026-12-20T20:13:09Z</updated>
+      <published>2026-12-20T20:13:09Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/3e2b9d69-4e1a-4f87-a65c-53c1c62d2c2a/AAABopMuc7A/AAABnSSvrFg/16x9-big/proteste-israel-194.jpg?width=1280"/>
+      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/3e2b9d69-4e1a-4f87-a65c-53c1c62d2c2a/AAABopMuc7A/AAABnSSvrFg/16x9-big/proteste-israel-194.jpg?width=1280" alt="Scharfe Kritik an Netanjahu nach Ausschreitungen in Israel"/><p>Scharfe Kritik an Netanjahu nach Ausschreitungen in Israel</p>]]></content>
     </entry>
     <entry>
       <title>Özdemir drängt auf Kooperation für Arbeitsgruppe zu AfD-Verbotsverfahren</title>
       <id>https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-debatte-100.html</id>
       <link rel="alternate" href="https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-debatte-100.html"/>
-      <updated>2026-12-20T10:17:59Z</updated>
-      <published>2026-12-20T10:17:59Z</published>
+      <updated>2026-12-20T20:13:09Z</updated>
+      <published>2026-12-20T20:13:09Z</published>
       <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/4b3cf55b-794a-498e-b14a-be3a6d9ee9a6/AAABopGLlcQ/AAABnSSvrFg/16x9-big/oezdemir-304.jpg?width=1280"/>
       <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/4b3cf55b-794a-498e-b14a-be3a6d9ee9a6/AAABopGLlcQ/AAABnSSvrFg/16x9-big/oezdemir-304.jpg?width=1280" alt="Özdemir drängt auf Kooperation für Arbeitsgruppe zu AfD-Verbotsverfahren"/><p>Özdemir drängt auf Kooperation für Arbeitsgruppe zu AfD-Verbotsverfahren</p>]]></content>
     </entry>
     <entry>
-      <title>Israel: Proteste gegen Regierung von Eisenkot in Tel Aviv</title>
-      <id>https://www.tagesschau.de/ausland/asien/israel-proteste-208.html</id>
-      <link rel="alternate" href="https://www.tagesschau.de/ausland/asien/israel-proteste-208.html"/>
-      <updated>2026-12-20T10:17:59Z</updated>
-      <published>2026-12-20T10:17:59Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/cf8cfeca-91f5-44c8-b163-b55298f15401/AAABopCSFbM/AAABnSSvrFg/16x9-big/israel-protest-150.jpg?width=1280"/>
-      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/cf8cfeca-91f5-44c8-b163-b55298f15401/AAABopCSFbM/AAABnSSvrFg/16x9-big/israel-protest-150.jpg?width=1280" alt="Israel: Proteste gegen Regierung von Eisenkot in Tel Aviv"/><p>Israel: Proteste gegen Regierung von Eisenkot in Tel Aviv</p>]]></content>
-    </entry>
-    <entry>
-      <title>Neue Welle von Cyberangriffen in Australien</title>
-      <id>https://www.tagesschau.de/ausland/ozeanien/hackerangriff-australiern-100.html</id>
-      <link rel="alternate" href="https://www.tagesschau.de/ausland/ozeanien/hackerangriff-australiern-100.html"/>
-      <updated>2026-12-20T10:17:59Z</updated>
-      <published>2026-12-20T10:17:59Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/3efc61c2-6295-4214-80ae-88ba4558d293/AAABopKGjhU/AAABnSSvrFg/16x9-big/australien-hackerangriff-100.jpg?width=1280"/>
-      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/3efc61c2-6295-4214-80ae-88ba4558d293/AAABopKGjhU/AAABnSSvrFg/16x9-big/australien-hackerangriff-100.jpg?width=1280" alt="Neue Welle von Cyberangriffen in Australien"/><p>Neue Welle von Cyberangriffen in Australien</p>]]></content>
+      <title>Angriffe auf Ecuadors Fischer: &quot;Das Meer ist zum Schlachtfeld geworden&quot;</title>
+      <id>https://www.tagesschau.de/ausland/amerika/ecuador-fischer-us-kampf-gegen-drogen-100.html</id>
+      <link rel="alternate" href="https://www.tagesschau.de/ausland/amerika/ecuador-fischer-us-kampf-gegen-drogen-100.html"/>
+      <updated>2026-12-20T20:13:09Z</updated>
+      <published>2026-12-20T20:13:09Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/e17e04e9-2e40-4c45-8968-db16726b264c/AAABopJqND8/AAABnSSvrFg/16x9-big/hafen-manta-ecuador-100.jpg?width=1280"/>
+      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/e17e04e9-2e40-4c45-8968-db16726b264c/AAABopJqND8/AAABnSSvrFg/16x9-big/hafen-manta-ecuador-100.jpg?width=1280" alt="Angriffe auf Ecuadors Fischer: "Das Meer ist zum Schlachtfeld geworden""/><p>Angriffe auf Ecuadors Fischer: &quot;Das Meer ist zum Schlachtfeld geworden&quot;</p>]]></content>
     </entry>
 </feed>
