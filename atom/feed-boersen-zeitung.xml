@@ -5,11 +5,29 @@
   <id>https://sjeap.github.io/web-feed/atom/feed-boersen-zeitung.xml</id>
   <link rel="alternate" href="https://www.boersen-zeitung.de/"/>
   <link rel="self" type="application/atom+xml" href="https://sjeap.github.io/web-feed/atom/feed-boersen-zeitung.xml"/>
-  <updated>2026-12-20T10:30:23Z</updated>
+  <updated>2026-12-21T09:03:40Z</updated>
   <author>
     <name>Börsen-Zeitung – Meinung &amp; Analyse</name>
   </author>
   <generator uri="https://github.com/sjeap/web-feed">web-feed</generator>
+    <entry>
+      <title>Chinas neue Soft Power kommt aus dem Wok</title>
+      <id>53354b18-e514-4943-8fdd-cc335b3c9661</id>
+      <link rel="alternate" href="https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/chinas-neue-soft-power-kommt-aus-dem-wok"/>
+      <updated>2026-12-21T09:03:40Z</updated>
+      <published>2026-12-21T09:03:40Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/53354b18-e514-4943-8fdd-cc335b3c9661/thumbnails/e08f0506-1386-483a-b3b5-8e9b5b0ca46c-0-0-2560-1707.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
+      <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/53354b18-e514-4943-8fdd-cc335b3c9661/thumbnails/e08f0506-1386-483a-b3b5-8e9b5b0ca46c-0-0-2560-1707.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="Chinas neue Soft Power kommt aus dem Wok"/><p>Chinas neue Soft Power kommt aus dem Wok</p>]]></content>
+    </entry>
+    <entry>
+      <title>Banken bauen Stellen ab</title>
+      <id>47a1fd71-86f5-4e25-bc48-a55d8d806e14</id>
+      <link rel="alternate" href="https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/banken-bauen-stellen-ab"/>
+      <updated>2026-12-21T06:38:24Z</updated>
+      <published>2026-12-21T06:38:24Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/47a1fd71-86f5-4e25-bc48-a55d8d806e14/thumbnails/b9e956d6-8b5e-4d76-943e-cb8589fc3b66.png?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
+      <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/47a1fd71-86f5-4e25-bc48-a55d8d806e14/thumbnails/b9e956d6-8b5e-4d76-943e-cb8589fc3b66.png?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="Banken bauen Stellen ab"/><p>Banken bauen Stellen ab</p>]]></content>
+    </entry>
     <entry>
       <title>Jetzt trifft es die Zentralen</title>
       <id>1d5c68e4-9aa2-4ce8-a43c-891f9c03c178</id>
@@ -180,14 +198,5 @@
       <published>2026-12-16T07:03:00Z</published>
       <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/1f48fce4-1569-4e4c-be22-ecbe5fd76140/thumbnails/b9e956d6-8b5e-4d76-943e-cb8589fc3b66.png?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
       <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/1f48fce4-1569-4e4c-be22-ecbe5fd76140/thumbnails/b9e956d6-8b5e-4d76-943e-cb8589fc3b66.png?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="Mangel an „investierbaren“ Großprojekten"/><p>Mangel an „investierbaren“ Großprojekten</p>]]></content>
-    </entry>
-    <entry>
-      <title>Wie rette ich mein Immobilieninvestment in Berlin?</title>
-      <id>aa73f6d0-1706-4577-85b3-00d93e29d1b5</id>
-      <link rel="alternate" href="https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/wie-rette-ich-mein-immobilieninvestment-in-berlin"/>
-      <updated>2026-12-15T16:35:36Z</updated>
-      <published>2026-12-15T16:35:36Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/aa73f6d0-1706-4577-85b3-00d93e29d1b5/thumbnails/a543555f-fde2-4f58-834b-bcfc1483ce98-0-0-2560-1707.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
-      <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/aa73f6d0-1706-4577-85b3-00d93e29d1b5/thumbnails/a543555f-fde2-4f58-834b-bcfc1483ce98-0-0-2560-1707.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="Wie rette ich mein Immobilieninvestment in Berlin?"/><p>Wie rette ich mein Immobilieninvestment in Berlin?</p>]]></content>
     </entry>
 </feed>
