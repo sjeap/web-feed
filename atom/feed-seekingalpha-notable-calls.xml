@@ -5,11 +5,81 @@
   <id>https://sjeap.github.io/web-feed/atom/feed-seekingalpha-notable-calls.xml</id>
   <link rel="alternate" href="https://seekingalpha.com/market-news/notable-calls"/>
   <link rel="self" type="application/atom+xml" href="https://sjeap.github.io/web-feed/atom/feed-seekingalpha-notable-calls.xml"/>
-  <updated>2026-12-22T10:37:20Z</updated>
+  <updated>2026-12-22T21:34:19Z</updated>
   <author>
     <name>Seeking Alpha – Notable Calls</name>
   </author>
   <generator uri="https://github.com/sjeap/web-feed">web-feed</generator>
+    <entry>
+      <title>American Resources Corporation: The End Begins</title>
+      <id>4979792</id>
+      <link rel="alternate" href="https://seekingalpha.com/article/4979792-american-resources-corporation-the-end-begins?source=feed_tag_etf_portfolio_strategy"/>
+      <updated>2026-12-22T21:34:19Z</updated>
+      <published>2026-12-22T21:34:19Z</published>
+    </entry>
+    <entry>
+      <title>Who&apos;s In And Who&apos;s Out In Nasdaq-100 Reconstitution</title>
+      <id>4979789</id>
+      <link rel="alternate" href="https://seekingalpha.com/article/4979789-whos-in-and-whos-out-in-nasdaq-100-reconstitution?source=feed_tag_etf_portfolio_strategy"/>
+      <updated>2026-12-22T20:30:00Z</updated>
+      <published>2026-12-22T20:30:00Z</published>
+    </entry>
+    <entry>
+      <title>Core Labs: Spotting A Value Trap Due To No Diversification</title>
+      <id>4979782</id>
+      <link rel="alternate" href="https://seekingalpha.com/article/4979782-core-labs-spotting-a-value-trap-due-to-no-diversification?source=feed_tag_etf_portfolio_strategy"/>
+      <updated>2026-12-22T20:21:13Z</updated>
+      <published>2026-12-22T20:21:13Z</published>
+    </entry>
+    <entry>
+      <title>Your AI Stock Losses Are Worth Money Until December 31</title>
+      <id>4979755</id>
+      <link rel="alternate" href="https://seekingalpha.com/article/4979755-your-ai-stock-losses-are-worth-money-until-december-31?source=feed_tag_etf_portfolio_strategy"/>
+      <updated>2026-12-22T18:21:38Z</updated>
+      <published>2026-12-22T18:21:38Z</published>
+    </entry>
+    <entry>
+      <title>CSD: Moderately Skeptical View Maintained Despite Recent Outperformance</title>
+      <id>4979731</id>
+      <link rel="alternate" href="https://seekingalpha.com/article/4979731-csd-moderately-skeptical-view-maintained-despite-recent-outperformance?source=feed_tag_etf_portfolio_strategy"/>
+      <updated>2026-12-22T17:01:24Z</updated>
+      <published>2026-12-22T17:01:24Z</published>
+    </entry>
+    <entry>
+      <title>ARDC: Discount Provides Tempting Entry, But Overdistribution And Portfolio Losses Give Pause</title>
+      <id>4979682</id>
+      <link rel="alternate" href="https://seekingalpha.com/article/4979682-ardc-discount-provides-tempting-entry-but-overdistribution-and-portfolio-losses-give-pause?source=feed_tag_etf_portfolio_strategy"/>
+      <updated>2026-12-22T16:30:00Z</updated>
+      <published>2026-12-22T16:30:00Z</published>
+    </entry>
+    <entry>
+      <title>NPV: For Virginia Taxpayers Only</title>
+      <id>4979678</id>
+      <link rel="alternate" href="https://seekingalpha.com/article/4979678-npv-for-virginia-taxpayers-only?source=feed_tag_etf_portfolio_strategy"/>
+      <updated>2026-12-22T14:59:36Z</updated>
+      <published>2026-12-22T14:59:36Z</published>
+    </entry>
+    <entry>
+      <title>The S&amp;P SmallCap 600: Painting With Small Strokes</title>
+      <id>4979691</id>
+      <link rel="alternate" href="https://seekingalpha.com/article/4979691-sp-smallcap-600-painting-with-small-strokes?source=feed_tag_etf_portfolio_strategy"/>
+      <updated>2026-12-22T14:45:00Z</updated>
+      <published>2026-12-22T14:45:00Z</published>
+    </entry>
+    <entry>
+      <title>US export controls act places rare earth minerals at risk: Ives</title>
+      <id>https://seekingalpha.com/MarketCurrent:4685696</id>
+      <link rel="alternate" href="https://seekingalpha.com/symbol/ASML/news?source=feed_symbol_ASML#MarketCurrent:4685696"/>
+      <updated>2026-12-22T14:42:32Z</updated>
+      <published>2026-12-22T14:42:32Z</published>
+    </entry>
+    <entry>
+      <title>The Cash Thermostat: How Much Cash And Gold To Hold In 2027</title>
+      <id>4979536</id>
+      <link rel="alternate" href="https://seekingalpha.com/article/4979536-cash-thermostat-how-much-cash-and-gold-to-hold-in-2027?source=feed_tag_etf_portfolio_strategy"/>
+      <updated>2026-12-22T13:30:00Z</updated>
+      <published>2026-12-22T13:30:00Z</published>
+    </entry>
     <entry>
       <title>Chip, AI stocks slide as Congress advances bill to tighten China export curbs</title>
       <id>https://seekingalpha.com/MarketCurrent:4685606</id>
@@ -114,75 +184,5 @@
       <link rel="alternate" href="https://seekingalpha.com/article/4911052-aaon-inc-aaon-presents-at-46th-annual-william-blair-growth-stock-conference-transcript?source=feed_symbol_AAON"/>
       <updated>2026-06-02T17:42:00Z</updated>
       <published>2026-06-02T17:42:00Z</published>
-    </entry>
-    <entry>
-      <title>Tudor adds Warner Bros. Discovery stake, boosts SPY, trims QQQ in Q1</title>
-      <id>https://seekingalpha.com/MarketCurrent:4594135</id>
-      <link rel="alternate" href="https://seekingalpha.com/symbol/LIN/news?source=feed_symbol_LIN#MarketCurrent:4594135"/>
-      <updated>2026-05-15T22:20:30Z</updated>
-      <published>2026-05-15T22:20:30Z</published>
-    </entry>
-    <entry>
-      <title>AAON: Shares Are Overheating (Downgrade)</title>
-      <id>https://seekingalpha.com/Article:4902626</id>
-      <link rel="alternate" href="https://seekingalpha.com/article/4902626-aaon-shares-are-overheating-downgrade?source=feed_symbol_AAON"/>
-      <updated>2026-05-11T20:57:59Z</updated>
-      <published>2026-05-11T20:57:59Z</published>
-    </entry>
-    <entry>
-      <title>L&apos;Air Liquide S.A. (AIQUY) Q1 2026 Sales/ Trading Statement Call - Slideshow</title>
-      <id>https://seekingalpha.com/Article:4894866</id>
-      <link rel="alternate" href="https://seekingalpha.com/article/4894866-lair-liquide-s-a-aiquy-q1-2026-sales-trading-statement-call-slideshow?source=feed_symbol_AIQUY"/>
-      <updated>2026-04-28T08:32:13Z</updated>
-      <published>2026-04-28T08:32:13Z</published>
-    </entry>
-    <entry>
-      <title>Air Liquide posts €6.79B in Q1 revenue; targets +100 bps margin expansion and net profit growth in 2026</title>
-      <id>https://seekingalpha.com/MarketCurrent:4580364</id>
-      <link rel="alternate" href="https://seekingalpha.com/symbol/AIQUY/news?source=feed_symbol_AIQUY#MarketCurrent:4580364"/>
-      <updated>2026-04-28T06:02:10Z</updated>
-      <published>2026-04-28T06:02:10Z</published>
-    </entry>
-    <entry>
-      <title>Enel: Entering A New Growth Phase</title>
-      <id>https://seekingalpha.com/Article:4886487</id>
-      <link rel="alternate" href="https://seekingalpha.com/article/4886487-enel-entering-new-growth-phase?source=feed_symbol_ENLAY"/>
-      <updated>2026-03-27T08:59:38Z</updated>
-      <published>2026-03-27T08:59:38Z</published>
-    </entry>
-    <entry>
-      <title>Highest, lowest quant-rated utility stocks above $10B cap after earnings season</title>
-      <id>https://seekingalpha.com/MarketCurrent:4561903</id>
-      <link rel="alternate" href="https://seekingalpha.com/symbol/ENLAY/news?source=feed_symbol_ENLAY#MarketCurrent:4561903"/>
-      <updated>2026-03-07T19:00:00Z</updated>
-      <published>2026-03-07T19:00:00Z</published>
-    </entry>
-    <entry>
-      <title>BICO Group AB (publ) 2025 Q2 - Results - Earnings Call Presentation</title>
-      <id>https://seekingalpha.com/Article:4814862</id>
-      <link rel="alternate" href="https://seekingalpha.com/article/4814862-bico-group-ab-publ-2025-q2-results-earnings-call-presentation?source=feed_symbol_CLLKF"/>
-      <updated>2025-08-19T15:23:02Z</updated>
-      <published>2025-08-19T15:23:02Z</published>
-    </entry>
-    <entry>
-      <title>CATL is said to temporarily shut lithium mine in China&apos;s Jiangxi province</title>
-      <id>https://seekingalpha.com/MarketCurrent:4482948</id>
-      <link rel="alternate" href="https://seekingalpha.com/symbol/CTATF/news?source=feed_symbol_CTATF#MarketCurrent:4482948"/>
-      <updated>2025-08-10T19:18:36Z</updated>
-      <published>2025-08-10T19:18:36Z</published>
-    </entry>
-    <entry>
-      <title>NEXI S.P.A. 2025 Q2 - Results - Earnings Call Presentation</title>
-      <id>https://seekingalpha.com/Article:4807564</id>
-      <link rel="alternate" href="https://seekingalpha.com/article/4807564-nexi-s-p-a-2025-q2-results-earnings-call-presentation?source=feed_symbol_NEXPF"/>
-      <updated>2025-08-01T13:21:37Z</updated>
-      <published>2025-08-01T13:21:37Z</published>
-    </entry>
-    <entry>
-      <title>PowerCell Sweden AB (publ) (PCELF) Q2 2025 Earnings Call Transcript</title>
-      <id>https://seekingalpha.com/Article:4805018</id>
-      <link rel="alternate" href="https://seekingalpha.com/article/4805018-powercell-sweden-ab-publ-pcelf-q2-2025-earnings-call-transcript?source=feed_symbol_PCELF"/>
-      <updated>2025-07-17T15:00:00Z</updated>
-      <published>2025-07-17T15:00:00Z</published>
     </entry>
 </feed>
