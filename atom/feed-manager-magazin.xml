@@ -5,17 +5,26 @@
   <id>https://sjeap.github.io/web-feed/atom/feed-manager-magazin.xml</id>
   <link rel="alternate" href="https://www.manager-magazin.de/schlagzeilen/"/>
   <link rel="self" type="application/atom+xml" href="https://sjeap.github.io/web-feed/atom/feed-manager-magazin.xml"/>
-  <updated>2026-12-22T11:56:06Z</updated>
+  <updated>2026-12-22T21:37:35Z</updated>
   <author>
     <name>Manager Magazin – Der … im Überblick</name>
   </author>
   <generator uri="https://github.com/sjeap/web-feed">web-feed</generator>
     <entry>
+      <title>Der Dienstag im Überblick Hugo Boss und der König der Ramschware Von Mirjam Hecking 14.22 Uhr &amp;bull; Über uns &amp;bull; 4 Min Zur Merkliste hinzufügen</title>
+      <id>https://www.manager-magazin.de/ueber-uns/hugo-boss-mit-neuem-besitzer-nachzahlung-bei-kloeckner-co-a-d57fe2b2-9310-4fe5-9717-2d1370864899</id>
+      <link rel="alternate" href="https://www.manager-magazin.de/ueber-uns/hugo-boss-mit-neuem-besitzer-nachzahlung-bei-kloeckner-co-a-d57fe2b2-9310-4fe5-9717-2d1370864899"/>
+      <updated>2026-12-22T21:37:35Z</updated>
+      <published>2026-12-22T21:37:35Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://cdn.prod.www.manager-magazin.de/images/0796c8ab-2113-4b8a-aaaf-9e00ccc69dec_w56_r1_fpx48.96_fpy44.99.jpg"/>
+      <content type="html"><![CDATA[<img src="https://cdn.prod.www.manager-magazin.de/images/0796c8ab-2113-4b8a-aaaf-9e00ccc69dec_w56_r1_fpx48.96_fpy44.99.jpg" alt="Mirjam Hecking"/><p>Der Dienstag im Überblick Hugo Boss und der König der Ramschware Von Mirjam Hecking 14.22 Uhr &amp;bull; Über uns &amp;bull; 4 Min Zur Merkliste hinzufügen</p>]]></content>
+    </entry>
+    <entry>
       <title>Der Tag im Überblick Sanierer Sen und die Aufholjagd von Canyon Von Kai Lange 21. Dezember, 17.08 Uhr &amp;bull; Über uns &amp;bull; 4 Min Zur Merkliste hinzufügen</title>
       <id>https://www.manager-magazin.de/ueber-uns/fresenius-chef-michael-sen-saniert-fahrradmarke-canyon-setzt-aufholjagd-fort-a-b85f7c08-84ee-4670-9889-ec1269fedac8</id>
       <link rel="alternate" href="https://www.manager-magazin.de/ueber-uns/fresenius-chef-michael-sen-saniert-fahrradmarke-canyon-setzt-aufholjagd-fort-a-b85f7c08-84ee-4670-9889-ec1269fedac8"/>
-      <updated>2026-12-22T11:56:06Z</updated>
-      <published>2026-12-22T11:56:06Z</published>
+      <updated>2026-12-22T21:37:35Z</updated>
+      <published>2026-12-22T21:37:35Z</published>
       <link rel="enclosure" type="image/jpeg" href="https://cdn.prod.www.manager-magazin.de/images/c5b9d9e0-afd7-4c89-a829-8af9be1828aa_w56_r1_fpx53_fpy49.jpg"/>
       <content type="html"><![CDATA[<img src="https://cdn.prod.www.manager-magazin.de/images/c5b9d9e0-afd7-4c89-a829-8af9be1828aa_w56_r1_fpx53_fpy49.jpg" alt="Kai Lange"/><p>Der Tag im Überblick Sanierer Sen und die Aufholjagd von Canyon Von Kai Lange 21. Dezember, 17.08 Uhr &amp;bull; Über uns &amp;bull; 4 Min Zur Merkliste hinzufügen</p>]]></content>
     </entry>
