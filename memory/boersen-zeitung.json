@@ -1,8 +1,10 @@
 {
   "version": 1,
-  "lastRunAt": "2026-12-21T23:10:55Z",
+  "lastRunAt": "2026-12-22T11:55:45Z",
   "lastFillAt": "2026-12-16T15:32:16Z",
   "items": [
+    {"id":"6adce5db-cc82-4789-96f6-aae1c33c0b42","link":"https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/auch-waehrungen-wie-der-euro-sind-sterblich","title":"Auch Währungen wie der Euro sind sterblich","date":"2026-12-22T11:23:00Z","shown":"2026-12-22T11:55:45Z"},
+    {"id":"18da3b6d-65b1-4dc3-af18-fd9ceb0995cb","link":"https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/kpmg-verliert-anschluss-an-deloitte-2","title":"Abstand zwischen KPMG und Deloitte wächst","date":"2026-12-22T06:21:59Z","shown":"2026-12-22T11:55:45Z"},
     {"id":"a4a8f389-0832-41b6-a2f2-d79920878a0e","link":"https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/was-immobilienfonds-wirklich-wert-sind","title":"Was Immobilienfonds wirklich wert sind","date":"2026-12-21T14:05:54Z","shown":"2026-12-21T23:10:55Z"},
     {"id":"994b17ac-0213-4eb8-b20f-ff815e30da9c","link":"https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/die-einschlaege-ruecken-naeher-2","title":"Die Einschläge rücken näher","date":"2026-12-21T13:45:36Z","shown":"2026-12-21T23:10:55Z"},
     {"id":"64a5c5f3-c74b-4b3b-b2d6-d21947042f1d","link":"https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/die-falsche-sicherheit-hinter-hohen-mauern","title":"Die falsche Sicherheit hinter hohen Mauern","date":"2026-12-21T13:33:36Z","shown":"2026-12-21T23:10:55Z"},

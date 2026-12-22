@@ -5,11 +5,29 @@
   <id>https://sjeap.github.io/web-feed/atom/feed-boersen-zeitung.xml</id>
   <link rel="alternate" href="https://www.boersen-zeitung.de/"/>
   <link rel="self" type="application/atom+xml" href="https://sjeap.github.io/web-feed/atom/feed-boersen-zeitung.xml"/>
-  <updated>2026-12-21T14:05:54Z</updated>
+  <updated>2026-12-22T11:23:00Z</updated>
   <author>
     <name>Börsen-Zeitung – Meinung &amp; Analyse</name>
   </author>
   <generator uri="https://github.com/sjeap/web-feed">web-feed</generator>
+    <entry>
+      <title>Auch Währungen wie der Euro sind sterblich</title>
+      <id>6adce5db-cc82-4789-96f6-aae1c33c0b42</id>
+      <link rel="alternate" href="https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/auch-waehrungen-wie-der-euro-sind-sterblich"/>
+      <updated>2026-12-22T11:23:00Z</updated>
+      <published>2026-12-22T11:23:00Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/6adce5db-cc82-4789-96f6-aae1c33c0b42/thumbnails/fadc32df-faba-44da-a09b-2ed4bcdeee03.jpeg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
+      <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/6adce5db-cc82-4789-96f6-aae1c33c0b42/thumbnails/fadc32df-faba-44da-a09b-2ed4bcdeee03.jpeg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="Auch Währungen wie der Euro sind sterblich"/><p>Auch Währungen wie der Euro sind sterblich</p>]]></content>
+    </entry>
+    <entry>
+      <title>Abstand zwischen KPMG und Deloitte wächst</title>
+      <id>18da3b6d-65b1-4dc3-af18-fd9ceb0995cb</id>
+      <link rel="alternate" href="https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/kpmg-verliert-anschluss-an-deloitte-2"/>
+      <updated>2026-12-22T06:21:59Z</updated>
+      <published>2026-12-22T06:21:59Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/18da3b6d-65b1-4dc3-af18-fd9ceb0995cb/thumbnails/b9e956d6-8b5e-4d76-943e-cb8589fc3b66.png?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
+      <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/18da3b6d-65b1-4dc3-af18-fd9ceb0995cb/thumbnails/b9e956d6-8b5e-4d76-943e-cb8589fc3b66.png?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="Abstand zwischen KPMG und Deloitte wächst"/><p>Abstand zwischen KPMG und Deloitte wächst</p>]]></content>
+    </entry>
     <entry>
       <title>Was Immobilienfonds wirklich wert sind</title>
       <id>a4a8f389-0832-41b6-a2f2-d79920878a0e</id>
