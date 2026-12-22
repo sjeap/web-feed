@@ -1,8 +1,13 @@
 {
   "version": 1,
-  "lastRunAt": "2026-12-22T11:55:45Z",
+  "lastRunAt": "2026-12-22T21:37:15Z",
   "lastFillAt": "2026-12-16T15:32:16Z",
   "items": [
+    {"id":"e92b8147-ed52-473a-8807-a4b0c3f5c8db","link":"https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/wichtiger-schub-fuer-den-ki-wettlauf","title":"Wichtiger Schub für den KI-Wettlauf","date":"2026-12-22T16:33:15Z","shown":"2026-12-22T21:37:15Z"},
+    {"id":"8774e4ff-b134-4b84-a90e-140b3915a18f","link":"https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/unfreiwillig-freiwillig","title":"Unfreiwillig freiwillig","date":"2026-12-22T15:25:59Z","shown":"2026-12-22T21:37:15Z"},
+    {"id":"59560b9a-294e-4fe1-98a3-5b359b862d1c","link":"https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/rekorde-sind-kein-ruhekissen","title":"Rekorde sind kein Ruhekissen","date":"2026-12-22T14:14:47Z","shown":"2026-12-22T21:37:15Z"},
+    {"id":"a63f9847-aade-47eb-b9e6-f2706d0fd4a9","link":"https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/europas-trumpf-sticht-nicht","title":"Europas Trumpf sticht nicht","date":"2026-12-22T13:55:29Z","shown":"2026-12-22T21:37:15Z"},
+    {"id":"670c9367-2a53-4f96-bd21-08a488a19a04","link":"https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/orcel-muss-jetzt-rasch-klarheit-schaffen","title":"Orcel muss jetzt rasch Klarheit schaffen","date":"2026-12-22T11:26:58Z","shown":"2026-12-22T21:37:15Z"},
     {"id":"6adce5db-cc82-4789-96f6-aae1c33c0b42","link":"https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/auch-waehrungen-wie-der-euro-sind-sterblich","title":"Auch Währungen wie der Euro sind sterblich","date":"2026-12-22T11:23:00Z","shown":"2026-12-22T11:55:45Z"},
     {"id":"18da3b6d-65b1-4dc3-af18-fd9ceb0995cb","link":"https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/kpmg-verliert-anschluss-an-deloitte-2","title":"Abstand zwischen KPMG und Deloitte wächst","date":"2026-12-22T06:21:59Z","shown":"2026-12-22T11:55:45Z"},
     {"id":"a4a8f389-0832-41b6-a2f2-d79920878a0e","link":"https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/was-immobilienfonds-wirklich-wert-sind","title":"Was Immobilienfonds wirklich wert sind","date":"2026-12-21T14:05:54Z","shown":"2026-12-21T23:10:55Z"},
