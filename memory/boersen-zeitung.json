@@ -1,8 +1,11 @@
 {
   "version": 1,
-  "lastRunAt": "2026-12-23T11:43:17Z",
+  "lastRunAt": "2026-12-23T21:25:43Z",
   "lastFillAt": "2026-12-16T15:32:16Z",
   "items": [
+    {"id":"160142be-3421-425a-89a6-9ebd54f4520d","link":"https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/dividenden-treiben-den-dax-an","title":"Dividenden treiben den Dax an","date":"2026-12-23T15:27:35Z","shown":"2026-12-23T21:25:43Z"},
+    {"id":"dde1c01f-4aee-4399-911a-ab2b8d463c38","link":"https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/lieber-offline-als-gehackt","title":"Lieber offline als gehackt","date":"2026-12-23T14:20:24Z","shown":"2026-12-23T21:25:43Z"},
+    {"id":"441196a8-b39c-497c-8fa7-65f0e082fd6b","link":"https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/starke-forschung-schwache-umsetzung","title":"Starke Forschung, schwache Umsetzung","date":"2026-12-23T11:34:02Z","shown":"2026-12-23T21:25:43Z"},
     {"id":"8952f7f4-fc10-4fa1-8b49-ebdb90c9e6d6","link":"https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/mit-demut-und-zuversicht-fuer-aktien","title":"Zuversicht für Aktien","date":"2026-12-23T09:04:06Z","shown":"2026-12-23T11:43:17Z"},
     {"id":"9e3aaae9-486d-4ce2-92f2-18031e3f7ac6","link":"https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/das-wichtigste-von-heute-11","title":"Baywa-Sanierung verschiebt sich","date":"2026-12-23T07:10:40Z","shown":"2026-12-23T11:43:17Z"},
     {"id":"e92b8147-ed52-473a-8807-a4b0c3f5c8db","link":"https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/wichtiger-schub-fuer-den-ki-wettlauf","title":"Wichtiger Schub für den KI-Wettlauf","date":"2026-12-22T16:33:15Z","shown":"2026-12-22T21:37:15Z"},
