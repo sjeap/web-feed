@@ -5,81 +5,81 @@
   <id>https://sjeap.github.io/web-feed/atom/feed-forschung-wissen.xml</id>
   <link rel="alternate" href="https://www.forschung-und-wissen.de/"/>
   <link rel="self" type="application/atom+xml" href="https://sjeap.github.io/web-feed/atom/feed-forschung-wissen.xml"/>
-  <updated>2026-12-23T11:43:17Z</updated>
+  <updated>2026-12-23T21:25:44Z</updated>
   <author>
     <name>Forschung und Wissen – Neuste Nachrichten</name>
   </author>
   <generator uri="https://github.com/sjeap/web-feed">web-feed</generator>
     <entry>
-      <title>Schottische Werft zerlegt weltweit erstmals Atom-U-Boot samt Reaktorraum</title>
-      <id>https://www.forschung-und-wissen.de/nachrichten/technik/schottische-werft-zerlegt-weltweit-erstmals-atom-u-boot-samt-reaktorraum-133718008</id>
-      <link rel="alternate" href="https://www.forschung-und-wissen.de/nachrichten/technik/schottische-werft-zerlegt-weltweit-erstmals-atom-u-boot-samt-reaktorraum-133718008"/>
-      <updated>2026-12-23T11:43:17Z</updated>
-      <published>2026-12-23T11:43:17Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://www.forschung-und-wissen.de/bilder/technik/Magazin-Gross/2026-12/schottische-werft-zerlegt-weltweit-erstmals-atom-u-boot-samt-reaktorraum.jpg"/>
-      <content type="html"><![CDATA[<img src="https://www.forschung-und-wissen.de/bilder/technik/Magazin-Gross/2026-12/schottische-werft-zerlegt-weltweit-erstmals-atom-u-boot-samt-reaktorraum.jpg" alt="Schottische Werft zerlegt weltweit erstmals Atom-U-Boot samt Reaktorraum"/><p>Schottische Werft zerlegt weltweit erstmals Atom-U-Boot samt Reaktorraum</p>]]></content>
+      <title>Polizei in Island erschießt Eisbärin mit Jungtier</title>
+      <id>https://www.forschung-und-wissen.de/nachrichten/biologie/polizei-in-island-erschiesst-eisbaerin-mit-jungtier-133718038</id>
+      <link rel="alternate" href="https://www.forschung-und-wissen.de/nachrichten/biologie/polizei-in-island-erschiesst-eisbaerin-mit-jungtier-133718038"/>
+      <updated>2026-12-23T21:25:44Z</updated>
+      <published>2026-12-23T21:25:44Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://www.forschung-und-wissen.de/bilder/biologie/Magazin-Gross/2026-12/polizei-in-island-erschiesst-eisbaerin-mit-jungtier.jpg"/>
+      <content type="html"><![CDATA[<img src="https://www.forschung-und-wissen.de/bilder/biologie/Magazin-Gross/2026-12/polizei-in-island-erschiesst-eisbaerin-mit-jungtier.jpg" alt="Polizei in Island erschießt Eisbärin mit Jungtier"/><p>Polizei in Island erschießt Eisbärin mit Jungtier</p>]]></content>
     </entry>
     <entry>
-      <title>Hornsea 3 liefert als größter Windpark der Welt erstmals Strom</title>
-      <id>https://www.forschung-und-wissen.de/nachrichten/umwelt/hornsea-3-liefert-als-groesster-windpark-der-welt-erstmals-strom-133718005</id>
-      <link rel="alternate" href="https://www.forschung-und-wissen.de/nachrichten/umwelt/hornsea-3-liefert-als-groesster-windpark-der-welt-erstmals-strom-133718005"/>
-      <updated>2026-12-23T11:43:17Z</updated>
-      <published>2026-12-23T11:43:17Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://www.forschung-und-wissen.de/bilder/umwelt/Magazin-Gross/2026-12/hornsea-3-liefert-als-groesster-windpark-der-welt-erstmals-strom.jpg"/>
-      <content type="html"><![CDATA[<img src="https://www.forschung-und-wissen.de/bilder/umwelt/Magazin-Gross/2026-12/hornsea-3-liefert-als-groesster-windpark-der-welt-erstmals-strom.jpg" alt="Hornsea 3 liefert als größter Windpark der Welt erstmals Strom"/><p>Hornsea 3 liefert als größter Windpark der Welt erstmals Strom</p>]]></content>
+      <title>Tausende Arbeiter bauen Chinas Bahnknoten in sieben Stunden um</title>
+      <id>https://www.forschung-und-wissen.de/nachrichten/technik/tausende-arbeiter-bauen-chinas-bahnknoten-in-sieben-stunden-um-133718032</id>
+      <link rel="alternate" href="https://www.forschung-und-wissen.de/nachrichten/technik/tausende-arbeiter-bauen-chinas-bahnknoten-in-sieben-stunden-um-133718032"/>
+      <updated>2026-12-23T21:25:44Z</updated>
+      <published>2026-12-23T21:25:44Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://www.forschung-und-wissen.de/bilder/technik/Magazin-Gross/2026-12/tausende-arbeiter-bauen-chinas-bahnknoten-in-sieben-stunden-um.jpg"/>
+      <content type="html"><![CDATA[<img src="https://www.forschung-und-wissen.de/bilder/technik/Magazin-Gross/2026-12/tausende-arbeiter-bauen-chinas-bahnknoten-in-sieben-stunden-um.jpg" alt="Tausende Arbeiter bauen Chinas Bahnknoten in sieben Stunden um"/><p>Tausende Arbeiter bauen Chinas Bahnknoten in sieben Stunden um</p>]]></content>
     </entry>
     <entry>
-      <title>OpenAI liefert 896-Seiten-Beweis für nächstes Millionen-Dollar-Rätsel</title>
-      <id>https://www.forschung-und-wissen.de/nachrichten/technik/openai-liefert-896-seiten-beweis-fuer-naechstes-millionen-dollar-raetsel-133718002</id>
-      <link rel="alternate" href="https://www.forschung-und-wissen.de/nachrichten/technik/openai-liefert-896-seiten-beweis-fuer-naechstes-millionen-dollar-raetsel-133718002"/>
-      <updated>2026-12-23T11:43:17Z</updated>
-      <published>2026-12-23T11:43:17Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://www.forschung-und-wissen.de/bilder/technik/Magazin-Gross/2026-12/openai-liefert-896-seiten-beweis-fuer-naechstes-millionen-dollar-raetsel.jpg"/>
-      <content type="html"><![CDATA[<img src="https://www.forschung-und-wissen.de/bilder/technik/Magazin-Gross/2026-12/openai-liefert-896-seiten-beweis-fuer-naechstes-millionen-dollar-raetsel.jpg" alt="OpenAI liefert 896-Seiten-Beweis für nächstes Millionen-Dollar-Rätsel"/><p>OpenAI liefert 896-Seiten-Beweis für nächstes Millionen-Dollar-Rätsel</p>]]></content>
+      <title>XPeng öffnet Robotaxis ohne Laserscanner für alle Fahrgäste</title>
+      <id>https://www.forschung-und-wissen.de/nachrichten/technik/xpeng-oeffnet-robotaxis-ohne-laserscanner-fuer-alle-fahrgaeste-133718029</id>
+      <link rel="alternate" href="https://www.forschung-und-wissen.de/nachrichten/technik/xpeng-oeffnet-robotaxis-ohne-laserscanner-fuer-alle-fahrgaeste-133718029"/>
+      <updated>2026-12-23T21:25:44Z</updated>
+      <published>2026-12-23T21:25:44Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://www.forschung-und-wissen.de/bilder/technik/Magazin-Gross/2026-12/xpeng-oeffnet-robotaxis-ohne-laserscanner-fuer-alle-fahrgaeste.jpg"/>
+      <content type="html"><![CDATA[<img src="https://www.forschung-und-wissen.de/bilder/technik/Magazin-Gross/2026-12/xpeng-oeffnet-robotaxis-ohne-laserscanner-fuer-alle-fahrgaeste.jpg" alt="XPeng öffnet Robotaxis ohne Laserscanner für alle Fahrgäste"/><p>XPeng öffnet Robotaxis ohne Laserscanner für alle Fahrgäste</p>]]></content>
     </entry>
     <entry>
-      <title>US-Startups erhalten Millionen für Serienfertigung weicher Hirnimplantate</title>
-      <id>https://www.forschung-und-wissen.de/nachrichten/medizin/weiche-hirnimplantate-bekommen-millionen-fuer-die-serienfertigung-133717978</id>
-      <link rel="alternate" href="https://www.forschung-und-wissen.de/nachrichten/medizin/weiche-hirnimplantate-bekommen-millionen-fuer-die-serienfertigung-133717978"/>
-      <updated>2026-12-23T11:43:17Z</updated>
-      <published>2026-12-23T11:43:17Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://www.forschung-und-wissen.de/bilder/medizin/Magazin-Gross/2026-12/weiche-hirnimplantate-bekommen-millionen-fuer-die-serienfertigung.jpg"/>
-      <content type="html"><![CDATA[<img src="https://www.forschung-und-wissen.de/bilder/medizin/Magazin-Gross/2026-12/weiche-hirnimplantate-bekommen-millionen-fuer-die-serienfertigung.jpg" alt="Weiche Hirnimplantate bekommen Millionen für die Serienfertigung"/><p>US-Startups erhalten Millionen für Serienfertigung weicher Hirnimplantate</p>]]></content>
+      <title>USA lassen Krebstherapie mit nur einer Infusion zu</title>
+      <id>https://www.forschung-und-wissen.de/nachrichten/medizin/usa-lassen-krebstherapie-mit-nur-einer-infusion-zu-133718041</id>
+      <link rel="alternate" href="https://www.forschung-und-wissen.de/nachrichten/medizin/usa-lassen-krebstherapie-mit-nur-einer-infusion-zu-133718041"/>
+      <updated>2026-12-23T21:25:44Z</updated>
+      <published>2026-12-23T21:25:44Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://www.forschung-und-wissen.de/bilder/medizin/Magazin-Gross/2026-12/usa-lassen-krebstherapie-mit-nur-einer-infusion-zu.jpg"/>
+      <content type="html"><![CDATA[<img src="https://www.forschung-und-wissen.de/bilder/medizin/Magazin-Gross/2026-12/usa-lassen-krebstherapie-mit-nur-einer-infusion-zu.jpg" alt="USA lassen Krebstherapie mit nur einer Infusion zu"/><p>USA lassen Krebstherapie mit nur einer Infusion zu</p>]]></content>
     </entry>
     <entry>
-      <title>Claude durchleuchtet Bitcoins Notfallplan gegen Quantenrechner</title>
-      <id>https://www.forschung-und-wissen.de/nachrichten/oekonomie/claude-durchleuchtet-bitcoins-notfallplan-gegen-quantenrechner-133717975</id>
-      <link rel="alternate" href="https://www.forschung-und-wissen.de/nachrichten/oekonomie/claude-durchleuchtet-bitcoins-notfallplan-gegen-quantenrechner-133717975"/>
-      <updated>2026-12-23T11:43:17Z</updated>
-      <published>2026-12-23T11:43:17Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://www.forschung-und-wissen.de/bilder/oekonomie/Magazin-Gross/2026-12/claude-durchleuchtet-bitcoins-notfallplan-gegen-quantenrechner.jpg"/>
-      <content type="html"><![CDATA[<img src="https://www.forschung-und-wissen.de/bilder/oekonomie/Magazin-Gross/2026-12/claude-durchleuchtet-bitcoins-notfallplan-gegen-quantenrechner.jpg" alt="Silberne und goldene Bitcoin-Münzen auf Hundert-Dollar-Scheinen"/><p>Claude durchleuchtet Bitcoins Notfallplan gegen Quantenrechner</p>]]></content>
+      <title>Grenzbeamte in London finden antiken Dämonenkopf im Koffer</title>
+      <id>https://www.forschung-und-wissen.de/nachrichten/archaeologie/grenzbeamte-in-london-finden-antiken-daemonenkopf-im-koffer-133718035</id>
+      <link rel="alternate" href="https://www.forschung-und-wissen.de/nachrichten/archaeologie/grenzbeamte-in-london-finden-antiken-daemonenkopf-im-koffer-133718035"/>
+      <updated>2026-12-23T21:25:44Z</updated>
+      <published>2026-12-23T21:25:44Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://www.forschung-und-wissen.de/bilder/archaeologie/Magazin-Gross/2026-12/grenzbeamte-in-london-finden-antiken-daemonenkopf-im-koffer.jpg"/>
+      <content type="html"><![CDATA[<img src="https://www.forschung-und-wissen.de/bilder/archaeologie/Magazin-Gross/2026-12/grenzbeamte-in-london-finden-antiken-daemonenkopf-im-koffer.jpg" alt="Grenzbeamte in London finden antiken Dämonenkopf im Koffer"/><p>Grenzbeamte in London finden antiken Dämonenkopf im Koffer</p>]]></content>
     </entry>
     <entry>
-      <title>Unregelmäßiger Schlaf entlarvt Parkinson Jahre vor der Diagnose</title>
-      <id>https://www.forschung-und-wissen.de/nachrichten/medizin/unregelmaessiger-schlaf-entlarvt-parkinson-jahre-vor-der-diagnose-133717999</id>
-      <link rel="alternate" href="https://www.forschung-und-wissen.de/nachrichten/medizin/unregelmaessiger-schlaf-entlarvt-parkinson-jahre-vor-der-diagnose-133717999"/>
-      <updated>2026-12-23T11:43:17Z</updated>
-      <published>2026-12-23T11:43:17Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://www.forschung-und-wissen.de/bilder/medizin/Magazin-Gross/2026-12/unregelmaessiger-schlaf-entlarvt-parkinson-jahre-vor-der-diagnose.jpg"/>
-      <content type="html"><![CDATA[<img src="https://www.forschung-und-wissen.de/bilder/medizin/Magazin-Gross/2026-12/unregelmaessiger-schlaf-entlarvt-parkinson-jahre-vor-der-diagnose.jpg" alt="Unregelmäßiger Schlaf entlarvt Parkinson Jahre vor der Diagnose"/><p>Unregelmäßiger Schlaf entlarvt Parkinson Jahre vor der Diagnose</p>]]></content>
+      <title>Physiker halbieren mit Claude Kosten für Dunkle-Materie-Detektor</title>
+      <id>https://www.forschung-und-wissen.de/nachrichten/physik/physiker-halbieren-mit-claude-kosten-fuer-dunkle-materie-detektor-133718017</id>
+      <link rel="alternate" href="https://www.forschung-und-wissen.de/nachrichten/physik/physiker-halbieren-mit-claude-kosten-fuer-dunkle-materie-detektor-133718017"/>
+      <updated>2026-12-23T21:25:44Z</updated>
+      <published>2026-12-23T21:25:44Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://www.forschung-und-wissen.de/bilder/physik/Magazin-Gross/2026-12/physiker-halbieren-mit-claude-kosten-fuer-dunkle-materie-detektor.jpg"/>
+      <content type="html"><![CDATA[<img src="https://www.forschung-und-wissen.de/bilder/physik/Magazin-Gross/2026-12/physiker-halbieren-mit-claude-kosten-fuer-dunkle-materie-detektor.jpg" alt="Physiker halbieren mit Claude Kosten für Dunkle-Materie-Detektor"/><p>Physiker halbieren mit Claude Kosten für Dunkle-Materie-Detektor</p>]]></content>
+    </entry>
+    <entry>
+      <title>Wie das Roulette eine Null verlor</title>
+      <id>https://www.forschung-und-wissen.de/magazin/wie-das-roulette-eine-null-verlor-133713356</id>
+      <link rel="alternate" href="https://www.forschung-und-wissen.de/magazin/wie-das-roulette-eine-null-verlor-133713356"/>
+      <updated>2026-12-23T21:25:44Z</updated>
+      <published>2026-12-23T21:25:44Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://www.forschung-und-wissen.de/bilder/magazin/Magazin-Gross/2026-09/wie-das-roulette-eine-null-verlor.jpg"/>
+      <content type="html"><![CDATA[<img src="https://www.forschung-und-wissen.de/bilder/magazin/Magazin-Gross/2026-09/wie-das-roulette-eine-null-verlor.jpg" alt="Wie das Roulette eine Null verlor"/><p>Wie das Roulette eine Null verlor</p>]]></content>
     </entry>
     <entry>
       <title>Kodex des Archimedes: Ein Gebetbuch verbarg 700 Jahre lang sein Werk</title>
       <id>https://www.forschung-und-wissen.de/magazin/kodex-des-archimedes-ein-gebetbuch-verbarg-700-jahre-lang-sein-werk-133713358</id>
       <link rel="alternate" href="https://www.forschung-und-wissen.de/magazin/kodex-des-archimedes-ein-gebetbuch-verbarg-700-jahre-lang-sein-werk-133713358"/>
-      <updated>2026-12-23T11:43:17Z</updated>
-      <published>2026-12-23T11:43:17Z</published>
+      <updated>2026-12-23T21:25:44Z</updated>
+      <published>2026-12-23T21:25:44Z</published>
       <link rel="enclosure" type="image/jpeg" href="https://www.forschung-und-wissen.de/bilder/magazin/Magazin-Gross/2026-09/kodex-des-archimedes-ein-gebetbuch-verbarg-700-jahre-lang-sein-werk.jpg"/>
       <content type="html"><![CDATA[<img src="https://www.forschung-und-wissen.de/bilder/magazin/Magazin-Gross/2026-09/kodex-des-archimedes-ein-gebetbuch-verbarg-700-jahre-lang-sein-werk.jpg" alt="Kodex des Archimedes: Ein Gebetbuch verbarg 700 Jahre lang sein Werk"/><p>Kodex des Archimedes: Ein Gebetbuch verbarg 700 Jahre lang sein Werk</p>]]></content>
-    </entry>
-    <entry>
-      <title>Wie Cornflakes zum Frühstück wurden</title>
-      <id>https://www.forschung-und-wissen.de/magazin/wie-cornflakes-zum-fruehstueck-wurden-133713416</id>
-      <link rel="alternate" href="https://www.forschung-und-wissen.de/magazin/wie-cornflakes-zum-fruehstueck-wurden-133713416"/>
-      <updated>2026-12-23T11:43:17Z</updated>
-      <published>2026-12-23T11:43:17Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://www.forschung-und-wissen.de/bilder/magazin/Magazin-Gross/2026-09/wie-cornflakes-zum-fruehstueck-wurden.jpg"/>
-      <content type="html"><![CDATA[<img src="https://www.forschung-und-wissen.de/bilder/magazin/Magazin-Gross/2026-09/wie-cornflakes-zum-fruehstueck-wurden.jpg" alt="Wie Cornflakes zum Frühstück wurden"/><p>Wie Cornflakes zum Frühstück wurden</p>]]></content>
     </entry>
 </feed>
