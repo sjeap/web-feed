@@ -1,8 +1,10 @@
 {
   "version": 1,
-  "lastRunAt": "2026-12-22T21:37:15Z",
+  "lastRunAt": "2026-12-23T11:43:17Z",
   "lastFillAt": "2026-12-16T15:32:16Z",
   "items": [
+    {"id":"8952f7f4-fc10-4fa1-8b49-ebdb90c9e6d6","link":"https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/mit-demut-und-zuversicht-fuer-aktien","title":"Zuversicht für Aktien","date":"2026-12-23T09:04:06Z","shown":"2026-12-23T11:43:17Z"},
+    {"id":"9e3aaae9-486d-4ce2-92f2-18031e3f7ac6","link":"https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/das-wichtigste-von-heute-11","title":"Baywa-Sanierung verschiebt sich","date":"2026-12-23T07:10:40Z","shown":"2026-12-23T11:43:17Z"},
     {"id":"e92b8147-ed52-473a-8807-a4b0c3f5c8db","link":"https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/wichtiger-schub-fuer-den-ki-wettlauf","title":"Wichtiger Schub für den KI-Wettlauf","date":"2026-12-22T16:33:15Z","shown":"2026-12-22T21:37:15Z"},
     {"id":"8774e4ff-b134-4b84-a90e-140b3915a18f","link":"https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/unfreiwillig-freiwillig","title":"Unfreiwillig freiwillig","date":"2026-12-22T15:25:59Z","shown":"2026-12-22T21:37:15Z"},
     {"id":"59560b9a-294e-4fe1-98a3-5b359b862d1c","link":"https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/rekorde-sind-kein-ruhekissen","title":"Rekorde sind kein Ruhekissen","date":"2026-12-22T14:14:47Z","shown":"2026-12-22T21:37:15Z"},

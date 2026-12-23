@@ -5,11 +5,29 @@
   <id>https://sjeap.github.io/web-feed/atom/feed-boersen-zeitung.xml</id>
   <link rel="alternate" href="https://www.boersen-zeitung.de/"/>
   <link rel="self" type="application/atom+xml" href="https://sjeap.github.io/web-feed/atom/feed-boersen-zeitung.xml"/>
-  <updated>2026-12-22T16:33:15Z</updated>
+  <updated>2026-12-23T09:04:06Z</updated>
   <author>
     <name>Börsen-Zeitung – Meinung &amp; Analyse</name>
   </author>
   <generator uri="https://github.com/sjeap/web-feed">web-feed</generator>
+    <entry>
+      <title>Zuversicht für Aktien</title>
+      <id>8952f7f4-fc10-4fa1-8b49-ebdb90c9e6d6</id>
+      <link rel="alternate" href="https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/mit-demut-und-zuversicht-fuer-aktien"/>
+      <updated>2026-12-23T09:04:06Z</updated>
+      <published>2026-12-23T09:04:06Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/8952f7f4-fc10-4fa1-8b49-ebdb90c9e6d6/thumbnails/712a14c2-b25a-4def-bf73-943ed3c17c15-0-0-2560-1440.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
+      <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/8952f7f4-fc10-4fa1-8b49-ebdb90c9e6d6/thumbnails/712a14c2-b25a-4def-bf73-943ed3c17c15-0-0-2560-1440.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="Zuversicht für Aktien"/><p>Zuversicht für Aktien</p>]]></content>
+    </entry>
+    <entry>
+      <title>Baywa-Sanierung verschiebt sich</title>
+      <id>9e3aaae9-486d-4ce2-92f2-18031e3f7ac6</id>
+      <link rel="alternate" href="https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/das-wichtigste-von-heute-11"/>
+      <updated>2026-12-23T07:10:40Z</updated>
+      <published>2026-12-23T07:10:40Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/9e3aaae9-486d-4ce2-92f2-18031e3f7ac6/thumbnails/b9e956d6-8b5e-4d76-943e-cb8589fc3b66.png?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
+      <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/9e3aaae9-486d-4ce2-92f2-18031e3f7ac6/thumbnails/b9e956d6-8b5e-4d76-943e-cb8589fc3b66.png?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="Baywa-Sanierung verschiebt sich"/><p>Baywa-Sanierung verschiebt sich</p>]]></content>
+    </entry>
     <entry>
       <title>Wichtiger Schub für den KI-Wettlauf</title>
       <id>e92b8147-ed52-473a-8807-a4b0c3f5c8db</id>
@@ -198,32 +216,5 @@
       <published>2026-12-17T16:16:33Z</published>
       <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/5cbbad32-5010-4392-8dde-55d99bce92e3/thumbnails/f935a268-85c9-47c6-a03c-6aab4f0faeb5-0-0-2560-1587.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
       <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/5cbbad32-5010-4392-8dde-55d99bce92e3/thumbnails/f935a268-85c9-47c6-a03c-6aab4f0faeb5-0-0-2560-1587.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="Die Mühen der Ebene"/><p>Die Mühen der Ebene</p>]]></content>
-    </entry>
-    <entry>
-      <title>Derzeit noch ein Hort der Stabilität</title>
-      <id>a6a84851-4a98-4760-8157-2f90e13d4b4d</id>
-      <link rel="alternate" href="https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/noch-ein-hort-der-stabilitaet"/>
-      <updated>2026-12-17T15:15:45Z</updated>
-      <published>2026-12-17T15:15:45Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/a6a84851-4a98-4760-8157-2f90e13d4b4d/thumbnails/9e97f1ff-53df-4623-9609-ea4bc22c2993.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
-      <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/a6a84851-4a98-4760-8157-2f90e13d4b4d/thumbnails/9e97f1ff-53df-4623-9609-ea4bc22c2993.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="Derzeit noch ein Hort der Stabilität"/><p>Derzeit noch ein Hort der Stabilität</p>]]></content>
-    </entry>
-    <entry>
-      <title>Superintelligenz hebelt die G20 aus</title>
-      <id>29e2e93f-2052-44b3-8187-be28ca7480ac</id>
-      <link rel="alternate" href="https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/superintelligenz-hebelt-die-g20-aus"/>
-      <updated>2026-12-17T15:07:04Z</updated>
-      <published>2026-12-17T15:07:04Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/29e2e93f-2052-44b3-8187-be28ca7480ac/thumbnails/78b3d5e1-289d-48ae-8b44-fab2cbf5a5d8-0-0-2560-1707.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
-      <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/29e2e93f-2052-44b3-8187-be28ca7480ac/thumbnails/78b3d5e1-289d-48ae-8b44-fab2cbf5a5d8-0-0-2560-1707.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="Superintelligenz hebelt die G20 aus"/><p>Superintelligenz hebelt die G20 aus</p>]]></content>
-    </entry>
-    <entry>
-      <title>Nur eine kurze Verschnaufpause für Europas Erdgaspreis</title>
-      <id>085d884f-d64b-405f-81c5-f79141c42e00</id>
-      <link rel="alternate" href="https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/nur-eine-kurze-verschnaufpause-fuer-europas-erdgaspreis"/>
-      <updated>2026-12-17T14:07:36Z</updated>
-      <published>2026-12-17T14:07:36Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/085d884f-d64b-405f-81c5-f79141c42e00/thumbnails/0922e2e2-4d2c-4a6e-8ea1-b7eb578c03e8-0-0-2560-1703.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
-      <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/085d884f-d64b-405f-81c5-f79141c42e00/thumbnails/0922e2e2-4d2c-4a6e-8ea1-b7eb578c03e8-0-0-2560-1703.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="Nur eine kurze Verschnaufpause für Europas Erdgaspreis"/><p>Nur eine kurze Verschnaufpause für Europas Erdgaspreis</p>]]></content>
     </entry>
 </feed>
