@@ -1,8 +1,9 @@
 {
   "version": 1,
-  "lastRunAt": "2026-12-23T21:25:57Z",
+  "lastRunAt": "2026-12-24T11:48:35Z",
   "lastFillAt": "2026-11-24T02:59:16Z",
   "items": [
+    {"id":"https://correctiv.org/faktencheck/hintergrund/2026/12/24/unserioese-umfragen-prognos-stellt-systematisch-afd-besser-gruene-schlechter-dar/","title":"Unseriöse Umfragen: „Prognos“ stellt systematisch AfD besser, Grüne schlechter dar","date":"2026-12-24T00:00:00Z","shown":"2026-12-24T11:48:35Z"},
     {"id":"https://correctiv.org/faktencheck/2026/12/22/datendiebstahl-durch-dhl-abholscheine-keine-faelle-bekannt/","title":"Datendiebstahl durch DHL-Abholscheine: Keine Fälle bekannt","date":"2026-12-22T00:00:00Z","shown":"2026-12-22T21:37:22Z"},
     {"id":"https://correctiv.org/faktencheck/2026/12/18/europapark-rust-kein-grossbrand-tiktok-beitrag-fuehrt-in-die-irre/","title":"Kein Großbrand im Europapark: Tiktok-Beitrag führt in die Irre","date":"2026-12-18T00:00:00Z","shown":"2026-12-18T20:41:55Z"},
     {"id":"https://correctiv.org/faktencheck/2026/12/17/stromhandel-importe-sind-kein-zeichen-fuer-eine-gescheiterte-energiewende/","title":"Stromhandel: Importe sind kein Zeichen für eine gescheiterte Energiewende","date":"2026-12-17T00:00:00Z","shown":"2026-12-17T20:40:55Z"},
