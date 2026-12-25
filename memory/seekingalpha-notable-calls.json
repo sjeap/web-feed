@@ -1,8 +1,10 @@
 {
   "version": 1,
-  "lastRunAt": "2026-12-25T11:42:46Z",
+  "lastRunAt": "2026-12-25T21:25:34Z",
   "lastFillAt": "2026-12-25T11:42:46Z",
   "items": [
+    {"id":"https://seekingalpha.com/MarketCurrent:4686719","link":"https://seekingalpha.com/symbol/TSM/news?source=feed_symbol_TSM#MarketCurrent:4686719","title":"Insider trades: Micron, Broadcom, CrowdStrike among notable names","date":"2026-12-25T16:35:23Z","shown":"2026-12-25T21:25:34Z"},
+    {"id":"4980317","link":"https://seekingalpha.com/article/4980317-harbor-emerging-markets-select-etf-q3-2026-commentary?source=feed_tag_etf_portfolio_strategy","title":"Harbor Emerging Markets Select ETF Q3 2026 Commentary","date":"2026-12-25T15:50:00Z","shown":"2026-12-25T21:25:34Z"},
     {"id":"4980289","link":"https://seekingalpha.com/article/4980289-puls-solid-ultra-short-term-bond-etf-favorable-market-conditions?source=feed_tag_etf_portfolio_strategy","title":"PULS: Solid Ultra Short-Term Bond ETF, Favorable Market Conditions","date":"2026-12-25T08:23:38Z","shown":"2026-12-25T11:42:46Z"},
     {"id":"4980286","link":"https://seekingalpha.com/article/4980286-i-analyzed-9-countries-inside-bndx-and-found-more-than-5-percent-in-expected-return?source=feed_tag_etf_portfolio_strategy","title":"I Analyzed 9 Countries Inside BNDX And Found More Than 5% In Expected Return","date":"2026-12-25T07:40:29Z","shown":"2026-12-25T11:42:46Z"},
     {"id":"4980285","link":"https://seekingalpha.com/article/4980285-vgit-comparable-yields-available-at-even-lower-duration?source=feed_tag_etf_portfolio_strategy","title":"VGIT: Comparable Yields Available At Even Lower Duration","date":"2026-12-25T07:18:58Z","shown":"2026-12-25T11:42:46Z"},

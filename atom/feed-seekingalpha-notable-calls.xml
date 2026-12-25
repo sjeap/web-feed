@@ -5,11 +5,25 @@
   <id>https://sjeap.github.io/web-feed/atom/feed-seekingalpha-notable-calls.xml</id>
   <link rel="alternate" href="https://seekingalpha.com/market-news/notable-calls"/>
   <link rel="self" type="application/atom+xml" href="https://sjeap.github.io/web-feed/atom/feed-seekingalpha-notable-calls.xml"/>
-  <updated>2026-12-25T08:23:38Z</updated>
+  <updated>2026-12-25T16:35:23Z</updated>
   <author>
     <name>Seeking Alpha – Notable Calls</name>
   </author>
   <generator uri="https://github.com/sjeap/web-feed">web-feed</generator>
+    <entry>
+      <title>Insider trades: Micron, Broadcom, CrowdStrike among notable names</title>
+      <id>https://seekingalpha.com/MarketCurrent:4686719</id>
+      <link rel="alternate" href="https://seekingalpha.com/symbol/TSM/news?source=feed_symbol_TSM#MarketCurrent:4686719"/>
+      <updated>2026-12-25T16:35:23Z</updated>
+      <published>2026-12-25T16:35:23Z</published>
+    </entry>
+    <entry>
+      <title>Harbor Emerging Markets Select ETF Q3 2026 Commentary</title>
+      <id>4980317</id>
+      <link rel="alternate" href="https://seekingalpha.com/article/4980317-harbor-emerging-markets-select-etf-q3-2026-commentary?source=feed_tag_etf_portfolio_strategy"/>
+      <updated>2026-12-25T15:50:00Z</updated>
+      <published>2026-12-25T15:50:00Z</published>
+    </entry>
     <entry>
       <title>PULS: Solid Ultra Short-Term Bond ETF, Favorable Market Conditions</title>
       <id>4980289</id>
@@ -170,19 +184,5 @@
       <link rel="alternate" href="https://seekingalpha.com/article/4783760-nexi-s-p-a-2025-q1-results-earnings-call-presentation?source=feed_symbol_NEXPF"/>
       <updated>2025-05-08T16:52:24Z</updated>
       <published>2025-05-08T16:52:24Z</published>
-    </entry>
-    <entry>
-      <title>BICO Group AB (publ) 2025 Q1 - Results - Earnings Call Presentation</title>
-      <id>https://seekingalpha.com/Article:4779529</id>
-      <link rel="alternate" href="https://seekingalpha.com/article/4779529-bico-group-ab-publ-2025-q1-results-earnings-call-presentation?source=feed_symbol_CLLKF"/>
-      <updated>2025-04-30T03:09:00Z</updated>
-      <published>2025-04-30T03:09:00Z</published>
-    </entry>
-    <entry>
-      <title>BICO Group AB (publ) (CLLKF) Q1 2025 Earnings Call Transcript</title>
-      <id>https://seekingalpha.com/Article:4779525</id>
-      <link rel="alternate" href="https://seekingalpha.com/article/4779525-bico-group-ab-publ-cllkf-q1-2025-earnings-call-transcript?source=feed_symbol_CLLKF"/>
-      <updated>2025-04-30T03:04:04Z</updated>
-      <published>2025-04-30T03:04:04Z</published>
     </entry>
 </feed>
