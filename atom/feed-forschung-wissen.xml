@@ -5,71 +5,71 @@
   <id>https://sjeap.github.io/web-feed/atom/feed-forschung-wissen.xml</id>
   <link rel="alternate" href="https://www.forschung-und-wissen.de/"/>
   <link rel="self" type="application/atom+xml" href="https://sjeap.github.io/web-feed/atom/feed-forschung-wissen.xml"/>
-  <updated>2026-12-25T11:42:34Z</updated>
+  <updated>2026-12-25T21:25:23Z</updated>
   <author>
     <name>Forschung und Wissen – Neuste Nachrichten</name>
   </author>
   <generator uri="https://github.com/sjeap/web-feed">web-feed</generator>
     <entry>
-      <title>Roboterbein setzt dank elektrischem Reflex weich auf Kartoffelchips auf</title>
-      <id>https://www.forschung-und-wissen.de/nachrichten/technik/roboterbein-setzt-dank-elektrischem-reflex-weich-auf-kartoffelchips-auf-133718130</id>
-      <link rel="alternate" href="https://www.forschung-und-wissen.de/nachrichten/technik/roboterbein-setzt-dank-elektrischem-reflex-weich-auf-kartoffelchips-auf-133718130"/>
-      <updated>2026-12-25T11:42:34Z</updated>
-      <published>2026-12-25T11:42:34Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://www.forschung-und-wissen.de/bilder/technik/Magazin-Gross/2026-12/roboterbein-setzt-dank-elektrischem-reflex-weich-auf-kartoffelchips-auf.jpg"/>
-      <content type="html"><![CDATA[<img src="https://www.forschung-und-wissen.de/bilder/technik/Magazin-Gross/2026-12/roboterbein-setzt-dank-elektrischem-reflex-weich-auf-kartoffelchips-auf.jpg" alt="Roboterbein setzt dank elektrischem Reflex weich auf Kartoffelchips auf"/><p>Roboterbein setzt dank elektrischem Reflex weich auf Kartoffelchips auf</p>]]></content>
+      <title>Chinesischer Hirnchip lässt Mann im Exoskelett wieder gehen</title>
+      <id>https://www.forschung-und-wissen.de/nachrichten/medizin/chinesischer-hirnchip-laesst-mann-im-exoskelett-wieder-gehen-133718181</id>
+      <link rel="alternate" href="https://www.forschung-und-wissen.de/nachrichten/medizin/chinesischer-hirnchip-laesst-mann-im-exoskelett-wieder-gehen-133718181"/>
+      <updated>2026-12-25T21:25:23Z</updated>
+      <published>2026-12-25T21:25:23Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://www.forschung-und-wissen.de/bilder/medizin/Magazin-Gross/2026-12/chinesischer-hirnchip-laesst-mann-im-exoskelett-wieder-gehen.jpg"/>
+      <content type="html"><![CDATA[<img src="https://www.forschung-und-wissen.de/bilder/medizin/Magazin-Gross/2026-12/chinesischer-hirnchip-laesst-mann-im-exoskelett-wieder-gehen.jpg" alt="Chinesischer Hirnchip lässt Mann im Exoskelett wieder gehen"/><p>Chinesischer Hirnchip lässt Mann im Exoskelett wieder gehen</p>]]></content>
     </entry>
     <entry>
-      <title>Magnetfeld eines Sterns saugt einem Exoplaneten die Atmosphäre ab</title>
-      <id>https://www.forschung-und-wissen.de/nachrichten/astronomie/magnetfeld-eines-sterns-saugt-einem-exoplaneten-die-atmosphaere-ab-133718127</id>
-      <link rel="alternate" href="https://www.forschung-und-wissen.de/nachrichten/astronomie/magnetfeld-eines-sterns-saugt-einem-exoplaneten-die-atmosphaere-ab-133718127"/>
-      <updated>2026-12-25T11:42:34Z</updated>
-      <published>2026-12-25T11:42:34Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://www.forschung-und-wissen.de/bilder/astronomie/Magazin-Gross/2026-12/magnetfeld-eines-sterns-saugt-einem-exoplaneten-die-atmosphaere-ab.jpg"/>
-      <content type="html"><![CDATA[<img src="https://www.forschung-und-wissen.de/bilder/astronomie/Magazin-Gross/2026-12/magnetfeld-eines-sterns-saugt-einem-exoplaneten-die-atmosphaere-ab.jpg" alt="Magnetfeld eines Sterns saugt einem Exoplaneten die Atmosphäre ab"/><p>Magnetfeld eines Sterns saugt einem Exoplaneten die Atmosphäre ab</p>]]></content>
+      <title>Sport nach Krebsdiagnose senkt Sterberisiko um über ein Drittel</title>
+      <id>https://www.forschung-und-wissen.de/nachrichten/medizin/sport-nach-krebsdiagnose-senkt-sterberisiko-um-ueber-ein-drittel-133718178</id>
+      <link rel="alternate" href="https://www.forschung-und-wissen.de/nachrichten/medizin/sport-nach-krebsdiagnose-senkt-sterberisiko-um-ueber-ein-drittel-133718178"/>
+      <updated>2026-12-25T21:25:23Z</updated>
+      <published>2026-12-25T21:25:23Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://www.forschung-und-wissen.de/bilder/medizin/Magazin-Gross/2026-12/sport-nach-krebsdiagnose-senkt-sterberisiko-um-ueber-ein-drittel.jpg"/>
+      <content type="html"><![CDATA[<img src="https://www.forschung-und-wissen.de/bilder/medizin/Magazin-Gross/2026-12/sport-nach-krebsdiagnose-senkt-sterberisiko-um-ueber-ein-drittel.jpg" alt="Sport nach Krebsdiagnose senkt Sterberisiko um über ein Drittel"/><p>Sport nach Krebsdiagnose senkt Sterberisiko um über ein Drittel</p>]]></content>
     </entry>
     <entry>
-      <title>Claude baut im Schwarm ganz Manhattan im Browser nach</title>
-      <id>https://www.forschung-und-wissen.de/nachrichten/technik/claude-baut-im-schwarm-ganz-manhattan-im-browser-nach-133718124</id>
-      <link rel="alternate" href="https://www.forschung-und-wissen.de/nachrichten/technik/claude-baut-im-schwarm-ganz-manhattan-im-browser-nach-133718124"/>
-      <updated>2026-12-25T11:42:34Z</updated>
-      <published>2026-12-25T11:42:34Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://www.forschung-und-wissen.de/bilder/technik/Magazin-Gross/2026-12/claude-baut-im-schwarm-ganz-manhattan-im-browser-nach.jpg"/>
-      <content type="html"><![CDATA[<img src="https://www.forschung-und-wissen.de/bilder/technik/Magazin-Gross/2026-12/claude-baut-im-schwarm-ganz-manhattan-im-browser-nach.jpg" alt="Claude baut im Schwarm ganz Manhattan im Browser nach"/><p>Claude baut im Schwarm ganz Manhattan im Browser nach</p>]]></content>
+      <title>David Jordan formalisiert mit Anthropic 421 Sätze der Quantentopologie</title>
+      <id>https://www.forschung-und-wissen.de/nachrichten/technik/david-jordan-formalisiert-mit-anthropic-421-saetze-der-quantentopologie-133718151</id>
+      <link rel="alternate" href="https://www.forschung-und-wissen.de/nachrichten/technik/david-jordan-formalisiert-mit-anthropic-421-saetze-der-quantentopologie-133718151"/>
+      <updated>2026-12-25T21:25:23Z</updated>
+      <published>2026-12-25T21:25:23Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://www.forschung-und-wissen.de/bilder/technik/Magazin-Gross/2026-12/david-jordan-formalisiert-mit-anthropic-421-saetze-der-quantentopologie.jpg"/>
+      <content type="html"><![CDATA[<img src="https://www.forschung-und-wissen.de/bilder/technik/Magazin-Gross/2026-12/david-jordan-formalisiert-mit-anthropic-421-saetze-der-quantentopologie.jpg" alt="David Jordan formalisiert mit Anthropic 421 Sätze der Quantentopologie"/><p>David Jordan formalisiert mit Anthropic 421 Sätze der Quantentopologie</p>]]></content>
     </entry>
     <entry>
-      <title>Mikroben leben von Gasen aus der Mars-Atmosphäre</title>
-      <id>https://www.forschung-und-wissen.de/nachrichten/astronomie/mikroben-leben-von-gasen-aus-der-mars-atmosphaere-133718118</id>
-      <link rel="alternate" href="https://www.forschung-und-wissen.de/nachrichten/astronomie/mikroben-leben-von-gasen-aus-der-mars-atmosphaere-133718118"/>
-      <updated>2026-12-25T11:42:34Z</updated>
-      <published>2026-12-25T11:42:34Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://www.forschung-und-wissen.de/bilder/astronomie/Magazin-Gross/2026-12/mikroben-leben-von-gasen-aus-der-mars-atmosphaere.jpg"/>
-      <content type="html"><![CDATA[<img src="https://www.forschung-und-wissen.de/bilder/astronomie/Magazin-Gross/2026-12/mikroben-leben-von-gasen-aus-der-mars-atmosphaere.jpg" alt="Felslandschaft im Gale-Krater auf dem Mars unter der dunstigen Marsatmosphäre"/><p>Mikroben leben von Gasen aus der Mars-Atmosphäre</p>]]></content>
+      <title>Moderna senkt lebensbedrohliche Krisen bei seltener Erbkrankheit</title>
+      <id>https://www.forschung-und-wissen.de/nachrichten/medizin/moderna-senkt-lebensbedrohliche-krisen-bei-seltener-erbkrankheit-133718166</id>
+      <link rel="alternate" href="https://www.forschung-und-wissen.de/nachrichten/medizin/moderna-senkt-lebensbedrohliche-krisen-bei-seltener-erbkrankheit-133718166"/>
+      <updated>2026-12-25T21:25:23Z</updated>
+      <published>2026-12-25T21:25:23Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://www.forschung-und-wissen.de/bilder/medizin/Magazin-Gross/2026-12/moderna-senkt-lebensbedrohliche-krisen-bei-seltener-erbkrankheit.jpg"/>
+      <content type="html"><![CDATA[<img src="https://www.forschung-und-wissen.de/bilder/medizin/Magazin-Gross/2026-12/moderna-senkt-lebensbedrohliche-krisen-bei-seltener-erbkrankheit.jpg" alt="Moderna senkt lebensbedrohliche Krisen bei seltener Erbkrankheit"/><p>Moderna senkt lebensbedrohliche Krisen bei seltener Erbkrankheit</p>]]></content>
     </entry>
     <entry>
-      <title>Holzkohle-Fossil zeigt 450 Millionen Jahre alten unbekannten Landorganismus</title>
-      <id>https://www.forschung-und-wissen.de/nachrichten/biologie/holzkohle-fossil-zeigt-450-millionen-jahre-alten-unbekannten-landorganismus-133718121</id>
-      <link rel="alternate" href="https://www.forschung-und-wissen.de/nachrichten/biologie/holzkohle-fossil-zeigt-450-millionen-jahre-alten-unbekannten-landorganismus-133718121"/>
-      <updated>2026-12-25T11:42:34Z</updated>
-      <published>2026-12-25T11:42:34Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://www.forschung-und-wissen.de/bilder/biologie/Magazin-Gross/2026-12/holzkohle-fossil-zeigt-450-millionen-jahre-alten-unbekannten-landorganismus.jpg"/>
-      <content type="html"><![CDATA[<img src="https://www.forschung-und-wissen.de/bilder/biologie/Magazin-Gross/2026-12/holzkohle-fossil-zeigt-450-millionen-jahre-alten-unbekannten-landorganismus.jpg" alt="Holzkohle-Fossil zeigt 450 Millionen Jahre alten unbekannten Landorganismus"/><p>Holzkohle-Fossil zeigt 450 Millionen Jahre alten unbekannten Landorganismus</p>]]></content>
+      <title>NASA zeigt einen Weihnachtsbaum aus jungen Sternen</title>
+      <id>https://www.forschung-und-wissen.de/nachrichten/astronomie/nasa-zeigt-einen-weihnachtsbaum-aus-jungen-sternen-133718175</id>
+      <link rel="alternate" href="https://www.forschung-und-wissen.de/nachrichten/astronomie/nasa-zeigt-einen-weihnachtsbaum-aus-jungen-sternen-133718175"/>
+      <updated>2026-12-25T21:25:23Z</updated>
+      <published>2026-12-25T21:25:23Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://www.forschung-und-wissen.de/bilder/astronomie/Magazin-Gross/2026-12/nasa-zeigt-einen-weihnachtsbaum-aus-jungen-sternen.jpg"/>
+      <content type="html"><![CDATA[<img src="https://www.forschung-und-wissen.de/bilder/astronomie/Magazin-Gross/2026-12/nasa-zeigt-einen-weihnachtsbaum-aus-jungen-sternen.jpg" alt="NASA zeigt einen Weihnachtsbaum aus jungen Sternen"/><p>NASA zeigt einen Weihnachtsbaum aus jungen Sternen</p>]]></content>
     </entry>
     <entry>
-      <title>Dänemark knackt sein Elektroauto-Ziel für 2030 drei Jahre vor der Frist</title>
-      <id>https://www.forschung-und-wissen.de/nachrichten/oekonomie/daenemark-knackt-sein-elektroauto-ziel-fuer-2030-drei-jahre-vor-der-frist-133718115</id>
-      <link rel="alternate" href="https://www.forschung-und-wissen.de/nachrichten/oekonomie/daenemark-knackt-sein-elektroauto-ziel-fuer-2030-drei-jahre-vor-der-frist-133718115"/>
-      <updated>2026-12-25T11:42:34Z</updated>
-      <published>2026-12-25T11:42:34Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://www.forschung-und-wissen.de/bilder/oekonomie/Magazin-Gross/2026-12/daenemark-knackt-sein-elektroauto-ziel-fuer-2030-drei-jahre-vor-der-frist.jpg"/>
-      <content type="html"><![CDATA[<img src="https://www.forschung-und-wissen.de/bilder/oekonomie/Magazin-Gross/2026-12/daenemark-knackt-sein-elektroauto-ziel-fuer-2030-drei-jahre-vor-der-frist.jpg" alt="Dänemark knackt sein Elektroauto-Ziel für 2030 drei Jahre vor der Frist"/><p>Dänemark knackt sein Elektroauto-Ziel für 2030 drei Jahre vor der Frist</p>]]></content>
+      <title>Hydrogel aus Krabbenschalen hält das 50.000-Fache des eigenen Gewichts</title>
+      <id>https://www.forschung-und-wissen.de/nachrichten/chemie/hydrogel-aus-krabbenschalen-haelt-das-50.000-fache-des-eigenen-gewichts-133718163</id>
+      <link rel="alternate" href="https://www.forschung-und-wissen.de/nachrichten/chemie/hydrogel-aus-krabbenschalen-haelt-das-50.000-fache-des-eigenen-gewichts-133718163"/>
+      <updated>2026-12-25T21:25:23Z</updated>
+      <published>2026-12-25T21:25:23Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://www.forschung-und-wissen.de/bilder/chemie/Magazin-Gross/2026-12/hydrogel-aus-krabbenschalen-haelt-das-50.000-fache-des-eigenen-gewichts.jpg"/>
+      <content type="html"><![CDATA[<img src="https://www.forschung-und-wissen.de/bilder/chemie/Magazin-Gross/2026-12/hydrogel-aus-krabbenschalen-haelt-das-50.000-fache-des-eigenen-gewichts.jpg" alt="Hydrogel aus Krabbenschalen hält das 50.000-Fache des eigenen Gewichts"/><p>Hydrogel aus Krabbenschalen hält das 50.000-Fache des eigenen Gewichts</p>]]></content>
     </entry>
     <entry>
       <title>Bletchley Park: Die größte Codeknackeroperation des Zweiten Weltkriegs</title>
       <id>https://www.forschung-und-wissen.de/magazin/bletchley-park-die-groesste-codeknackeroperation-des-zweiten-weltkriegs-133713347</id>
       <link rel="alternate" href="https://www.forschung-und-wissen.de/magazin/bletchley-park-die-groesste-codeknackeroperation-des-zweiten-weltkriegs-133713347"/>
-      <updated>2026-12-25T11:42:34Z</updated>
-      <published>2026-12-25T11:42:34Z</published>
+      <updated>2026-12-25T21:25:23Z</updated>
+      <published>2026-12-25T21:25:23Z</published>
       <link rel="enclosure" type="image/jpeg" href="https://www.forschung-und-wissen.de/bilder/magazin/Magazin-Gross/2026-09/bletchley-park-die-groesste-codeknackeroperation-des-zweiten-weltkriegs.jpg"/>
       <content type="html"><![CDATA[<img src="https://www.forschung-und-wissen.de/bilder/magazin/Magazin-Gross/2026-09/bletchley-park-die-groesste-codeknackeroperation-des-zweiten-weltkriegs.jpg" alt="Bletchley Park: Die größte Codeknackeroperation des Zweiten Weltkriegs"/><p>Bletchley Park: Die größte Codeknackeroperation des Zweiten Weltkriegs</p>]]></content>
     </entry>
@@ -77,8 +77,8 @@
       <title>Struwwelpeter: 1844 fand ein Arzt kein Kinderbuch und zeichnete selbst</title>
       <id>https://www.forschung-und-wissen.de/magazin/struwwelpeter-1844-fand-ein-arzt-kein-kinderbuch-und-zeichnete-selbst-133713361</id>
       <link rel="alternate" href="https://www.forschung-und-wissen.de/magazin/struwwelpeter-1844-fand-ein-arzt-kein-kinderbuch-und-zeichnete-selbst-133713361"/>
-      <updated>2026-12-25T11:42:34Z</updated>
-      <published>2026-12-25T11:42:34Z</published>
+      <updated>2026-12-25T21:25:23Z</updated>
+      <published>2026-12-25T21:25:23Z</published>
       <link rel="enclosure" type="image/jpeg" href="https://www.forschung-und-wissen.de/bilder/magazin/Magazin-Gross/2026-09/struwwelpeter-1844-fand-ein-arzt-kein-kinderbuch-und-zeichnete-selbst.jpg"/>
       <content type="html"><![CDATA[<img src="https://www.forschung-und-wissen.de/bilder/magazin/Magazin-Gross/2026-09/struwwelpeter-1844-fand-ein-arzt-kein-kinderbuch-und-zeichnete-selbst.jpg" alt="Struwwelpeter: 1844 fand ein Arzt kein Kinderbuch und zeichnete selbst"/><p>Struwwelpeter: 1844 fand ein Arzt kein Kinderbuch und zeichnete selbst</p>]]></content>
     </entry>
