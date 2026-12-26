@@ -5,11 +5,67 @@
   <id>https://sjeap.github.io/web-feed/atom/feed-seekingalpha-notable-calls.xml</id>
   <link rel="alternate" href="https://seekingalpha.com/market-news/notable-calls"/>
   <link rel="self" type="application/atom+xml" href="https://sjeap.github.io/web-feed/atom/feed-seekingalpha-notable-calls.xml"/>
-  <updated>2026-12-26T08:39:17Z</updated>
+  <updated>2026-12-26T16:17:22Z</updated>
   <author>
     <name>Seeking Alpha – Notable Calls</name>
   </author>
   <generator uri="https://github.com/sjeap/web-feed">web-feed</generator>
+    <entry>
+      <title>FDHY: Factor Screening Beats HYG And Peers</title>
+      <id>4980398</id>
+      <link rel="alternate" href="https://seekingalpha.com/article/4980398-fdhy-factor-screening-beats-hyg-and-peers?source=feed_tag_etf_portfolio_strategy"/>
+      <updated>2026-12-26T16:17:22Z</updated>
+      <published>2026-12-26T16:17:22Z</published>
+    </entry>
+    <entry>
+      <title>China pledges retaliatory measures if U.S. enacts chip export bill</title>
+      <id>https://seekingalpha.com/MarketCurrent:4686745</id>
+      <link rel="alternate" href="https://seekingalpha.com/symbol/ASML/news?source=feed_symbol_ASML#MarketCurrent:4686745"/>
+      <updated>2026-12-26T15:14:15Z</updated>
+      <published>2026-12-26T15:14:15Z</published>
+    </entry>
+    <entry>
+      <title>VIG: Superior To SCHD In Terms Of Dividend Growth</title>
+      <id>4980393</id>
+      <link rel="alternate" href="https://seekingalpha.com/article/4980393-vig-superior-to-schd-in-terms-of-dividend-growth?source=feed_tag_etf_portfolio_strategy"/>
+      <updated>2026-12-26T14:17:49Z</updated>
+      <published>2026-12-26T14:17:49Z</published>
+    </entry>
+    <entry>
+      <title>SPHQ: Buy For Reliability And Resilience In 2027</title>
+      <id>4980390</id>
+      <link rel="alternate" href="https://seekingalpha.com/article/4980390-sphq-buy-for-reliability-and-resilience-in-2027?source=feed_tag_etf_portfolio_strategy"/>
+      <updated>2026-12-26T14:04:28Z</updated>
+      <published>2026-12-26T14:04:28Z</published>
+    </entry>
+    <entry>
+      <title>FITZ: High-Quality Strategy Worth Shortlisting, A Hold</title>
+      <id>4980389</id>
+      <link rel="alternate" href="https://seekingalpha.com/article/4980389-fitz-high-quality-strategy-worth-shortlisting-a-hold?source=feed_tag_etf_portfolio_strategy"/>
+      <updated>2026-12-26T13:57:45Z</updated>
+      <published>2026-12-26T13:57:45Z</published>
+    </entry>
+    <entry>
+      <title>NMAI: A Unique CEF With Low Tech Exposure And A High Yield</title>
+      <id>4980385</id>
+      <link rel="alternate" href="https://seekingalpha.com/article/4980385-nmai-a-unique-cef-with-low-tech-exposure-and-a-high-yield?source=feed_tag_etf_portfolio_strategy"/>
+      <updated>2026-12-26T13:39:55Z</updated>
+      <published>2026-12-26T13:39:55Z</published>
+    </entry>
+    <entry>
+      <title>How I Use Capital-Efficient ETFs Like NTSX And RSST</title>
+      <id>4980038</id>
+      <link rel="alternate" href="https://seekingalpha.com/article/4980038-how-i-use-capital-efficient-etfs-like-ntsx-and-rsst?source=feed_tag_etf_portfolio_strategy"/>
+      <updated>2026-12-26T13:00:00Z</updated>
+      <published>2026-12-26T13:00:00Z</published>
+    </entry>
+    <entry>
+      <title>ASML: Chip Controls Vs. Rare Earth Metallica, And Why Nothing Else Matters</title>
+      <id>https://seekingalpha.com/Article:4980379</id>
+      <link rel="alternate" href="https://seekingalpha.com/article/4980379-asml-chip-controls-vs-rare-earth-metallica-nothing-else-matters?source=feed_symbol_ASML"/>
+      <updated>2026-12-26T12:11:19Z</updated>
+      <published>2026-12-26T12:11:19Z</published>
+    </entry>
     <entry>
       <title>A Contrarian View On Interest Rates - Selectively Add EDV</title>
       <id>4980367</id>
@@ -128,61 +184,5 @@
       <link rel="alternate" href="https://seekingalpha.com/article/4834020-lair-liquide-s-a-aiquy-q3-2025-sales-trading-statement-call-slideshow?source=feed_symbol_AIQUY"/>
       <updated>2025-10-28T13:40:25Z</updated>
       <published>2025-10-28T13:40:25Z</published>
-    </entry>
-    <entry>
-      <title>Air Liquide: A Hidden Backbone Of The AI Era And The Hydrogen Economy</title>
-      <id>https://seekingalpha.com/Article:4828873</id>
-      <link rel="alternate" href="https://seekingalpha.com/article/4828873-air-liquide-hidden-backbone-of-the-ai-era-and-the-hydrogen-economy?source=feed_symbol_AIQUY"/>
-      <updated>2025-10-09T15:51:55Z</updated>
-      <published>2025-10-09T15:51:55Z</published>
-    </entry>
-    <entry>
-      <title>Key deals this week: Vital Energy, Dayforce, Nexstar Media, Workday, Salesforce and more</title>
-      <id>https://seekingalpha.com/MarketCurrent:4488552</id>
-      <link rel="alternate" href="https://seekingalpha.com/symbol/AIQUY/news?source=feed_symbol_AIQUY#MarketCurrent:4488552"/>
-      <updated>2025-08-23T19:15:34Z</updated>
-      <published>2025-08-23T19:15:34Z</published>
-    </entry>
-    <entry>
-      <title>BICO Group AB reports interim Q1 results</title>
-      <id>https://seekingalpha.com/MarketCurrent:4436863</id>
-      <link rel="alternate" href="https://seekingalpha.com/symbol/CLLKF/news?source=feed_symbol_CLLKF#MarketCurrent:4436863"/>
-      <updated>2025-04-29T12:33:12Z</updated>
-      <published>2025-04-29T12:33:12Z</published>
-    </entry>
-    <entry>
-      <title>Nexi S.p.A. (NEXPF) Q4 2024 Earnings Call Transcript</title>
-      <id>https://seekingalpha.com/Article:4763647</id>
-      <link rel="alternate" href="https://seekingalpha.com/article/4763647-nexi-s-p-a-nexpf-q4-2024-earnings-call-transcript?source=feed_symbol_NEXPF"/>
-      <updated>2025-02-28T21:26:03Z</updated>
-      <published>2025-02-28T21:26:03Z</published>
-    </entry>
-    <entry>
-      <title>Nexi S.p.A. reports FY results</title>
-      <id>https://seekingalpha.com/MarketCurrent:4415477</id>
-      <link rel="alternate" href="https://seekingalpha.com/symbol/NEXPF/news?source=feed_symbol_NEXPF#MarketCurrent:4415477"/>
-      <updated>2025-02-28T11:04:17Z</updated>
-      <published>2025-02-28T11:04:17Z</published>
-    </entry>
-    <entry>
-      <title>BICO sees 12% EBITDA margin improvement in Q4 2024, outlines strategic focus on lab automation and recurring revenues</title>
-      <id>https://seekingalpha.com/MarketCurrent:4410391</id>
-      <link rel="alternate" href="https://seekingalpha.com/symbol/CLLKF/news?source=feed_symbol_CLLKF#MarketCurrent:4410391"/>
-      <updated>2025-02-19T18:22:48Z</updated>
-      <published>2025-02-19T18:22:48Z</published>
-    </entry>
-    <entry>
-      <title>BICO Group AB (CLLKF) Q4 2024 Earnings Call Transcript</title>
-      <id>https://seekingalpha.com/Article:4759721</id>
-      <link rel="alternate" href="https://seekingalpha.com/article/4759721-bico-group-ab-cllkf-q4-2024-earnings-call-transcript?source=feed_symbol_CLLKF"/>
-      <updated>2025-02-19T18:22:05Z</updated>
-      <published>2025-02-19T18:22:05Z</published>
-    </entry>
-    <entry>
-      <title>BICO Group AB reports FY results</title>
-      <id>https://seekingalpha.com/MarketCurrent:4409899</id>
-      <link rel="alternate" href="https://seekingalpha.com/symbol/CLLKF/news?source=feed_symbol_CLLKF#MarketCurrent:4409899"/>
-      <updated>2025-02-19T10:37:07Z</updated>
-      <published>2025-02-19T10:37:07Z</published>
     </entry>
 </feed>
