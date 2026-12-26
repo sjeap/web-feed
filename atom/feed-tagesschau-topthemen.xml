@@ -5,54 +5,54 @@
   <id>https://sjeap.github.io/web-feed/atom/feed-tagesschau-topthemen.xml</id>
   <link rel="alternate" href="https://www.tagesschau.de/"/>
   <link rel="self" type="application/atom+xml" href="https://sjeap.github.io/web-feed/atom/feed-tagesschau-topthemen.xml"/>
-  <updated>2026-12-26T11:12:03Z</updated>
+  <updated>2026-12-26T20:15:09Z</updated>
   <author>
     <name>tagesschau – Die wichtigsten Nachrichten</name>
   </author>
   <generator uri="https://github.com/sjeap/web-feed">web-feed</generator>
     <entry>
-      <title>Nach Ende der Waffenruhe: Russland greift erneut Kiew mit Raketen an</title>
-      <id>https://www.tagesschau.de/ausland/europa/ukraine-russland-nach-waffenruhe-100.html</id>
-      <link rel="alternate" href="https://www.tagesschau.de/ausland/europa/ukraine-russland-nach-waffenruhe-100.html"/>
-      <updated>2026-12-26T11:12:03Z</updated>
-      <published>2026-12-26T11:12:03Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/ece4cdbe-417c-4d8c-8df1-f0735bc64f42/AAABorFuOo4/AAABnSSvrFg/16x9-big/kiew-608.jpg?width=1280"/>
-      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/ece4cdbe-417c-4d8c-8df1-f0735bc64f42/AAABorFuOo4/AAABnSSvrFg/16x9-big/kiew-608.jpg?width=1280" alt="Nach Ende der Waffenruhe: Russland greift erneut Kiew mit Raketen an"/><p>Nach Ende der Waffenruhe: Russland greift erneut Kiew mit Raketen an</p>]]></content>
+      <title>Selenskyj warnt vor neuen russischen Angriffen</title>
+      <id>https://www.tagesschau.de/ausland/europa/ukraine-angriffe-222.html</id>
+      <link rel="alternate" href="https://www.tagesschau.de/ausland/europa/ukraine-angriffe-222.html"/>
+      <updated>2026-12-26T20:15:09Z</updated>
+      <published>2026-12-26T20:15:09Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/c86dcb8d-6d54-4096-8698-a779ea0aa5dd/AAABorMRWQY/AAABnSSvrFg/16x9-big/ukraine-kiew-224.jpg?width=1280"/>
+      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/c86dcb8d-6d54-4096-8698-a779ea0aa5dd/AAABorMRWQY/AAABnSSvrFg/16x9-big/ukraine-kiew-224.jpg?width=1280" alt="Selenskyj warnt vor neuen russischen Angriffen"/><p>Selenskyj warnt vor neuen russischen Angriffen</p>]]></content>
     </entry>
     <entry>
       <title>Finnland meldet Luftraumverletzung durch Russland</title>
       <id>https://www.tagesschau.de/ausland/europa/finnland-russland-luftraum-marschflugkoerper-100.html</id>
       <link rel="alternate" href="https://www.tagesschau.de/ausland/europa/finnland-russland-luftraum-marschflugkoerper-100.html"/>
-      <updated>2026-12-26T11:12:03Z</updated>
-      <published>2026-12-26T11:12:03Z</published>
+      <updated>2026-12-26T20:15:09Z</updated>
+      <published>2026-12-26T20:15:09Z</published>
       <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/97a44ff7-b0c8-4cd4-bf0e-1cb8081834d8/AAABorAKcbc/AAABnSSvrFg/16x9-big/stubb-116.jpg?width=1280"/>
       <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/97a44ff7-b0c8-4cd4-bf0e-1cb8081834d8/AAABorAKcbc/AAABnSSvrFg/16x9-big/stubb-116.jpg?width=1280" alt="Finnland meldet Luftraumverletzung durch Russland"/><p>Finnland meldet Luftraumverletzung durch Russland</p>]]></content>
     </entry>
     <entry>
-      <title>Österreich: Schneefall sorgt für Lawinengefahr und abgeschnittene Orte</title>
-      <id>https://www.tagesschau.de/ausland/europa/oesterreich-lawinen-schnee-100.html</id>
-      <link rel="alternate" href="https://www.tagesschau.de/ausland/europa/oesterreich-lawinen-schnee-100.html"/>
-      <updated>2026-12-26T11:12:03Z</updated>
-      <published>2026-12-26T11:12:03Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/d2b4a089-ce97-4c77-9008-550b884a91b4/AAABoq-L_CA/AAABnSSvrFg/16x9-big/oesterreich-schnee-106.jpg?width=1280"/>
-      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/d2b4a089-ce97-4c77-9008-550b884a91b4/AAABoq-L_CA/AAABnSSvrFg/16x9-big/oesterreich-schnee-106.jpg?width=1280" alt="Österreich: Schneefall sorgt für Lawinengefahr und abgeschnittene Orte"/><p>Österreich: Schneefall sorgt für Lawinengefahr und abgeschnittene Orte</p>]]></content>
+      <title>Nach wochenlangem Kampf: Syrerin mit Tochter muss nach Damaskus zurück</title>
+      <id>https://www.tagesschau.de/inland/innenpolitik/abschiebung-syrien-106.html</id>
+      <link rel="alternate" href="https://www.tagesschau.de/inland/innenpolitik/abschiebung-syrien-106.html"/>
+      <updated>2026-12-26T20:15:09Z</updated>
+      <published>2026-12-26T20:15:09Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/92292f80-2db9-48b1-91c9-3d8603e44e54/AAABorKtWpk/AAABnSSvrFg/16x9-big/muenchen-flughafen-104.jpg?width=1280"/>
+      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/92292f80-2db9-48b1-91c9-3d8603e44e54/AAABorKtWpk/AAABnSSvrFg/16x9-big/muenchen-flughafen-104.jpg?width=1280" alt="Nach wochenlangem Kampf: Syrerin mit Tochter muss nach Damaskus zurück"/><p>Nach wochenlangem Kampf: Syrerin mit Tochter muss nach Damaskus zurück</p>]]></content>
     </entry>
     <entry>
-      <title>Mindestens 17 Tote durch Erdrutsche nach Starkregen in Ecuador</title>
-      <id>https://www.tagesschau.de/ausland/amerika/ecuador-el-nino-104.html</id>
-      <link rel="alternate" href="https://www.tagesschau.de/ausland/amerika/ecuador-el-nino-104.html"/>
-      <updated>2026-12-26T11:12:03Z</updated>
-      <published>2026-12-26T11:12:03Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/92aa4083-14f0-414b-b746-d36522b85101/AAABorGXNoI/AAABnSSvrFg/16x9-big/ecuador-ueberflutung-100.jpg?width=1280"/>
-      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/92aa4083-14f0-414b-b746-d36522b85101/AAABorGXNoI/AAABnSSvrFg/16x9-big/ecuador-ueberflutung-100.jpg?width=1280" alt="Mindestens 17 Tote durch Erdrutsche nach Starkregen in Ecuador"/><p>Mindestens 17 Tote durch Erdrutsche nach Starkregen in Ecuador</p>]]></content>
+      <title>Sorgen vor Militäreinsatz: US-Drohungen inmitten der Krise in Kuba</title>
+      <id>https://www.tagesschau.de/ausland/amerika/kuba-usa-kriegsschiff-100.html</id>
+      <link rel="alternate" href="https://www.tagesschau.de/ausland/amerika/kuba-usa-kriegsschiff-100.html"/>
+      <updated>2026-12-26T20:15:09Z</updated>
+      <published>2026-12-26T20:15:09Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/4b6c638e-a2c3-4786-bb27-359a67ab2b40/AAABorJZUfM/AAABnSSvrFg/16x9-big/kuba-weichnachten-100.jpg?width=1280"/>
+      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/4b6c638e-a2c3-4786-bb27-359a67ab2b40/AAABorJZUfM/AAABnSSvrFg/16x9-big/kuba-weichnachten-100.jpg?width=1280" alt="Sorgen vor Militäreinsatz: US-Drohungen inmitten der Krise in Kuba"/><p>Sorgen vor Militäreinsatz: US-Drohungen inmitten der Krise in Kuba</p>]]></content>
     </entry>
     <entry>
-      <title>Künstliche Intelligenz: Wildberger warnt vor Abhängigkeit von USA und China</title>
-      <id>https://www.tagesschau.de/inland/innenpolitik/wildberger-ki-regulierung-100.html</id>
-      <link rel="alternate" href="https://www.tagesschau.de/inland/innenpolitik/wildberger-ki-regulierung-100.html"/>
-      <updated>2026-12-26T11:12:03Z</updated>
-      <published>2026-12-26T11:12:03Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/fc713915-273c-41b9-8971-2b65213589a8/AAABorEC1E0/AAABnSSvrFg/16x9-big/karsten-wildberger-112.jpg?width=1280"/>
-      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/fc713915-273c-41b9-8971-2b65213589a8/AAABorEC1E0/AAABnSSvrFg/16x9-big/karsten-wildberger-112.jpg?width=1280" alt="Künstliche Intelligenz: Wildberger warnt vor Abhängigkeit von USA und China"/><p>Künstliche Intelligenz: Wildberger warnt vor Abhängigkeit von USA und China</p>]]></content>
+      <title>Drohung gegen US-Botschaft: Machtprobe mit schwerbewaffneter Miliz im Irak</title>
+      <id>https://www.tagesschau.de/ausland/asien/irak-kataibmiliz-100.html</id>
+      <link rel="alternate" href="https://www.tagesschau.de/ausland/asien/irak-kataibmiliz-100.html"/>
+      <updated>2026-12-26T20:15:09Z</updated>
+      <published>2026-12-26T20:15:09Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/75828850-c87d-4584-af30-36ee6d2ecb7c/AAABorL7Qdc/AAABnSSvrFg/16x9-big/kataib-hisbollah-soldaten-waffen-100.jpg?width=1280"/>
+      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/75828850-c87d-4584-af30-36ee6d2ecb7c/AAABorL7Qdc/AAABnSSvrFg/16x9-big/kataib-hisbollah-soldaten-waffen-100.jpg?width=1280" alt="Drohung gegen US-Botschaft: Machtprobe mit schwerbewaffneter Miliz im Irak"/><p>Drohung gegen US-Botschaft: Machtprobe mit schwerbewaffneter Miliz im Irak</p>]]></content>
     </entry>
 </feed>
