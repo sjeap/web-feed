@@ -5,11 +5,95 @@
   <id>https://sjeap.github.io/web-feed/atom/feed-seekingalpha-notable-calls.xml</id>
   <link rel="alternate" href="https://seekingalpha.com/market-news/notable-calls"/>
   <link rel="self" type="application/atom+xml" href="https://sjeap.github.io/web-feed/atom/feed-seekingalpha-notable-calls.xml"/>
-  <updated>2026-12-27T08:57:24Z</updated>
+  <updated>2026-12-27T20:26:50Z</updated>
   <author>
     <name>Seeking Alpha – Notable Calls</name>
   </author>
   <generator uri="https://github.com/sjeap/web-feed">web-feed</generator>
+    <entry>
+      <title>Trump says chip bill would lead to &apos;inevitable&apos; Chinese attack on Taiwan: report</title>
+      <id>https://seekingalpha.com/MarketCurrent:4686754</id>
+      <link rel="alternate" href="https://seekingalpha.com/symbol/TSM/news?source=feed_symbol_TSM#MarketCurrent:4686754"/>
+      <updated>2026-12-27T20:26:50Z</updated>
+      <published>2026-12-27T20:26:50Z</published>
+    </entry>
+    <entry>
+      <title>IVW: A Buy As Valuation Improves And AI Leadership Evolves</title>
+      <id>4980485</id>
+      <link rel="alternate" href="https://seekingalpha.com/article/4980485-ivw-a-buy-as-valuation-improves-and-ai-leadership-evolves?source=feed_tag_etf_portfolio_strategy"/>
+      <updated>2026-12-27T20:16:20Z</updated>
+      <published>2026-12-27T20:16:20Z</published>
+    </entry>
+    <entry>
+      <title>RDIV: Unusual 2026 Alpha Unlikely To Last Into 2027, Hold Maintained</title>
+      <id>4980484</id>
+      <link rel="alternate" href="https://seekingalpha.com/article/4980484-rdiv-unusual-2026-alpha-unlikely-to-last-into-2027-hold-maintained?source=feed_tag_etf_portfolio_strategy"/>
+      <updated>2026-12-27T20:15:00Z</updated>
+      <published>2026-12-27T20:15:00Z</published>
+    </entry>
+    <entry>
+      <title>ITOT: Major 2026 Derating, But Mixed Technicals Into 2027 (Rating Upgrade)</title>
+      <id>4980483</id>
+      <link rel="alternate" href="https://seekingalpha.com/article/4980483-itot-major-2026-derating-but-mixed-technicals-into-2027-rating-upgrade?source=feed_tag_etf_portfolio_strategy"/>
+      <updated>2026-12-27T20:08:57Z</updated>
+      <published>2026-12-27T20:08:57Z</published>
+    </entry>
+    <entry>
+      <title>FVAL: Redefining What &apos;Value&apos; Means In A Growth Era</title>
+      <id>4980482</id>
+      <link rel="alternate" href="https://seekingalpha.com/article/4980482-fval-redefining-what-value-means-in-a-growth-era?source=feed_tag_etf_portfolio_strategy"/>
+      <updated>2026-12-27T20:06:42Z</updated>
+      <published>2026-12-27T20:06:42Z</published>
+    </entry>
+    <entry>
+      <title>RDVY: Quality Dividend Growers At A Discount</title>
+      <id>4980481</id>
+      <link rel="alternate" href="https://seekingalpha.com/article/4980481-rdvy-quality-dividend-growers-at-a-discount?source=feed_tag_etf_portfolio_strategy"/>
+      <updated>2026-12-27T20:02:56Z</updated>
+      <published>2026-12-27T20:02:56Z</published>
+    </entry>
+    <entry>
+      <title>NKX: For California Residents Only And Then Still Not Recommended</title>
+      <id>4980477</id>
+      <link rel="alternate" href="https://seekingalpha.com/article/4980477-nkx-for-california-residents-only-and-then-still-not-recommended?source=feed_tag_etf_portfolio_strategy"/>
+      <updated>2026-12-27T18:07:02Z</updated>
+      <published>2026-12-27T18:07:02Z</published>
+    </entry>
+    <entry>
+      <title>PDO: Rate Hikes A Key Threat For 2027 (Rating Downgrade)</title>
+      <id>4980473</id>
+      <link rel="alternate" href="https://seekingalpha.com/article/4980473-pdo-rate-hikes-a-key-threat-for-2027-rating-downgrade?source=feed_tag_etf_portfolio_strategy"/>
+      <updated>2026-12-27T16:30:00Z</updated>
+      <published>2026-12-27T16:30:00Z</published>
+    </entry>
+    <entry>
+      <title>Why GPIQ Has Become My Favorite Hybrid Covered Call ETF (Rating Downgrade)</title>
+      <id>4980429</id>
+      <link rel="alternate" href="https://seekingalpha.com/article/4980429-why-gpiq-has-become-my-favorite-hybrid-covered-call-etf?source=feed_tag_etf_portfolio_strategy"/>
+      <updated>2026-12-27T13:30:00Z</updated>
+      <published>2026-12-27T13:30:00Z</published>
+    </entry>
+    <entry>
+      <title>10 Best CEFs This Month: Average Yield Of 11% (December 2026)</title>
+      <id>4980064</id>
+      <link rel="alternate" href="https://seekingalpha.com/article/4980064-10-best-cefs-this-month-average-yield-of-11-percent-december-2026?source=feed_tag_etf_portfolio_strategy"/>
+      <updated>2026-12-27T13:30:00Z</updated>
+      <published>2026-12-27T13:30:00Z</published>
+    </entry>
+    <entry>
+      <title>FDV: Low-Tech Dividend ETF Lagging Its Peers</title>
+      <id>4980461</id>
+      <link rel="alternate" href="https://seekingalpha.com/article/4980461-fdv-low-tech-dividend-etf-lagging-its-peers?source=feed_tag_etf_portfolio_strategy"/>
+      <updated>2026-12-27T12:42:08Z</updated>
+      <published>2026-12-27T12:42:08Z</published>
+    </entry>
+    <entry>
+      <title>Gabelli Love Our Planet &amp; People ETF Q3 2026 Commentary</title>
+      <id>4980463</id>
+      <link rel="alternate" href="https://seekingalpha.com/article/4980463-gabelli-love-our-planet-and-people-etf-q3-2026-commentary?source=feed_tag_etf_portfolio_strategy"/>
+      <updated>2026-12-27T12:05:00Z</updated>
+      <published>2026-12-27T12:05:00Z</published>
+    </entry>
     <entry>
       <title>SEPQ: The Middle Ground Between QQQI And GPIQ</title>
       <id>4980446</id>
@@ -72,90 +156,6 @@
       <link rel="alternate" href="https://seekingalpha.com/article/4980419-ihf-healthcare-policy-unknowns-but-a-low-valuation-and-alpha-keep-me-bullish?source=feed_tag_etf_portfolio_strategy"/>
       <updated>2026-12-27T03:37:16Z</updated>
       <published>2026-12-27T03:37:16Z</published>
-    </entry>
-    <entry>
-      <title>EYLD: Emerging Shareholder Yield Should Keep Working In 2027</title>
-      <id>4980418</id>
-      <link rel="alternate" href="https://seekingalpha.com/article/4980418-eyld-emerging-shareholder-yield-should-keep-working-in-2027?source=feed_tag_etf_portfolio_strategy"/>
-      <updated>2026-12-27T03:27:48Z</updated>
-      <published>2026-12-27T03:27:48Z</published>
-    </entry>
-    <entry>
-      <title>QQQM: Potential Outperformance Candidate In 2027</title>
-      <id>4980417</id>
-      <link rel="alternate" href="https://seekingalpha.com/article/4980417-qqqm-potential-outperformance-candidate-in-2027?source=feed_tag_etf_portfolio_strategy"/>
-      <updated>2026-12-27T03:15:54Z</updated>
-      <published>2026-12-27T03:15:54Z</published>
-    </entry>
-    <entry>
-      <title>Harbor International Equity ETF Q3 2026 Commentary</title>
-      <id>4980424</id>
-      <link rel="alternate" href="https://seekingalpha.com/article/4980424-harbor-international-equity-etf-q3-2026-commentary?source=feed_tag_etf_portfolio_strategy"/>
-      <updated>2026-12-27T03:00:00Z</updated>
-      <published>2026-12-27T03:00:00Z</published>
-    </entry>
-    <entry>
-      <title>FDHY: Factor Screening Beats HYG And Peers</title>
-      <id>4980398</id>
-      <link rel="alternate" href="https://seekingalpha.com/article/4980398-fdhy-factor-screening-beats-hyg-and-peers?source=feed_tag_etf_portfolio_strategy"/>
-      <updated>2026-12-26T16:17:22Z</updated>
-      <published>2026-12-26T16:17:22Z</published>
-    </entry>
-    <entry>
-      <title>China pledges retaliatory measures if U.S. enacts chip export bill</title>
-      <id>https://seekingalpha.com/MarketCurrent:4686745</id>
-      <link rel="alternate" href="https://seekingalpha.com/symbol/ASML/news?source=feed_symbol_ASML#MarketCurrent:4686745"/>
-      <updated>2026-12-26T15:14:15Z</updated>
-      <published>2026-12-26T15:14:15Z</published>
-    </entry>
-    <entry>
-      <title>VIG: Superior To SCHD In Terms Of Dividend Growth</title>
-      <id>4980393</id>
-      <link rel="alternate" href="https://seekingalpha.com/article/4980393-vig-superior-to-schd-in-terms-of-dividend-growth?source=feed_tag_etf_portfolio_strategy"/>
-      <updated>2026-12-26T14:17:49Z</updated>
-      <published>2026-12-26T14:17:49Z</published>
-    </entry>
-    <entry>
-      <title>SPHQ: Buy For Reliability And Resilience In 2027</title>
-      <id>4980390</id>
-      <link rel="alternate" href="https://seekingalpha.com/article/4980390-sphq-buy-for-reliability-and-resilience-in-2027?source=feed_tag_etf_portfolio_strategy"/>
-      <updated>2026-12-26T14:04:28Z</updated>
-      <published>2026-12-26T14:04:28Z</published>
-    </entry>
-    <entry>
-      <title>FITZ: High-Quality Strategy Worth Shortlisting, A Hold</title>
-      <id>4980389</id>
-      <link rel="alternate" href="https://seekingalpha.com/article/4980389-fitz-high-quality-strategy-worth-shortlisting-a-hold?source=feed_tag_etf_portfolio_strategy"/>
-      <updated>2026-12-26T13:57:45Z</updated>
-      <published>2026-12-26T13:57:45Z</published>
-    </entry>
-    <entry>
-      <title>NMAI: A Unique CEF With Low Tech Exposure And A High Yield</title>
-      <id>4980385</id>
-      <link rel="alternate" href="https://seekingalpha.com/article/4980385-nmai-a-unique-cef-with-low-tech-exposure-and-a-high-yield?source=feed_tag_etf_portfolio_strategy"/>
-      <updated>2026-12-26T13:39:55Z</updated>
-      <published>2026-12-26T13:39:55Z</published>
-    </entry>
-    <entry>
-      <title>How I Use Capital-Efficient ETFs Like NTSX And RSST</title>
-      <id>4980038</id>
-      <link rel="alternate" href="https://seekingalpha.com/article/4980038-how-i-use-capital-efficient-etfs-like-ntsx-and-rsst?source=feed_tag_etf_portfolio_strategy"/>
-      <updated>2026-12-26T13:00:00Z</updated>
-      <published>2026-12-26T13:00:00Z</published>
-    </entry>
-    <entry>
-      <title>ASML: Chip Controls Vs. Rare Earth Metallica, And Why Nothing Else Matters</title>
-      <id>https://seekingalpha.com/Article:4980379</id>
-      <link rel="alternate" href="https://seekingalpha.com/article/4980379-asml-chip-controls-vs-rare-earth-metallica-nothing-else-matters?source=feed_symbol_ASML"/>
-      <updated>2026-12-26T12:11:19Z</updated>
-      <published>2026-12-26T12:11:19Z</published>
-    </entry>
-    <entry>
-      <title>A Contrarian View On Interest Rates - Selectively Add EDV</title>
-      <id>4980367</id>
-      <link rel="alternate" href="https://seekingalpha.com/article/4980367-a-contrarian-view-on-interest-rates-selectively-add-edv?source=feed_tag_etf_portfolio_strategy"/>
-      <updated>2026-12-26T08:39:17Z</updated>
-      <published>2026-12-26T08:39:17Z</published>
     </entry>
     <entry>
       <title>Enel SpA 2025 Q3 - Results - Earnings Call Presentation</title>
