@@ -5,54 +5,54 @@
   <id>https://sjeap.github.io/web-feed/atom/feed-tagesschau-topthemen.xml</id>
   <link rel="alternate" href="https://www.tagesschau.de/"/>
   <link rel="self" type="application/atom+xml" href="https://sjeap.github.io/web-feed/atom/feed-tagesschau-topthemen.xml"/>
-  <updated>2026-12-27T11:20:11Z</updated>
+  <updated>2026-12-27T20:51:33Z</updated>
   <author>
     <name>tagesschau – Die wichtigsten Nachrichten</name>
   </author>
   <generator uri="https://github.com/sjeap/web-feed">web-feed</generator>
     <entry>
+      <title>Noch schnell tanken vor dem Jahreswechsel?</title>
+      <id>https://www.tagesschau.de/inland/innenpolitik/tanken-jahreswechsel-100.html</id>
+      <link rel="alternate" href="https://www.tagesschau.de/inland/innenpolitik/tanken-jahreswechsel-100.html"/>
+      <updated>2026-12-27T20:51:33Z</updated>
+      <published>2026-12-27T20:51:33Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/17ffca89-5314-4a2e-b976-aa77401836de/AAABoreOVx0/AAABnSSvrFg/16x9-big/tanken-326.jpg?width=1280"/>
+      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/17ffca89-5314-4a2e-b976-aa77401836de/AAABoreOVx0/AAABnSSvrFg/16x9-big/tanken-326.jpg?width=1280" alt="Noch schnell tanken vor dem Jahreswechsel?"/><p>Noch schnell tanken vor dem Jahreswechsel?</p>]]></content>
+    </entry>
+    <entry>
       <title>Spekulationen über Militäreinsatz: US-Luftwaffe verlegt Tankflugzeuge nahe Kuba</title>
       <id>https://www.tagesschau.de/ausland/amerika/kuba-usa-angriff-100.html</id>
       <link rel="alternate" href="https://www.tagesschau.de/ausland/amerika/kuba-usa-angriff-100.html"/>
-      <updated>2026-12-27T11:20:11Z</updated>
-      <published>2026-12-27T11:20:11Z</published>
+      <updated>2026-12-27T20:51:33Z</updated>
+      <published>2026-12-27T20:51:33Z</published>
       <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/25c26318-caac-4131-bdcb-fed9ec4a322e/AAABoraeG-M/AAABnSSvrFg/16x9-big/usa-tankflugzeug-100.jpg?width=1280"/>
       <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/25c26318-caac-4131-bdcb-fed9ec4a322e/AAABoraeG-M/AAABnSSvrFg/16x9-big/usa-tankflugzeug-100.jpg?width=1280" alt="Spekulationen über Militäreinsatz: US-Luftwaffe verlegt Tankflugzeuge nahe Kuba"/><p>Spekulationen über Militäreinsatz: US-Luftwaffe verlegt Tankflugzeuge nahe Kuba</p>]]></content>
+    </entry>
+    <entry>
+      <title>Erneut Tote bei russischen Angriffen in der Ukraine</title>
+      <id>https://www.tagesschau.de/ausland/europa/ukraine-angriffe-224.html</id>
+      <link rel="alternate" href="https://www.tagesschau.de/ausland/europa/ukraine-angriffe-224.html"/>
+      <updated>2026-12-27T20:51:33Z</updated>
+      <published>2026-12-27T20:51:33Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/a3b506bb-70ed-4c42-a843-fdf4bb58151a/AAABorfva18/AAABnSSvrFg/16x9-big/karte-ukraine-frontverlaeufe-2268.jpg?width=1280"/>
+      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/a3b506bb-70ed-4c42-a843-fdf4bb58151a/AAABorfva18/AAABnSSvrFg/16x9-big/karte-ukraine-frontverlaeufe-2268.jpg?width=1280" alt="Erneut Tote bei russischen Angriffen in der Ukraine"/><p>Erneut Tote bei russischen Angriffen in der Ukraine</p>]]></content>
     </entry>
     <entry>
       <title>Krankenkassen halten Garantie für Facharzttermine für unzureichend</title>
       <id>https://www.tagesschau.de/inland/innenpolitik/facharzt-termin-debatte-100.html</id>
       <link rel="alternate" href="https://www.tagesschau.de/inland/innenpolitik/facharzt-termin-debatte-100.html"/>
-      <updated>2026-12-27T11:20:11Z</updated>
-      <published>2026-12-27T11:20:11Z</published>
+      <updated>2026-12-27T20:51:33Z</updated>
+      <published>2026-12-27T20:51:33Z</published>
       <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/63505315-880b-4e9c-9b75-d7e003182a0c/AAABoIpiGSs/AAABnSSvrFg/16x9-big/wartezimmer-arztpraxis-106.jpg?width=1280"/>
       <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/63505315-880b-4e9c-9b75-d7e003182a0c/AAABoIpiGSs/AAABnSSvrFg/16x9-big/wartezimmer-arztpraxis-106.jpg?width=1280" alt="Krankenkassen halten Garantie für Facharzttermine für unzureichend"/><p>Krankenkassen halten Garantie für Facharzttermine für unzureichend</p>]]></content>
     </entry>
     <entry>
-      <title>Bessere Versorgung bei Endometriose: Saarland möchte Modellregion werden</title>
-      <id>https://www.tagesschau.de/inland/gesellschaft/endometriose-pilotregion-saarland-100.html</id>
-      <link rel="alternate" href="https://www.tagesschau.de/inland/gesellschaft/endometriose-pilotregion-saarland-100.html"/>
-      <updated>2026-12-27T11:20:11Z</updated>
-      <published>2026-12-27T11:20:11Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/f10d44d5-f70a-4ccd-b226-93c543c33d99/AAABorbM0H4/AAABnSSvrFg/16x9-big/waermflasche-100.jpg?width=1280"/>
-      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/f10d44d5-f70a-4ccd-b226-93c543c33d99/AAABorbM0H4/AAABnSSvrFg/16x9-big/waermflasche-100.jpg?width=1280" alt="Bessere Versorgung bei Endometriose: Saarland möchte Modellregion werden"/><p>Bessere Versorgung bei Endometriose: Saarland möchte Modellregion werden</p>]]></content>
-    </entry>
-    <entry>
-      <title>Serbien wählt nach dem Rücktritt von Vucic einen neuen Präsidenten</title>
-      <id>https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-100.html</id>
-      <link rel="alternate" href="https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-100.html"/>
-      <updated>2026-12-27T11:20:11Z</updated>
-      <published>2026-12-27T11:20:11Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/20e9c0c6-e1f6-4bec-b910-6f4f6ed7f0f8/AAABorbtHWE/AAABnSSvrFg/16x9-big/radomir-saicic-104.jpg?width=1280"/>
-      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/20e9c0c6-e1f6-4bec-b910-6f4f6ed7f0f8/AAABorbtHWE/AAABnSSvrFg/16x9-big/radomir-saicic-104.jpg?width=1280" alt="Serbien wählt nach dem Rücktritt von Vucic einen neuen Präsidenten"/><p>Serbien wählt nach dem Rücktritt von Vucic einen neuen Präsidenten</p>]]></content>
-    </entry>
-    <entry>
-      <title>Hisbollah bestätigt Tod eines Kommandeurs durch Israel</title>
-      <id>https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html</id>
-      <link rel="alternate" href="https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html"/>
-      <updated>2026-12-27T11:20:11Z</updated>
-      <published>2026-12-27T11:20:11Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/00def3cc-6711-4496-85e9-10e4ef8407ba/AAABorbNVn8/AAABnSSvrFg/16x9-big/libanon-angriff-118.jpg?width=1280"/>
-      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/00def3cc-6711-4496-85e9-10e4ef8407ba/AAABorbNVn8/AAABnSSvrFg/16x9-big/libanon-angriff-118.jpg?width=1280" alt="Hisbollah bestätigt Tod eines Kommandeurs durch Israel"/><p>Hisbollah bestätigt Tod eines Kommandeurs durch Israel</p>]]></content>
+      <title>Silvester: Ärztepräsident dringt auf Böllerverbote auf Landesebene</title>
+      <id>https://www.tagesschau.de/inland/boellerverbot-bundesaerztekammer-100.html</id>
+      <link rel="alternate" href="https://www.tagesschau.de/inland/boellerverbot-bundesaerztekammer-100.html"/>
+      <updated>2026-12-27T20:51:33Z</updated>
+      <published>2026-12-27T20:51:33Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/f031bbf7-bd31-486e-a7a6-48dc99bd4afd/AAABm3RLriM/AAABnSSvrFg/16x9-big/sicherheit-berlin-silvester-102.jpg?width=1280"/>
+      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/f031bbf7-bd31-486e-a7a6-48dc99bd4afd/AAABm3RLriM/AAABnSSvrFg/16x9-big/sicherheit-berlin-silvester-102.jpg?width=1280" alt="Silvester: Ärztepräsident dringt auf Böllerverbote auf Landesebene"/><p>Silvester: Ärztepräsident dringt auf Böllerverbote auf Landesebene</p>]]></content>
     </entry>
 </feed>
