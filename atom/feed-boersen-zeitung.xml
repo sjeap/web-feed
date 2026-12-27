@@ -5,11 +5,20 @@
   <id>https://sjeap.github.io/web-feed/atom/feed-boersen-zeitung.xml</id>
   <link rel="alternate" href="https://www.boersen-zeitung.de/"/>
   <link rel="self" type="application/atom+xml" href="https://sjeap.github.io/web-feed/atom/feed-boersen-zeitung.xml"/>
-  <updated>2026-12-23T15:27:35Z</updated>
+  <updated>2026-12-27T14:16:01Z</updated>
   <author>
     <name>Börsen-Zeitung – Meinung &amp; Analyse</name>
   </author>
   <generator uri="https://github.com/sjeap/web-feed">web-feed</generator>
+    <entry>
+      <title>Warum die Hybrid-Quote nicht mehr hilft ...</title>
+      <id>80a626fa-1e2f-4fd3-ade3-7ae976468a09</id>
+      <link rel="alternate" href="https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/warum-die-hybrid-quote-nicht-mehr-hilft"/>
+      <updated>2026-12-27T14:16:01Z</updated>
+      <published>2026-12-27T14:16:01Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/80a626fa-1e2f-4fd3-ade3-7ae976468a09/thumbnails/7d201b00-251f-4283-af1c-8c5cc4c0e6a6-0-0-2560-1707.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
+      <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/80a626fa-1e2f-4fd3-ade3-7ae976468a09/thumbnails/7d201b00-251f-4283-af1c-8c5cc4c0e6a6-0-0-2560-1707.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="Warum die Hybrid-Quote nicht mehr hilft ..."/><p>Warum die Hybrid-Quote nicht mehr hilft ...</p>]]></content>
+    </entry>
     <entry>
       <title>Dividenden treiben den Dax an</title>
       <id>160142be-3421-425a-89a6-9ebd54f4520d</id>
@@ -189,14 +198,5 @@
       <published>2026-12-20T10:30:23Z</published>
       <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/1d5c68e4-9aa2-4ce8-a43c-891f9c03c178/thumbnails/1047eed0-c6ec-48ae-ae18-fb6564edf6b4-0-0-2560-1707.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
       <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/1d5c68e4-9aa2-4ce8-a43c-891f9c03c178/thumbnails/1047eed0-c6ec-48ae-ae18-fb6564edf6b4-0-0-2560-1707.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="Jetzt trifft es die Zentralen"/><p>Jetzt trifft es die Zentralen</p>]]></content>
-    </entry>
-    <entry>
-      <title>Unrealistische Prognosen am Ölmarkt</title>
-      <id>218f18af-eafb-4a14-9507-19605db4d58f</id>
-      <link rel="alternate" href="https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/unrealistische-prognosen-am-oelmarkt"/>
-      <updated>2026-12-18T13:23:19Z</updated>
-      <published>2026-12-18T13:23:19Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/218f18af-eafb-4a14-9507-19605db4d58f/thumbnails/8d04c64a-7bd5-497c-b330-c37f09ede6b4-0-0-2560-1706.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
-      <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/218f18af-eafb-4a14-9507-19605db4d58f/thumbnails/8d04c64a-7bd5-497c-b330-c37f09ede6b4-0-0-2560-1706.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="Unrealistische Prognosen am Ölmarkt"/><p>Unrealistische Prognosen am Ölmarkt</p>]]></content>
     </entry>
 </feed>
