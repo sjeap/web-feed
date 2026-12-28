@@ -5,11 +5,38 @@
   <id>https://sjeap.github.io/web-feed/atom/feed-boersen-zeitung.xml</id>
   <link rel="alternate" href="https://www.boersen-zeitung.de/"/>
   <link rel="self" type="application/atom+xml" href="https://sjeap.github.io/web-feed/atom/feed-boersen-zeitung.xml"/>
-  <updated>2026-12-27T14:16:01Z</updated>
+  <updated>2026-12-28T11:39:00Z</updated>
   <author>
     <name>Börsen-Zeitung – Meinung &amp; Analyse</name>
   </author>
   <generator uri="https://github.com/sjeap/web-feed">web-feed</generator>
+    <entry>
+      <title>Misstrauen schlägt Aufschwung</title>
+      <id>a4197977-95e5-4d07-9103-b5c41d14f1d4</id>
+      <link rel="alternate" href="https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/misstrauen-schlaegt-aufschwung"/>
+      <updated>2026-12-28T11:39:00Z</updated>
+      <published>2026-12-28T11:39:00Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/a4197977-95e5-4d07-9103-b5c41d14f1d4/thumbnails/758582e5-2cdf-4078-afba-214224d1c79c.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
+      <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/a4197977-95e5-4d07-9103-b5c41d14f1d4/thumbnails/758582e5-2cdf-4078-afba-214224d1c79c.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="Misstrauen schlägt Aufschwung"/><p>Misstrauen schlägt Aufschwung</p>]]></content>
+    </entry>
+    <entry>
+      <title>Brüssel wird es nicht richten</title>
+      <id>1abc1f4d-c3bf-41a5-b467-7860a0809ea3</id>
+      <link rel="alternate" href="https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/bruessel-wird-es-nicht-richten"/>
+      <updated>2026-12-28T11:21:28Z</updated>
+      <published>2026-12-28T11:21:28Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/1abc1f4d-c3bf-41a5-b467-7860a0809ea3/thumbnails/d4424221-dd35-4a09-b90d-8168f38fa01b.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
+      <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/1abc1f4d-c3bf-41a5-b467-7860a0809ea3/thumbnails/d4424221-dd35-4a09-b90d-8168f38fa01b.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="Brüssel wird es nicht richten"/><p>Brüssel wird es nicht richten</p>]]></content>
+    </entry>
+    <entry>
+      <title>Heimat ist, wo das Geschenk herkommt</title>
+      <id>ad6e1a44-79b8-4610-8148-f25ff60ab566</id>
+      <link rel="alternate" href="https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/heimat-ist-wo-das-geschenk-herkommt"/>
+      <updated>2026-12-28T10:12:40Z</updated>
+      <published>2026-12-28T10:12:40Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/ad6e1a44-79b8-4610-8148-f25ff60ab566/thumbnails/7f19db78-4472-447b-a082-9c1127f12b32.jpeg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
+      <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/ad6e1a44-79b8-4610-8148-f25ff60ab566/thumbnails/7f19db78-4472-447b-a082-9c1127f12b32.jpeg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="Heimat ist, wo das Geschenk herkommt"/><p>Heimat ist, wo das Geschenk herkommt</p>]]></content>
+    </entry>
     <entry>
       <title>Warum die Hybrid-Quote nicht mehr hilft ...</title>
       <id>80a626fa-1e2f-4fd3-ade3-7ae976468a09</id>

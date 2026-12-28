@@ -1,8 +1,11 @@
 {
   "version": 1,
-  "lastRunAt": "2026-12-27T20:51:30Z",
+  "lastRunAt": "2026-12-28T13:33:02Z",
   "lastFillAt": "2026-12-16T15:32:16Z",
   "items": [
+    {"id":"a4197977-95e5-4d07-9103-b5c41d14f1d4","link":"https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/misstrauen-schlaegt-aufschwung","title":"Misstrauen schlägt Aufschwung","date":"2026-12-28T11:39:00Z","shown":"2026-12-28T13:33:02Z"},
+    {"id":"1abc1f4d-c3bf-41a5-b467-7860a0809ea3","link":"https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/bruessel-wird-es-nicht-richten","title":"Brüssel wird es nicht richten","date":"2026-12-28T11:21:28Z","shown":"2026-12-28T13:33:02Z"},
+    {"id":"ad6e1a44-79b8-4610-8148-f25ff60ab566","link":"https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/heimat-ist-wo-das-geschenk-herkommt","title":"Heimat ist, wo das Geschenk herkommt","date":"2026-12-28T10:12:40Z","shown":"2026-12-28T13:33:02Z"},
     {"id":"80a626fa-1e2f-4fd3-ade3-7ae976468a09","link":"https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/warum-die-hybrid-quote-nicht-mehr-hilft","title":"Warum die Hybrid-Quote nicht mehr hilft ...","date":"2026-12-27T14:16:01Z","shown":"2026-12-27T20:51:30Z"},
     {"id":"160142be-3421-425a-89a6-9ebd54f4520d","link":"https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/dividenden-treiben-den-dax-an","title":"Dividenden treiben den Dax an","date":"2026-12-23T15:27:35Z","shown":"2026-12-23T21:25:43Z"},
     {"id":"dde1c01f-4aee-4399-911a-ab2b8d463c38","link":"https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/lieber-offline-als-gehackt","title":"Lieber offline als gehackt","date":"2026-12-23T14:20:24Z","shown":"2026-12-23T21:25:43Z"},
