@@ -5,54 +5,54 @@
   <id>https://sjeap.github.io/web-feed/atom/feed-tagesschau-topthemen.xml</id>
   <link rel="alternate" href="https://www.tagesschau.de/"/>
   <link rel="self" type="application/atom+xml" href="https://sjeap.github.io/web-feed/atom/feed-tagesschau-topthemen.xml"/>
-  <updated>2026-12-28T13:33:06Z</updated>
+  <updated>2026-12-29T00:42:25Z</updated>
   <author>
     <name>tagesschau – Die wichtigsten Nachrichten</name>
   </author>
   <generator uri="https://github.com/sjeap/web-feed">web-feed</generator>
     <entry>
-      <title>US-Militär hat Ziele in Kuba angegriffen - Militärische Anlagen getroffen</title>
-      <id>https://www.tagesschau.de/ausland/amerika/usa-kuba-angriff-100.html</id>
-      <link rel="alternate" href="https://www.tagesschau.de/ausland/amerika/usa-kuba-angriff-100.html"/>
-      <updated>2026-12-28T13:33:06Z</updated>
-      <published>2026-12-28T13:33:06Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/08b89a3f-caf1-4cfb-bf4a-22070cd257c4/AAABory8oj4/AAABnSSvrFg/16x9-big/truemmer-kuba-100.jpg?width=1280"/>
-      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/08b89a3f-caf1-4cfb-bf4a-22070cd257c4/AAABory8oj4/AAABnSSvrFg/16x9-big/truemmer-kuba-100.jpg?width=1280" alt="US-Militär hat Ziele in Kuba angegriffen - Militärische Anlagen getroffen"/><p>US-Militär hat Ziele in Kuba angegriffen - Militärische Anlagen getroffen</p>]]></content>
+      <title>Trump nennt Angriff auf Kuba &quot;vollen Erfolg&quot;</title>
+      <id>https://www.tagesschau.de/ausland/amerika/usa-kuba-angriff-104.html</id>
+      <link rel="alternate" href="https://www.tagesschau.de/ausland/amerika/usa-kuba-angriff-104.html"/>
+      <updated>2026-12-29T00:42:25Z</updated>
+      <published>2026-12-29T00:42:25Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/14b83a27-0cc1-4e2d-a5af-5d150de7c533/AAABor1S7zM/AAABnSSvrFg/16x9-big/trump-5524.jpg?width=1280"/>
+      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/14b83a27-0cc1-4e2d-a5af-5d150de7c533/AAABor1S7zM/AAABnSSvrFg/16x9-big/trump-5524.jpg?width=1280" alt="Trump nennt Angriff auf Kuba "vollen Erfolg""/><p>Trump nennt Angriff auf Kuba &quot;vollen Erfolg&quot;</p>]]></content>
     </entry>
     <entry>
-      <title>Liveblog zum US-Angriff: ++ Kuba will militärische Eskalation vermeiden ++</title>
+      <title>Bundesregierung bezweifelt Einhaltung des Völkerrechts</title>
+      <id>https://www.tagesschau.de/ausland/amerika/us-angriff-kuba-reaktionen-100.html</id>
+      <link rel="alternate" href="https://www.tagesschau.de/ausland/amerika/us-angriff-kuba-reaktionen-100.html"/>
+      <updated>2026-12-29T00:42:25Z</updated>
+      <published>2026-12-29T00:42:25Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/ebdd8cb8-d1ba-4258-bf27-98252052b760/AAABorzFOKE/AAABnSSvrFg/16x9-big/trummer-kuba-100.jpg?width=1280"/>
+      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/ebdd8cb8-d1ba-4258-bf27-98252052b760/AAABorzFOKE/AAABnSSvrFg/16x9-big/trummer-kuba-100.jpg?width=1280" alt="Bundesregierung bezweifelt Einhaltung des Völkerrechts"/><p>Bundesregierung bezweifelt Einhaltung des Völkerrechts</p>]]></content>
+    </entry>
+    <entry>
+      <title>Liveblog zu US-Angriff: ++ Díaz-Canel schwört Bevölkerung auf Widerstand ein ++</title>
       <id>https://www.tagesschau.de/newsticker/liveblog-us-angriff-kuba-100.html</id>
       <link rel="alternate" href="https://www.tagesschau.de/newsticker/liveblog-us-angriff-kuba-100.html"/>
-      <updated>2026-12-28T13:33:06Z</updated>
-      <published>2026-12-28T13:33:06Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/f2775905-a306-4db9-bcc4-6b156690a029/AAABoryFeF8/AAABnSSvrFg/16x9-big/diaz-canel-126.jpg?width=1280"/>
-      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/f2775905-a306-4db9-bcc4-6b156690a029/AAABoryFeF8/AAABnSSvrFg/16x9-big/diaz-canel-126.jpg?width=1280" alt="Liveblog zum US-Angriff: ++ Kuba will militärische Eskalation vermeiden ++"/><p>Liveblog zum US-Angriff: ++ Kuba will militärische Eskalation vermeiden ++</p>]]></content>
+      <updated>2026-12-29T00:42:25Z</updated>
+      <published>2026-12-29T00:42:25Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/48dfafac-f1f0-4d8a-a88f-ff9fb2b88526/AAABor6Me-U/AAABnSSvrFg/16x9-big/havanna-demonstration-100.jpg?width=1280"/>
+      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/48dfafac-f1f0-4d8a-a88f-ff9fb2b88526/AAABor6Me-U/AAABnSSvrFg/16x9-big/havanna-demonstration-100.jpg?width=1280" alt="Liveblog zu US-Angriff: ++ Díaz-Canel schwört Bevölkerung auf Widerstand ein ++"/><p>Liveblog zu US-Angriff: ++ Díaz-Canel schwört Bevölkerung auf Widerstand ein ++</p>]]></content>
     </entry>
     <entry>
-      <title>Liveblog: Mehrfamilienhaus in Leverkusen eingestürzt</title>
-      <id>https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html</id>
-      <link rel="alternate" href="https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html"/>
-      <updated>2026-12-28T13:33:06Z</updated>
-      <published>2026-12-28T13:33:06Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/90ed9a15-3ac5-4965-bca4-b1f6fba06e9f/AAABorwgxFg/AAABnSSvrFg/16x9-big/leverkusen-haus-eingestuerzt-suche-104.jpg?width=1280"/>
-      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/90ed9a15-3ac5-4965-bca4-b1f6fba06e9f/AAABorwgxFg/AAABnSSvrFg/16x9-big/leverkusen-haus-eingestuerzt-suche-104.jpg?width=1280" alt="Liveblog: Mehrfamilienhaus in Leverkusen eingestürzt"/><p>Liveblog: Mehrfamilienhaus in Leverkusen eingestürzt</p>]]></content>
+      <title>Kommission soll sich mit Krawallen in Israel befassen</title>
+      <id>https://www.tagesschau.de/ausland/asien/israel-proteste-212.html</id>
+      <link rel="alternate" href="https://www.tagesschau.de/ausland/asien/israel-proteste-212.html"/>
+      <updated>2026-12-29T00:42:25Z</updated>
+      <published>2026-12-29T00:42:25Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/acb9dbcc-4f39-459e-92d2-2f9ce69b4a41/AAABor2snD0/AAABnSSvrFg/16x9-big/proteste-israel-200.jpg?width=1280"/>
+      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/acb9dbcc-4f39-459e-92d2-2f9ce69b4a41/AAABor2snD0/AAABnSSvrFg/16x9-big/proteste-israel-200.jpg?width=1280" alt="Kommission soll sich mit Krawallen in Israel befassen"/><p>Kommission soll sich mit Krawallen in Israel befassen</p>]]></content>
     </entry>
     <entry>
-      <title>Rüstungsexporte 2026: Deutschland genehmigt Rekordsumme</title>
-      <id>https://www.tagesschau.de/inland/innenpolitik/rekordjahr-deutsche-ruestungsindustrie-100.html</id>
-      <link rel="alternate" href="https://www.tagesschau.de/inland/innenpolitik/rekordjahr-deutsche-ruestungsindustrie-100.html"/>
-      <updated>2026-12-28T13:33:06Z</updated>
-      <published>2026-12-28T13:33:06Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/111b78e7-3422-40fa-912b-8ad5110bea53/AAABoruUjGw/AAABnSSvrFg/16x9-big/montage-marder-apc-100.jpg?width=1280"/>
-      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/111b78e7-3422-40fa-912b-8ad5110bea53/AAABoruUjGw/AAABnSSvrFg/16x9-big/montage-marder-apc-100.jpg?width=1280" alt="Rüstungsexporte 2026: Deutschland genehmigt Rekordsumme"/><p>Rüstungsexporte 2026: Deutschland genehmigt Rekordsumme</p>]]></content>
-    </entry>
-    <entry>
-      <title>Bahn rechnet mit zwei Jahren &quot;Geduldsprobe&quot; wegen Baustellen</title>
-      <id>https://www.tagesschau.de/wirtschaft/verbraucher/deutsche-bahn-baustellen-100.html</id>
-      <link rel="alternate" href="https://www.tagesschau.de/wirtschaft/verbraucher/deutsche-bahn-baustellen-100.html"/>
-      <updated>2026-12-28T13:33:06Z</updated>
-      <published>2026-12-28T13:33:06Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/7206bade-3fe0-4b0d-8a1b-0b05b0aee24e/AAABoayBGVE/AAABnSSvrFg/16x9-big/bauarbeiter-144.jpg?width=1280"/>
-      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/7206bade-3fe0-4b0d-8a1b-0b05b0aee24e/AAABoayBGVE/AAABnSSvrFg/16x9-big/bauarbeiter-144.jpg?width=1280" alt="Bahn rechnet mit zwei Jahren "Geduldsprobe" wegen Baustellen"/><p>Bahn rechnet mit zwei Jahren &quot;Geduldsprobe&quot; wegen Baustellen</p>]]></content>
+      <title>Russischer Marschflugkörper in Finnland: Putin spricht von &quot;technischer Störung&quot;</title>
+      <id>https://www.tagesschau.de/ausland/europa/telefonat-stubb-putin-100.html</id>
+      <link rel="alternate" href="https://www.tagesschau.de/ausland/europa/telefonat-stubb-putin-100.html"/>
+      <updated>2026-12-29T00:42:25Z</updated>
+      <published>2026-12-29T00:42:25Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/11a1b6f0-fcb5-4554-86d8-21aac4f69d63/AAABor4D5b8/AAABnSSvrFg/16x9-big/putin-1632.jpg?width=1280"/>
+      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/11a1b6f0-fcb5-4554-86d8-21aac4f69d63/AAABor4D5b8/AAABnSSvrFg/16x9-big/putin-1632.jpg?width=1280" alt="Russischer Marschflugkörper in Finnland: Putin spricht von "technischer Störung""/><p>Russischer Marschflugkörper in Finnland: Putin spricht von &quot;technischer Störung&quot;</p>]]></content>
     </entry>
 </feed>
