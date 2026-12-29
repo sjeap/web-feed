@@ -1,8 +1,12 @@
 {
   "version": 1,
-  "lastRunAt": "2026-12-29T12:55:07Z",
+  "lastRunAt": "2026-12-29T22:17:53Z",
   "lastFillAt": "2026-12-16T15:32:16Z",
   "items": [
+    {"id":"69acd069-19a5-413f-b603-cf97b3b4c4b7","link":"https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/feindlich-bis-zum-schluss","title":"Feindlich bis zum Schluss","date":"2026-12-29T16:15:37Z","shown":"2026-12-29T22:17:53Z"},
+    {"id":"53ea7402-0d6e-4e39-8f76-d764f57bb3f2","link":"https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/mehr-unterstuetzung-fuer-die-wahren-risikotraeger","title":"Mehr Unterstützung für die wahren Risikoträger","date":"2026-12-29T14:50:06Z","shown":"2026-12-29T22:17:53Z"},
+    {"id":"afe6b658-104f-40a5-a0b2-3736b3fdcbf5","link":"https://www.boersen-zeitung.de/news/bz-all-rss/esg-pro/die-leerstellen-der-energiewende","title":"Die Leerstellen der Energiewende","date":"2026-12-29T13:58:50Z","shown":"2026-12-29T22:17:53Z"},
+    {"id":"f04e2add-c271-44e8-9827-9d3d32c0f5a6","link":"https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/in-euro-beeindrucken-2026-us-aktien","title":"Starker Dollar vergoldet US-Aktien","date":"2026-12-29T12:38:35Z","shown":"2026-12-29T22:17:53Z"},
     {"id":"78f9bea2-11c8-4e71-83f2-3ff465b363d3","link":"https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/kuba-und-die-kolonialmaechte","title":"Kuba und die Kolonialmächte","date":"2026-12-29T10:45:56Z","shown":"2026-12-29T12:55:07Z"},
     {"id":"530a08e9-f050-4571-870a-46df213d8347","link":"https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/versicherer-zwischen-ki-dividende-und-ki-risiko","title":"Versicherer zwischen KI-Dividende und KI-Risiko","date":"2026-12-29T10:29:00Z","shown":"2026-12-29T12:55:07Z"},
     {"id":"3407a0cc-a740-4893-9843-702b532d1da2","link":"https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/merz-scheitert-an-eigener-messlatte","title":"Merz scheitert an eigener Messlatte","date":"2026-12-28T13:23:34Z","shown":"2026-12-29T00:42:20Z"},
