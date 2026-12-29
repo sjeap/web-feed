@@ -5,71 +5,71 @@
   <id>https://sjeap.github.io/web-feed/atom/feed-forschung-wissen.xml</id>
   <link rel="alternate" href="https://www.forschung-und-wissen.de/"/>
   <link rel="self" type="application/atom+xml" href="https://sjeap.github.io/web-feed/atom/feed-forschung-wissen.xml"/>
-  <updated>2026-12-28T13:33:13Z</updated>
+  <updated>2026-12-29T00:42:37Z</updated>
   <author>
     <name>Forschung und Wissen – Neuste Nachrichten</name>
   </author>
   <generator uri="https://github.com/sjeap/web-feed">web-feed</generator>
     <entry>
-      <title>Alte RTX 3090 rechnet Qwen4-KI komplett ohne Betriebssystem</title>
-      <id>https://www.forschung-und-wissen.de/nachrichten/technik/alte-rtx-3090-rechnet-qwen4-ki-komplett-ohne-betriebssystem-133718376</id>
-      <link rel="alternate" href="https://www.forschung-und-wissen.de/nachrichten/technik/alte-rtx-3090-rechnet-qwen4-ki-komplett-ohne-betriebssystem-133718376"/>
-      <updated>2026-12-28T13:33:13Z</updated>
-      <published>2026-12-28T13:33:13Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://www.forschung-und-wissen.de/bilder/technik/Magazin-Gross/2026-12/alte-rtx-3090-rechnet-qwen4-ki-komplett-ohne-betriebssystem.jpg"/>
-      <content type="html"><![CDATA[<img src="https://www.forschung-und-wissen.de/bilder/technik/Magazin-Gross/2026-12/alte-rtx-3090-rechnet-qwen4-ki-komplett-ohne-betriebssystem.jpg" alt="Alte RTX 3090 rechnet Qwen4-KI komplett ohne Betriebssystem"/><p>Alte RTX 3090 rechnet Qwen4-KI komplett ohne Betriebssystem</p>]]></content>
+      <title>Chipzulieferer von Nvidia füllt Auftragsbücher bis 2035</title>
+      <id>https://www.forschung-und-wissen.de/nachrichten/technik/chipzulieferer-von-nvidia-fuellt-auftragsbuecher-bis-2035-133718400</id>
+      <link rel="alternate" href="https://www.forschung-und-wissen.de/nachrichten/technik/chipzulieferer-von-nvidia-fuellt-auftragsbuecher-bis-2035-133718400"/>
+      <updated>2026-12-29T00:42:37Z</updated>
+      <published>2026-12-29T00:42:37Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://www.forschung-und-wissen.de/bilder/technik/Magazin-Gross/2026-12/chipzulieferer-von-nvidia-fuellt-auftragsbuecher-bis-2035.jpg"/>
+      <content type="html"><![CDATA[<img src="https://www.forschung-und-wissen.de/bilder/technik/Magazin-Gross/2026-12/chipzulieferer-von-nvidia-fuellt-auftragsbuecher-bis-2035.jpg" alt="Chipzulieferer von Nvidia füllt Auftragsbücher bis 2035"/><p>Chipzulieferer von Nvidia füllt Auftragsbücher bis 2035</p>]]></content>
     </entry>
     <entry>
-      <title>Gemini 4 findet Genmutation hinter ungeklärtem Säuglingstod</title>
-      <id>https://www.forschung-und-wissen.de/nachrichten/medizin/gemini-4-findet-genmutation-hinter-ungeklaertem-saeuglingstod-133718373</id>
-      <link rel="alternate" href="https://www.forschung-und-wissen.de/nachrichten/medizin/gemini-4-findet-genmutation-hinter-ungeklaertem-saeuglingstod-133718373"/>
-      <updated>2026-12-28T13:33:13Z</updated>
-      <published>2026-12-28T13:33:13Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://www.forschung-und-wissen.de/bilder/medizin/Magazin-Gross/2026-12/gemini-4-findet-genmutation-hinter-ungeklaertem-saeuglingstod.jpg"/>
-      <content type="html"><![CDATA[<img src="https://www.forschung-und-wissen.de/bilder/medizin/Magazin-Gross/2026-12/gemini-4-findet-genmutation-hinter-ungeklaertem-saeuglingstod.jpg" alt="Gemini 4 findet Genmutation hinter ungeklärtem Säuglingstod"/><p>Gemini 4 findet Genmutation hinter ungeklärtem Säuglingstod</p>]]></content>
+      <title>World Labs verwandelt ein Foto in begehbare 3D-Welten</title>
+      <id>https://www.forschung-und-wissen.de/nachrichten/technik/world-labs-verwandelt-ein-foto-in-begehbare-3d-welten-133718406</id>
+      <link rel="alternate" href="https://www.forschung-und-wissen.de/nachrichten/technik/world-labs-verwandelt-ein-foto-in-begehbare-3d-welten-133718406"/>
+      <updated>2026-12-29T00:42:37Z</updated>
+      <published>2026-12-29T00:42:37Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://www.forschung-und-wissen.de/bilder/technik/Magazin-Gross/2026-12/world-labs-verwandelt-ein-foto-in-begehbare-3d-welten.jpg"/>
+      <content type="html"><![CDATA[<img src="https://www.forschung-und-wissen.de/bilder/technik/Magazin-Gross/2026-12/world-labs-verwandelt-ein-foto-in-begehbare-3d-welten.jpg" alt="World Labs verwandelt ein Foto in begehbare 3D-Welten"/><p>World Labs verwandelt ein Foto in begehbare 3D-Welten</p>]]></content>
     </entry>
     <entry>
-      <title>DeepSeek-KI läuft komplett ohne Cloud auf einem iPhone</title>
-      <id>https://www.forschung-und-wissen.de/nachrichten/technik/deepseek-ki-laeuft-komplett-ohne-cloud-auf-einem-iphone-133718370</id>
-      <link rel="alternate" href="https://www.forschung-und-wissen.de/nachrichten/technik/deepseek-ki-laeuft-komplett-ohne-cloud-auf-einem-iphone-133718370"/>
-      <updated>2026-12-28T13:33:13Z</updated>
-      <published>2026-12-28T13:33:13Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://www.forschung-und-wissen.de/bilder/technik/Magazin-Gross/2026-12/deepseek-ki-laeuft-komplett-ohne-cloud-auf-einem-iphone.jpg"/>
-      <content type="html"><![CDATA[<img src="https://www.forschung-und-wissen.de/bilder/technik/Magazin-Gross/2026-12/deepseek-ki-laeuft-komplett-ohne-cloud-auf-einem-iphone.jpg" alt="DeepSeek-KI läuft komplett ohne Cloud auf einem iPhone"/><p>DeepSeek-KI läuft komplett ohne Cloud auf einem iPhone</p>]]></content>
+      <title>NASA rollt ihre Mondrakete zur Startrampe</title>
+      <id>https://www.forschung-und-wissen.de/nachrichten/astronomie/nasa-rollt-ihre-mondrakete-zur-startrampe-133718391</id>
+      <link rel="alternate" href="https://www.forschung-und-wissen.de/nachrichten/astronomie/nasa-rollt-ihre-mondrakete-zur-startrampe-133718391"/>
+      <updated>2026-12-29T00:42:37Z</updated>
+      <published>2026-12-29T00:42:37Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://www.forschung-und-wissen.de/bilder/astronomie/Magazin-Gross/2026-12/nasa-rollt-ihre-mondrakete-zur-startrampe.jpg"/>
+      <content type="html"><![CDATA[<img src="https://www.forschung-und-wissen.de/bilder/astronomie/Magazin-Gross/2026-12/nasa-rollt-ihre-mondrakete-zur-startrampe.jpg" alt="NASA rollt ihre Mondrakete zur Startrampe"/><p>NASA rollt ihre Mondrakete zur Startrampe</p>]]></content>
     </entry>
     <entry>
-      <title>FedEx lässt zweiarmige Roboter fast eine Million Pakete entladen</title>
-      <id>https://www.forschung-und-wissen.de/nachrichten/technik/fedex-laesst-zweiarmige-roboter-fast-eine-million-pakete-entladen-133718367</id>
-      <link rel="alternate" href="https://www.forschung-und-wissen.de/nachrichten/technik/fedex-laesst-zweiarmige-roboter-fast-eine-million-pakete-entladen-133718367"/>
-      <updated>2026-12-28T13:33:13Z</updated>
-      <published>2026-12-28T13:33:13Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://www.forschung-und-wissen.de/bilder/technik/Magazin-Gross/2026-12/fedex-laesst-zweiarmige-roboter-fast-eine-million-pakete-entladen.jpg"/>
-      <content type="html"><![CDATA[<img src="https://www.forschung-und-wissen.de/bilder/technik/Magazin-Gross/2026-12/fedex-laesst-zweiarmige-roboter-fast-eine-million-pakete-entladen.jpg" alt="FedEx lässt zweiarmige Roboter fast eine Million Pakete entladen"/><p>FedEx lässt zweiarmige Roboter fast eine Million Pakete entladen</p>]]></content>
+      <title>China lässt den Preis für Labordiamanten abstürzen</title>
+      <id>https://www.forschung-und-wissen.de/nachrichten/technik/china-laesst-den-preis-fuer-labordiamanten-abstuerzen-133718388</id>
+      <link rel="alternate" href="https://www.forschung-und-wissen.de/nachrichten/technik/china-laesst-den-preis-fuer-labordiamanten-abstuerzen-133718388"/>
+      <updated>2026-12-29T00:42:37Z</updated>
+      <published>2026-12-29T00:42:37Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://www.forschung-und-wissen.de/bilder/technik/Magazin-Gross/2026-12/china-laesst-den-preis-fuer-labordiamanten-abstuerzen.jpg"/>
+      <content type="html"><![CDATA[<img src="https://www.forschung-und-wissen.de/bilder/technik/Magazin-Gross/2026-12/china-laesst-den-preis-fuer-labordiamanten-abstuerzen.jpg" alt="Gelbe und farblose synthetische Diamanten vor dunklem Hintergrund"/><p>China lässt den Preis für Labordiamanten abstürzen</p>]]></content>
     </entry>
     <entry>
-      <title>Indiens erste bemannte Raumkapsel steht montiert im Reinraum</title>
-      <id>https://www.forschung-und-wissen.de/nachrichten/astronomie/indiens-erste-bemannte-raumkapsel-steht-montiert-im-reinraum-133718364</id>
-      <link rel="alternate" href="https://www.forschung-und-wissen.de/nachrichten/astronomie/indiens-erste-bemannte-raumkapsel-steht-montiert-im-reinraum-133718364"/>
-      <updated>2026-12-28T13:33:13Z</updated>
-      <published>2026-12-28T13:33:13Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://www.forschung-und-wissen.de/bilder/astronomie/Magazin-Gross/2026-12/indiens-erste-bemannte-raumkapsel-steht-montiert-im-reinraum.jpg"/>
-      <content type="html"><![CDATA[<img src="https://www.forschung-und-wissen.de/bilder/astronomie/Magazin-Gross/2026-12/indiens-erste-bemannte-raumkapsel-steht-montiert-im-reinraum.jpg" alt="Indiens erste bemannte Raumkapsel steht montiert im Reinraum"/><p>Indiens erste bemannte Raumkapsel steht montiert im Reinraum</p>]]></content>
+      <title>Schweizer Züge fahren über Solarmodule zwischen den Gleisen</title>
+      <id>https://www.forschung-und-wissen.de/nachrichten/technik/schweizer-zuege-fahren-ueber-solarmodule-zwischen-den-gleisen-133718403</id>
+      <link rel="alternate" href="https://www.forschung-und-wissen.de/nachrichten/technik/schweizer-zuege-fahren-ueber-solarmodule-zwischen-den-gleisen-133718403"/>
+      <updated>2026-12-29T00:42:37Z</updated>
+      <published>2026-12-29T00:42:37Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://www.forschung-und-wissen.de/bilder/technik/Magazin-Gross/2026-12/schweizer-zuege-fahren-ueber-solarmodule-zwischen-den-gleisen.jpg"/>
+      <content type="html"><![CDATA[<img src="https://www.forschung-und-wissen.de/bilder/technik/Magazin-Gross/2026-12/schweizer-zuege-fahren-ueber-solarmodule-zwischen-den-gleisen.jpg" alt="Schweizer Züge fahren über Solarmodule zwischen den Gleisen"/><p>Schweizer Züge fahren über Solarmodule zwischen den Gleisen</p>]]></content>
     </entry>
     <entry>
-      <title>BYD eröffnet 3.000. Megawatt-Ladestation im eisigen Nordostchina</title>
-      <id>https://www.forschung-und-wissen.de/nachrichten/technik/byd-eroeffnet-3.000.-megawatt-ladestation-im-eisigen-nordostchina-133718361</id>
-      <link rel="alternate" href="https://www.forschung-und-wissen.de/nachrichten/technik/byd-eroeffnet-3.000.-megawatt-ladestation-im-eisigen-nordostchina-133718361"/>
-      <updated>2026-12-28T13:33:13Z</updated>
-      <published>2026-12-28T13:33:13Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://www.forschung-und-wissen.de/bilder/technik/Magazin-Gross/2026-12/byd-eroeffnet-3.000.-megawatt-ladestation-im-eisigen-nordostchina.jpg"/>
-      <content type="html"><![CDATA[<img src="https://www.forschung-und-wissen.de/bilder/technik/Magazin-Gross/2026-12/byd-eroeffnet-3.000.-megawatt-ladestation-im-eisigen-nordostchina.jpg" alt="BYD eröffnet 3.000. Megawatt-Ladestation im eisigen Nordostchina"/><p>BYD eröffnet 3.000. Megawatt-Ladestation im eisigen Nordostchina</p>]]></content>
+      <title>Südkorea startet Bau eigener nuklearer Jagd-U-Boote</title>
+      <id>https://www.forschung-und-wissen.de/nachrichten/technik/suedkorea-startet-bau-eigener-nuklearer-jagd-u-boote-133718394</id>
+      <link rel="alternate" href="https://www.forschung-und-wissen.de/nachrichten/technik/suedkorea-startet-bau-eigener-nuklearer-jagd-u-boote-133718394"/>
+      <updated>2026-12-29T00:42:37Z</updated>
+      <published>2026-12-29T00:42:37Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://www.forschung-und-wissen.de/bilder/technik/Magazin-Gross/2026-12/suedkorea-startet-bau-eigener-nuklearer-jagd-u-boote.jpg"/>
+      <content type="html"><![CDATA[<img src="https://www.forschung-und-wissen.de/bilder/technik/Magazin-Gross/2026-12/suedkorea-startet-bau-eigener-nuklearer-jagd-u-boote.jpg" alt="Südkoreanisches U-Boot ROKS Dosan Ahn Chang-ho (SS-083) auf dem Wasser"/><p>Südkorea startet Bau eigener nuklearer Jagd-U-Boote</p>]]></content>
     </entry>
     <entry>
       <title>Das Urmeter beruht auf einem Fehler, den sein Vermesser verheimlichte</title>
       <id>https://www.forschung-und-wissen.de/magazin/das-urmeter-beruht-auf-einem-fehler-den-sein-vermesser-verheimlichte-133713349</id>
       <link rel="alternate" href="https://www.forschung-und-wissen.de/magazin/das-urmeter-beruht-auf-einem-fehler-den-sein-vermesser-verheimlichte-133713349"/>
-      <updated>2026-12-28T13:33:13Z</updated>
-      <published>2026-12-28T13:33:13Z</published>
+      <updated>2026-12-29T00:42:37Z</updated>
+      <published>2026-12-29T00:42:37Z</published>
       <link rel="enclosure" type="image/jpeg" href="https://www.forschung-und-wissen.de/bilder/magazin/Magazin-Gross/2026-09/das-urmeter-beruht-auf-einem-fehler-den-sein-vermesser-verheimlichte.jpg"/>
       <content type="html"><![CDATA[<img src="https://www.forschung-und-wissen.de/bilder/magazin/Magazin-Gross/2026-09/das-urmeter-beruht-auf-einem-fehler-den-sein-vermesser-verheimlichte.jpg" alt="Das Urmeter beruht auf einem Fehler, den sein Vermesser verheimlichte"/><p>Das Urmeter beruht auf einem Fehler, den sein Vermesser verheimlichte</p>]]></content>
     </entry>
@@ -77,8 +77,8 @@
       <title>Tetris: Wie ein Spiel aus Moskau den Kalten Krieg überlistete</title>
       <id>https://www.forschung-und-wissen.de/magazin/tetris-wie-ein-spiel-aus-moskau-den-kalten-krieg-ueberlistete-133713388</id>
       <link rel="alternate" href="https://www.forschung-und-wissen.de/magazin/tetris-wie-ein-spiel-aus-moskau-den-kalten-krieg-ueberlistete-133713388"/>
-      <updated>2026-12-28T13:33:13Z</updated>
-      <published>2026-12-28T13:33:13Z</published>
+      <updated>2026-12-29T00:42:37Z</updated>
+      <published>2026-12-29T00:42:37Z</published>
       <link rel="enclosure" type="image/jpeg" href="https://www.forschung-und-wissen.de/bilder/magazin/Magazin-Gross/2026-09/tetris-wie-ein-spiel-aus-moskau-den-kalten-krieg-ueberlistete.jpg"/>
       <content type="html"><![CDATA[<img src="https://www.forschung-und-wissen.de/bilder/magazin/Magazin-Gross/2026-09/tetris-wie-ein-spiel-aus-moskau-den-kalten-krieg-ueberlistete.jpg" alt="Tetris: Wie ein Spiel aus Moskau den Kalten Krieg überlistete"/><p>Tetris: Wie ein Spiel aus Moskau den Kalten Krieg überlistete</p>]]></content>
     </entry>
