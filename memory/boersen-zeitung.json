@@ -1,8 +1,10 @@
 {
   "version": 1,
-  "lastRunAt": "2026-12-29T00:42:20Z",
+  "lastRunAt": "2026-12-29T12:55:07Z",
   "lastFillAt": "2026-12-16T15:32:16Z",
   "items": [
+    {"id":"78f9bea2-11c8-4e71-83f2-3ff465b363d3","link":"https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/kuba-und-die-kolonialmaechte","title":"Kuba und die Kolonialmächte","date":"2026-12-29T10:45:56Z","shown":"2026-12-29T12:55:07Z"},
+    {"id":"530a08e9-f050-4571-870a-46df213d8347","link":"https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/versicherer-zwischen-ki-dividende-und-ki-risiko","title":"Versicherer zwischen KI-Dividende und KI-Risiko","date":"2026-12-29T10:29:00Z","shown":"2026-12-29T12:55:07Z"},
     {"id":"3407a0cc-a740-4893-9843-702b532d1da2","link":"https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/merz-scheitert-an-eigener-messlatte","title":"Merz scheitert an eigener Messlatte","date":"2026-12-28T13:23:34Z","shown":"2026-12-29T00:42:20Z"},
     {"id":"a4197977-95e5-4d07-9103-b5c41d14f1d4","link":"https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/misstrauen-schlaegt-aufschwung","title":"Misstrauen schlägt Aufschwung","date":"2026-12-28T11:39:00Z","shown":"2026-12-28T13:33:02Z"},
     {"id":"1abc1f4d-c3bf-41a5-b467-7860a0809ea3","link":"https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/bruessel-wird-es-nicht-richten","title":"Brüssel wird es nicht richten","date":"2026-12-28T11:21:28Z","shown":"2026-12-28T13:33:02Z"},

@@ -5,11 +5,29 @@
   <id>https://sjeap.github.io/web-feed/atom/feed-boersen-zeitung.xml</id>
   <link rel="alternate" href="https://www.boersen-zeitung.de/"/>
   <link rel="self" type="application/atom+xml" href="https://sjeap.github.io/web-feed/atom/feed-boersen-zeitung.xml"/>
-  <updated>2026-12-28T13:23:34Z</updated>
+  <updated>2026-12-29T10:45:56Z</updated>
   <author>
     <name>Börsen-Zeitung – Meinung &amp; Analyse</name>
   </author>
   <generator uri="https://github.com/sjeap/web-feed">web-feed</generator>
+    <entry>
+      <title>Kuba und die Kolonialmächte</title>
+      <id>78f9bea2-11c8-4e71-83f2-3ff465b363d3</id>
+      <link rel="alternate" href="https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/kuba-und-die-kolonialmaechte"/>
+      <updated>2026-12-29T10:45:56Z</updated>
+      <published>2026-12-29T10:45:56Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/78f9bea2-11c8-4e71-83f2-3ff465b363d3/thumbnails/b69b1e08-2722-455a-bf1d-996d91a331f1-0-0-2560-1707.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
+      <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/78f9bea2-11c8-4e71-83f2-3ff465b363d3/thumbnails/b69b1e08-2722-455a-bf1d-996d91a331f1-0-0-2560-1707.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="Kuba und die Kolonialmächte"/><p>Kuba und die Kolonialmächte</p>]]></content>
+    </entry>
+    <entry>
+      <title>Versicherer zwischen KI-Dividende und KI-Risiko</title>
+      <id>530a08e9-f050-4571-870a-46df213d8347</id>
+      <link rel="alternate" href="https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/versicherer-zwischen-ki-dividende-und-ki-risiko"/>
+      <updated>2026-12-29T10:29:00Z</updated>
+      <published>2026-12-29T10:29:00Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/530a08e9-f050-4571-870a-46df213d8347/thumbnails/ec0be65c-885e-4dcf-9e31-c8c5d56d2af0-0-0-2560-1707.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
+      <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/530a08e9-f050-4571-870a-46df213d8347/thumbnails/ec0be65c-885e-4dcf-9e31-c8c5d56d2af0-0-0-2560-1707.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="Versicherer zwischen KI-Dividende und KI-Risiko"/><p>Versicherer zwischen KI-Dividende und KI-Risiko</p>]]></content>
+    </entry>
     <entry>
       <title>Merz scheitert an eigener Messlatte</title>
       <id>3407a0cc-a740-4893-9843-702b532d1da2</id>
@@ -189,32 +207,5 @@
       <published>2026-12-21T13:33:36Z</published>
       <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/64a5c5f3-c74b-4b3b-b2d6-d21947042f1d/thumbnails/f8f04cfa-6959-4697-8d68-a43918b9e751-0-0-2560-1707.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
       <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/64a5c5f3-c74b-4b3b-b2d6-d21947042f1d/thumbnails/f8f04cfa-6959-4697-8d68-a43918b9e751-0-0-2560-1707.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="Die falsche Sicherheit hinter hohen Mauern"/><p>Die falsche Sicherheit hinter hohen Mauern</p>]]></content>
-    </entry>
-    <entry>
-      <title>Mitglied im exklusivsten Club der Welt</title>
-      <id>df46ea0e-8290-4759-a0b5-3f1bcb644564</id>
-      <link rel="alternate" href="https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/mitglied-im-exklusivsten-club-der-welt"/>
-      <updated>2026-12-21T13:23:12Z</updated>
-      <published>2026-12-21T13:23:12Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/df46ea0e-8290-4759-a0b5-3f1bcb644564/thumbnails/32c1aaf3-c010-44f9-92eb-3926d2408931-0-0-2560-1706.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
-      <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/df46ea0e-8290-4759-a0b5-3f1bcb644564/thumbnails/32c1aaf3-c010-44f9-92eb-3926d2408931-0-0-2560-1706.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="Mitglied im exklusivsten Club der Welt"/><p>Mitglied im exklusivsten Club der Welt</p>]]></content>
-    </entry>
-    <entry>
-      <title>Teurer Griff zur Zigarette</title>
-      <id>fb4e256f-72eb-465a-964b-d15ff087ed58</id>
-      <link rel="alternate" href="https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/teurer-griff-zur-zigarette"/>
-      <updated>2026-12-21T11:43:12Z</updated>
-      <published>2026-12-21T11:43:12Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/fb4e256f-72eb-465a-964b-d15ff087ed58/thumbnails/99de73fd-8950-49f6-9189-f5a74785f149.jpeg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
-      <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/fb4e256f-72eb-465a-964b-d15ff087ed58/thumbnails/99de73fd-8950-49f6-9189-f5a74785f149.jpeg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="Teurer Griff zur Zigarette"/><p>Teurer Griff zur Zigarette</p>]]></content>
-    </entry>
-    <entry>
-      <title>Chinas neue Soft Power kommt aus dem Wok</title>
-      <id>53354b18-e514-4943-8fdd-cc335b3c9661</id>
-      <link rel="alternate" href="https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/chinas-neue-soft-power-kommt-aus-dem-wok"/>
-      <updated>2026-12-21T09:03:40Z</updated>
-      <published>2026-12-21T09:03:40Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/53354b18-e514-4943-8fdd-cc335b3c9661/thumbnails/e08f0506-1386-483a-b3b5-8e9b5b0ca46c-0-0-2560-1707.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
-      <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/53354b18-e514-4943-8fdd-cc335b3c9661/thumbnails/e08f0506-1386-483a-b3b5-8e9b5b0ca46c-0-0-2560-1707.jpg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="Chinas neue Soft Power kommt aus dem Wok"/><p>Chinas neue Soft Power kommt aus dem Wok</p>]]></content>
     </entry>
 </feed>
