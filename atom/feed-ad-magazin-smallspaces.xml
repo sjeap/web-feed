@@ -5,11 +5,20 @@
   <id>https://sjeap.github.io/web-feed/atom/feed-ad-magazin-smallspaces.xml</id>
   <link rel="alternate" href="https://www.ad-magazin.de/tag/smallspaces"/>
   <link rel="self" type="application/atom+xml" href="https://sjeap.github.io/web-feed/atom/feed-ad-magazin-smallspaces.xml"/>
-  <updated>2026-12-20T06:00:00Z</updated>
+  <updated>2026-12-29T06:30:00Z</updated>
   <author>
     <name>AD Magazin – Small Spaces</name>
   </author>
   <generator uri="https://github.com/sjeap/web-feed">web-feed</generator>
+    <entry>
+      <title>Kleine Wohnungen ganz groß: 11 außergewöhnliche Inspirationen zum Nachmachen</title>
+      <id>https://www.ad-magazin.de/artikel/elf-der-schoensten-homestorys-die-beweisen-wie-stilvoll-man-auf-wenig-raum-leben-kann</id>
+      <link rel="alternate" href="https://www.ad-magazin.de/artikel/elf-der-schoensten-homestorys-die-beweisen-wie-stilvoll-man-auf-wenig-raum-leben-kann"/>
+      <updated>2026-12-29T06:30:00Z</updated>
+      <published>2026-12-29T06:30:00Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://assets.ad-magazin.de/photos/69e756c6014eddf28da167fb/1:1/w_354%2Cc_limit/cucca%2520studio%2520_cv51_10_.jpg"/>
+      <content type="html"><![CDATA[<img src="https://assets.ad-magazin.de/photos/69e756c6014eddf28da167fb/1:1/w_354%2Cc_limit/cucca%2520studio%2520_cv51_10_.jpg" alt="Kleine Wohnungen ganz groß: 11 außergewöhnliche Inspirationen zum Nachmachen"/><p>Kleine Wohnungen ganz groß: 11 außergewöhnliche Inspirationen zum Nachmachen</p>]]></content>
+    </entry>
     <entry>
       <title>Platz sparen zu Weihnachten: 9 clevere Stauraum-Hacks für kleine Wohnungen</title>
       <id>https://www.ad-magazin.de/artikel/platz-sparen-zu-weihnachten-9-clevere-stauraum-hacks-fur-kleine-wohnungen</id>
@@ -171,14 +180,5 @@
       <published>2026-11-03T15:22:38Z</published>
       <link rel="enclosure" type="image/jpeg" href="https://assets.ad-magazin.de/photos/6ae4558c5fc2732b146b39d8/1:1/w_354%2Cc_limit/%25C2%25A9JUANJEREZ_BATI-BATI-RENE-BAZIN-WEB-9354.jpg"/>
       <content type="html"><![CDATA[<img src="https://assets.ad-magazin.de/photos/6ae4558c5fc2732b146b39d8/1:1/w_354%2Cc_limit/%25C2%25A9JUANJEREZ_BATI-BATI-RENE-BAZIN-WEB-9354.jpg" alt="Raumwunder auf 10 Quadratmetern: So erweitern Spiegel und helle Töne diese winzige Erdgeschoss-Wohnung in Paris"/><p>Raumwunder auf 10 Quadratmetern: So erweitern Spiegel und helle Töne diese winzige Erdgeschoss-Wohnung in Paris</p>]]></content>
-    </entry>
-    <entry>
-      <title>Zwischen Wellen, Kurven und Farben: So verspielt richtete ein junges Paar sein erstes Familien-Zuhause in Paris ein</title>
-      <id>https://www.ad-magazin.de/artikel/so-verspielt-richtete-sich-ein-junges-paar-auf-77-quadratmetern-in-paris-ein</id>
-      <link rel="alternate" href="https://www.ad-magazin.de/artikel/so-verspielt-richtete-sich-ein-junges-paar-auf-77-quadratmetern-in-paris-ein"/>
-      <updated>2026-11-01T08:00:00Z</updated>
-      <published>2026-11-01T08:00:00Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://assets.ad-magazin.de/photos/6adf6157e64a8b8b8342af98/1:1/w_354%2Cc_limit/2.jpg"/>
-      <content type="html"><![CDATA[<img src="https://assets.ad-magazin.de/photos/6adf6157e64a8b8b8342af98/1:1/w_354%2Cc_limit/2.jpg" alt="Zwischen Wellen, Kurven und Farben: So verspielt richtete ein junges Paar sein erstes Familien-Zuhause in Paris ein"/><p>Zwischen Wellen, Kurven und Farben: So verspielt richtete ein junges Paar sein erstes Familien-Zuhause in Paris ein</p>]]></content>
     </entry>
 </feed>
