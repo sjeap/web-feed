@@ -5,11 +5,102 @@
   <id>https://sjeap.github.io/web-feed/atom/feed-seekingalpha-notable-calls.xml</id>
   <link rel="alternate" href="https://seekingalpha.com/market-news/notable-calls"/>
   <link rel="self" type="application/atom+xml" href="https://sjeap.github.io/web-feed/atom/feed-seekingalpha-notable-calls.xml"/>
-  <updated>2026-12-29T12:17:15Z</updated>
+  <updated>2026-12-29T21:07:07Z</updated>
   <author>
     <name>Seeking Alpha – Notable Calls</name>
   </author>
   <generator uri="https://github.com/sjeap/web-feed">web-feed</generator>
+    <entry>
+      <title>CSRE: An Actively Managed REIT Refuge From The AI Trend</title>
+      <id>4980940</id>
+      <link rel="alternate" href="https://seekingalpha.com/article/4980940-csre-an-actively-managed-reit-refuge-from-the-ai-trend?source=feed_tag_etf_portfolio_strategy"/>
+      <updated>2026-12-29T21:07:07Z</updated>
+      <published>2026-12-29T21:07:07Z</published>
+    </entry>
+    <entry>
+      <title>AT&amp;T: The Bogeymen Are All Lined Up To Make The Broker Rich</title>
+      <id>4980938</id>
+      <link rel="alternate" href="https://seekingalpha.com/article/4980938-at-and-t-the-bogeymen-are-all-lined-up-to-make-the-broker-rich?source=feed_tag_etf_portfolio_strategy"/>
+      <updated>2026-12-29T20:50:16Z</updated>
+      <published>2026-12-29T20:50:16Z</published>
+    </entry>
+    <entry>
+      <title>FSSL And FSCO Merger Arbitrage Opportunity</title>
+      <id>4980931</id>
+      <link rel="alternate" href="https://seekingalpha.com/article/4980931-fssl-and-fsco-merger-arbitrage-opportunity?source=feed_tag_etf_portfolio_strategy"/>
+      <updated>2026-12-29T20:14:33Z</updated>
+      <published>2026-12-29T20:14:33Z</published>
+    </entry>
+    <entry>
+      <title>Weekly Closed-End Fund Roundup (December 20, 2026)</title>
+      <id>4980919</id>
+      <link rel="alternate" href="https://seekingalpha.com/article/4980919-weekly-closed-end-fund-roundup-december-20-2026?source=feed_tag_etf_portfolio_strategy"/>
+      <updated>2026-12-29T19:14:30Z</updated>
+      <published>2026-12-29T19:14:30Z</published>
+    </entry>
+    <entry>
+      <title>SCHD And CGDV: My Two-ETF Plan For 2027</title>
+      <id>4980917</id>
+      <link rel="alternate" href="https://seekingalpha.com/article/4980917-schd-and-cgdv-my-two-etf-plan-for-2027?source=feed_tag_etf_portfolio_strategy"/>
+      <updated>2026-12-29T18:57:41Z</updated>
+      <published>2026-12-29T18:57:41Z</published>
+    </entry>
+    <entry>
+      <title>TSMC: Upgrading To Buy After 38% P/E Compression</title>
+      <id>https://seekingalpha.com/Article:4980913</id>
+      <link rel="alternate" href="https://seekingalpha.com/article/4980913-tsmc-upgrading-to-buy-after-38-percent-pe-compression?source=feed_symbol_TSM"/>
+      <updated>2026-12-29T18:27:10Z</updated>
+      <published>2026-12-29T18:27:10Z</published>
+    </entry>
+    <entry>
+      <title>QGRW: Quality US Growth Has Derated Too Much (Upgrade)</title>
+      <id>4980873</id>
+      <link rel="alternate" href="https://seekingalpha.com/article/4980873-qgrw-quality-us-growth-has-derated-too-much-upgrade?source=feed_tag_etf_portfolio_strategy"/>
+      <updated>2026-12-29T16:04:08Z</updated>
+      <published>2026-12-29T16:04:08Z</published>
+    </entry>
+    <entry>
+      <title>AVNM: Ex-U.S. Core ETF With A Proven Fundamental Edge</title>
+      <id>4980863</id>
+      <link rel="alternate" href="https://seekingalpha.com/article/4980863-avnm-ex-us-core-etf-with-a-proven-fundamental-edge?source=feed_tag_etf_portfolio_strategy"/>
+      <updated>2026-12-29T15:48:02Z</updated>
+      <published>2026-12-29T15:48:02Z</published>
+    </entry>
+    <entry>
+      <title>TSMC: Critical AI-Chip Maker A Bargain After Irrational Sell-Off</title>
+      <id>https://seekingalpha.com/Article:4980844</id>
+      <link rel="alternate" href="https://seekingalpha.com/article/4980844-tsmc-critical-ai-chip-maker-a-bargain-after-irrational-sell-off?source=feed_symbol_TSM"/>
+      <updated>2026-12-29T15:03:58Z</updated>
+      <published>2026-12-29T15:03:58Z</published>
+    </entry>
+    <entry>
+      <title>VIOV: Small Value Makes Sense, But There Are Better Options Around</title>
+      <id>4980842</id>
+      <link rel="alternate" href="https://seekingalpha.com/article/4980842-viov-small-value-makes-sense-but-better-options-around?source=feed_tag_etf_portfolio_strategy"/>
+      <updated>2026-12-29T15:01:22Z</updated>
+      <published>2026-12-29T15:01:22Z</published>
+    </entry>
+    <entry>
+      <title>IBTH: Very Little Value Add With This BlackRock Term ETF</title>
+      <id>4980836</id>
+      <link rel="alternate" href="https://seekingalpha.com/article/4980836-ibth-very-little-value-add-with-this-blackrock-term-etf?source=feed_tag_etf_portfolio_strategy"/>
+      <updated>2026-12-29T14:47:19Z</updated>
+      <published>2026-12-29T14:47:19Z</published>
+    </entry>
+    <entry>
+      <title>Gabelli Financial Services Opportunities ETF Q3 2026 Commentary</title>
+      <id>4980841</id>
+      <link rel="alternate" href="https://seekingalpha.com/article/4980841-gabelli-financial-services-opportunities-etf-q3-2026-commentary?source=feed_tag_etf_portfolio_strategy"/>
+      <updated>2026-12-29T14:05:00Z</updated>
+      <published>2026-12-29T14:05:00Z</published>
+    </entry>
+    <entry>
+      <title>Harbor Small Cap Earners ETF Q3 2026 Commentary</title>
+      <id>4980835</id>
+      <link rel="alternate" href="https://seekingalpha.com/article/4980835-harbor-small-cap-earners-etf-q3-2026-commentary?source=feed_tag_etf_portfolio_strategy"/>
+      <updated>2026-12-29T13:50:00Z</updated>
+      <published>2026-12-29T13:50:00Z</published>
+    </entry>
     <entry>
       <title>Volkswagen brings back the Up nameplate for its electric city car with Rivian software</title>
       <id>https://seekingalpha.com/MarketCurrent:4687150</id>
@@ -81,83 +172,6 @@
       <published>2026-12-29T08:19:41Z</published>
     </entry>
     <entry>
-      <title>VGSH: Short-Term Treasury ETFs Still Have Duration Risk, So Stick With VBIL In 2027 As Rates Rise</title>
-      <id>4980745</id>
-      <link rel="alternate" href="https://seekingalpha.com/article/4980745-vgsh-short-term-treasury-etfs-still-have-duration-risk-so-stick-with-vbil-in-2027-as-rates-rise?source=feed_tag_etf_portfolio_strategy"/>
-      <updated>2026-12-29T08:09:26Z</updated>
-      <published>2026-12-29T08:09:26Z</published>
-    </entry>
-    <entry>
-      <title>Gabelli Global Technology Leaders ETF Q3 2026 Commentary</title>
-      <id>4980736</id>
-      <link rel="alternate" href="https://seekingalpha.com/article/4980736-gabelli-global-technology-leaders-etf-q3-2026-commentary?source=feed_tag_etf_portfolio_strategy"/>
-      <updated>2026-12-29T06:45:00Z</updated>
-      <published>2026-12-29T06:45:00Z</published>
-    </entry>
-    <entry>
-      <title>EMO: The High Cost Of A Higher Yield</title>
-      <id>4980717</id>
-      <link rel="alternate" href="https://seekingalpha.com/article/4980717-emo-cef-high-cost-of-higher-yield?source=feed_tag_etf_portfolio_strategy"/>
-      <updated>2026-12-29T06:07:44Z</updated>
-      <published>2026-12-29T06:07:44Z</published>
-    </entry>
-    <entry>
-      <title>Virtus InfraCap U.S. Preferred Stock ETF Q3 2026 Commentary</title>
-      <id>4980716</id>
-      <link rel="alternate" href="https://seekingalpha.com/article/4980716-virtus-infracap-us-preferred-stock-etf-q3-2026-commentary?source=feed_tag_etf_portfolio_strategy"/>
-      <updated>2026-12-29T05:00:00Z</updated>
-      <published>2026-12-29T05:00:00Z</published>
-    </entry>
-    <entry>
-      <title>First Eagle Global Equity ETF Q3 2026 Commentary</title>
-      <id>4980701</id>
-      <link rel="alternate" href="https://seekingalpha.com/article/4980701-first-eagle-global-equity-etf-q3-2026-commentary?source=feed_tag_etf_portfolio_strategy"/>
-      <updated>2026-12-29T00:25:00Z</updated>
-      <published>2026-12-29T00:25:00Z</published>
-    </entry>
-    <entry>
-      <title>CHRISTMAS 2026 Wish List: Reviewing Last Year&apos;s Picks, Offering Next Year&apos;s Gift</title>
-      <id>4980679</id>
-      <link rel="alternate" href="https://seekingalpha.com/article/4980679-christmas-2026-wish-list-reviewing-last-years-picks-offering-next-years-gift?source=feed_tag_etf_portfolio_strategy"/>
-      <updated>2026-12-28T21:32:17Z</updated>
-      <published>2026-12-28T21:32:17Z</published>
-    </entry>
-    <entry>
-      <title>VCLT: IG Corporates At A Crossroads</title>
-      <id>4980667</id>
-      <link rel="alternate" href="https://seekingalpha.com/article/4980667-vclt-ig-corporates-at-a-crossroads?source=feed_tag_etf_portfolio_strategy"/>
-      <updated>2026-12-28T20:33:05Z</updated>
-      <published>2026-12-28T20:33:05Z</published>
-    </entry>
-    <entry>
-      <title>CALF: Looking Back On A Big Year For Free Cash Flow</title>
-      <id>4980661</id>
-      <link rel="alternate" href="https://seekingalpha.com/article/4980661-calf-looking-back-on-a-big-year-for-free-cash-flow?source=feed_tag_etf_portfolio_strategy"/>
-      <updated>2026-12-28T20:01:08Z</updated>
-      <published>2026-12-28T20:01:08Z</published>
-    </entry>
-    <entry>
-      <title>CHPY: The 54% Yield Has A Cost</title>
-      <id>4980656</id>
-      <link rel="alternate" href="https://seekingalpha.com/article/4980656-chpy-the-54-percent-yield-has-a-cost?source=feed_tag_etf_portfolio_strategy"/>
-      <updated>2026-12-28T19:29:43Z</updated>
-      <published>2026-12-28T19:29:43Z</published>
-    </entry>
-    <entry>
-      <title>SCHD: Maybe Boring Is Exactly What You Need (Rating Upgrade)</title>
-      <id>4980655</id>
-      <link rel="alternate" href="https://seekingalpha.com/article/4980655-schd-maybe-boring-is-exactly-what-you-need-upgrade?source=feed_tag_etf_portfolio_strategy"/>
-      <updated>2026-12-28T19:17:55Z</updated>
-      <published>2026-12-28T19:17:55Z</published>
-    </entry>
-    <entry>
-      <title>BNDI: Why The Aggregate Bond Overlay Still Beats BND Heading Into 2027</title>
-      <id>4980653</id>
-      <link rel="alternate" href="https://seekingalpha.com/article/4980653-bndi-why-the-aggregate-bond-overlay-still-beats-bnd-heading-into-2027?source=feed_tag_etf_portfolio_strategy"/>
-      <updated>2026-12-28T19:16:55Z</updated>
-      <published>2026-12-28T19:16:55Z</published>
-    </entry>
-    <entry>
       <title>Chip stocks under pressure as Trump allows export control bill to advance</title>
       <id>https://seekingalpha.com/MarketCurrent:4686802</id>
       <link rel="alternate" href="https://seekingalpha.com/symbol/ASML/news?source=feed_symbol_ASML#MarketCurrent:4686802"/>
@@ -170,19 +184,5 @@
       <link rel="alternate" href="https://seekingalpha.com/symbol/TSM/news?source=feed_symbol_TSM#MarketCurrent:4686754"/>
       <updated>2026-12-27T20:26:50Z</updated>
       <published>2026-12-27T20:26:50Z</published>
-    </entry>
-    <entry>
-      <title>Enel SpA 2025 Q3 - Results - Earnings Call Presentation</title>
-      <id>https://seekingalpha.com/Article:4843725</id>
-      <link rel="alternate" href="https://seekingalpha.com/article/4843725-enel-spa-2025-q3-results-earnings-call-presentation?source=feed_symbol_ENLAY"/>
-      <updated>2025-11-14T08:31:13Z</updated>
-      <published>2025-11-14T08:31:13Z</published>
-    </entry>
-    <entry>
-      <title>Enel SpA 2025 Q2 - Results - Earnings Call Presentation</title>
-      <id>https://seekingalpha.com/Article:4817223</id>
-      <link rel="alternate" href="https://seekingalpha.com/article/4817223-enel-spa-2025-q2-results-earnings-call-presentation?source=feed_symbol_ENLAY"/>
-      <updated>2025-08-27T17:22:10Z</updated>
-      <published>2025-08-27T17:22:10Z</published>
     </entry>
 </feed>
