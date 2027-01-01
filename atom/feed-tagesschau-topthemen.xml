@@ -5,54 +5,54 @@
   <id>https://sjeap.github.io/web-feed/atom/feed-tagesschau-topthemen.xml</id>
   <link rel="alternate" href="https://www.tagesschau.de/"/>
   <link rel="self" type="application/atom+xml" href="https://sjeap.github.io/web-feed/atom/feed-tagesschau-topthemen.xml"/>
-  <updated>2026-12-31T22:01:08Z</updated>
+  <updated>2027-01-01T13:02:27Z</updated>
   <author>
     <name>tagesschau – Die wichtigsten Nachrichten</name>
   </author>
   <generator uri="https://github.com/sjeap/web-feed">web-feed</generator>
     <entry>
-      <title>Willkommen in 2027 - erste Länder begrüßen das neue Jahr</title>
-      <id>https://www.tagesschau.de/ausland/ozeanien/silvester-weltweit-138.html</id>
-      <link rel="alternate" href="https://www.tagesschau.de/ausland/ozeanien/silvester-weltweit-138.html"/>
-      <updated>2026-12-31T22:01:08Z</updated>
-      <published>2026-12-31T22:01:08Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/d1fcc89c-3ad5-402f-88c8-b5267c3105ff/AAABosy1RVU/AAABnSSvrFg/16x9-big/neujahr-sydney-104.jpg?width=1280"/>
-      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/d1fcc89c-3ad5-402f-88c8-b5267c3105ff/AAABosy1RVU/AAABnSSvrFg/16x9-big/neujahr-sydney-104.jpg?width=1280" alt="Willkommen in 2027 - erste Länder begrüßen das neue Jahr"/><p>Willkommen in 2027 - erste Länder begrüßen das neue Jahr</p>]]></content>
+      <title>Brüchige Waffenruhe - Kiew meldet sechs Tote bei russischen Angriffen</title>
+      <id>https://www.tagesschau.de/ausland/europa/ukraine-feuerpause-jahreswechsel-100.html</id>
+      <link rel="alternate" href="https://www.tagesschau.de/ausland/europa/ukraine-feuerpause-jahreswechsel-100.html"/>
+      <updated>2027-01-01T13:02:27Z</updated>
+      <published>2027-01-01T13:02:27Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/89045d82-5cd5-46ad-8f91-73911add30ee/AAABlpITK5s/AAABnSSvrFg/16x9-big/tagesschau-logo-100.jpg?width=1280"/>
+      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/89045d82-5cd5-46ad-8f91-73911add30ee/AAABlpITK5s/AAABnSSvrFg/16x9-big/tagesschau-logo-100.jpg?width=1280" alt="Brüchige Waffenruhe - Kiew meldet sechs Tote bei russischen Angriffen"/><p>Brüchige Waffenruhe - Kiew meldet sechs Tote bei russischen Angriffen</p>]]></content>
+    </entry>
+    <entry>
+      <title>Nach Auslaufen des &quot;Tankrabatts&quot; - Preise für Benzin und Diesel gestiegen</title>
+      <id>https://www.tagesschau.de/wirtschaft/verbraucher/benzin-preise-tankrabatt-ende-100.html</id>
+      <link rel="alternate" href="https://www.tagesschau.de/wirtschaft/verbraucher/benzin-preise-tankrabatt-ende-100.html"/>
+      <updated>2027-01-01T13:02:27Z</updated>
+      <published>2027-01-01T13:02:27Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/70f683b3-124b-4620-967a-d0db17cd3124/AAABotDVxrA/AAABnSSvrFg/16x9-big/tankstelle-anzeige-nacht-100.jpg?width=1280"/>
+      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/70f683b3-124b-4620-967a-d0db17cd3124/AAABotDVxrA/AAABnSSvrFg/16x9-big/tankstelle-anzeige-nacht-100.jpg?width=1280" alt="Nach Auslaufen des "Tankrabatts" - Preise für Benzin und Diesel gestiegen"/><p>Nach Auslaufen des &quot;Tankrabatts&quot; - Preise für Benzin und Diesel gestiegen</p>]]></content>
+    </entry>
+    <entry>
+      <title>Neujahrsfeiern: Deutschland begrüßt das neue Jahr</title>
+      <id>https://www.tagesschau.de/inland/gesellschaft/neues-jahr-deutschland-2027-berlin-100.html</id>
+      <link rel="alternate" href="https://www.tagesschau.de/inland/gesellschaft/neues-jahr-deutschland-2027-berlin-100.html"/>
+      <updated>2027-01-01T13:02:27Z</updated>
+      <published>2027-01-01T13:02:27Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/f32ed5ab-6b7b-432d-8da2-ff513e04524a/AAABos55-PY/AAABnSSvrFg/16x9-big/berlin-silvester-128.jpg?width=1280"/>
+      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/f32ed5ab-6b7b-432d-8da2-ff513e04524a/AAABos55-PY/AAABnSSvrFg/16x9-big/berlin-silvester-128.jpg?width=1280" alt="Neujahrsfeiern: Deutschland begrüßt das neue Jahr"/><p>Neujahrsfeiern: Deutschland begrüßt das neue Jahr</p>]]></content>
     </entry>
     <entry>
       <title>Neujahrsansprache von Merz: &quot;Mit Selbstbewusstsein auch die Erfolge sehen&quot;</title>
       <id>https://www.tagesschau.de/inland/innenpolitik/neujahrsansprache-merz-100.html</id>
       <link rel="alternate" href="https://www.tagesschau.de/inland/innenpolitik/neujahrsansprache-merz-100.html"/>
-      <updated>2026-12-31T22:01:08Z</updated>
-      <published>2026-12-31T22:01:08Z</published>
+      <updated>2027-01-01T13:02:27Z</updated>
+      <published>2027-01-01T13:02:27Z</published>
       <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/9827dc84-c061-4da9-82ff-36a12b433098/AAABoskvEgc/AAABnSSvrFg/16x9-big/merz-2052.jpg?width=1280"/>
       <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/9827dc84-c061-4da9-82ff-36a12b433098/AAABoskvEgc/AAABnSSvrFg/16x9-big/merz-2052.jpg?width=1280" alt="Neujahrsansprache von Merz: "Mit Selbstbewusstsein auch die Erfolge sehen""/><p>Neujahrsansprache von Merz: &quot;Mit Selbstbewusstsein auch die Erfolge sehen&quot;</p>]]></content>
     </entry>
     <entry>
-      <title>CIA-Bericht widerspricht Trumps Gründen für Kuba-Angriff</title>
-      <id>https://www.tagesschau.de/ausland/amerika/kuba-usa-drohnen-100.html</id>
-      <link rel="alternate" href="https://www.tagesschau.de/ausland/amerika/kuba-usa-drohnen-100.html"/>
-      <updated>2026-12-31T22:01:08Z</updated>
-      <published>2026-12-31T22:01:08Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/ee8805f1-9df6-4be2-8ee7-ee187503cd7d/AAABosxT6Is/AAABnSSvrFg/16x9-big/trump-kuba-110.jpg?width=1280"/>
-      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/ee8805f1-9df6-4be2-8ee7-ee187503cd7d/AAABosxT6Is/AAABnSSvrFg/16x9-big/trump-kuba-110.jpg?width=1280" alt="CIA-Bericht widerspricht Trumps Gründen für Kuba-Angriff"/><p>CIA-Bericht widerspricht Trumps Gründen für Kuba-Angriff</p>]]></content>
-    </entry>
-    <entry>
-      <title>Ukraine-Krieg: Größter Gefangenenaustausch abgeschlossen</title>
-      <id>https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-136.html</id>
-      <link rel="alternate" href="https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-136.html"/>
-      <updated>2026-12-31T22:01:08Z</updated>
-      <published>2026-12-31T22:01:08Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/e80957c5-bc69-47cc-beae-789039425131/AAABosu_A50/AAABnSSvrFg/16x9-big/ukraine-3030.jpg?width=1280"/>
-      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/e80957c5-bc69-47cc-beae-789039425131/AAABosu_A50/AAABnSSvrFg/16x9-big/ukraine-3030.jpg?width=1280" alt="Ukraine-Krieg: Größter Gefangenenaustausch abgeschlossen"/><p>Ukraine-Krieg: Größter Gefangenenaustausch abgeschlossen</p>]]></content>
-    </entry>
-    <entry>
-      <title>Vermutlich mindestens 65 Tote nach Lawinen-Abgang in Kaschmir</title>
-      <id>https://www.tagesschau.de/ausland/asien/indien-kaschmir-lawinenunglueck-100.html</id>
-      <link rel="alternate" href="https://www.tagesschau.de/ausland/asien/indien-kaschmir-lawinenunglueck-100.html"/>
-      <updated>2026-12-31T22:01:08Z</updated>
-      <published>2026-12-31T22:01:08Z</published>
-      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/5a80eefe-b5ce-4924-8a7f-7ec67d2104be/AAABosyawUo/AAABnSSvrFg/16x9-big/kaschmir-lawine-102.jpg?width=1280"/>
-      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/5a80eefe-b5ce-4924-8a7f-7ec67d2104be/AAABosyawUo/AAABnSSvrFg/16x9-big/kaschmir-lawine-102.jpg?width=1280" alt="Vermutlich mindestens 65 Tote nach Lawinen-Abgang in Kaschmir"/><p>Vermutlich mindestens 65 Tote nach Lawinen-Abgang in Kaschmir</p>]]></content>
+      <title>Gazastreifen: Mindestens 14 Tote bei israelischen Angriffen</title>
+      <id>https://www.tagesschau.de/ausland/asien/gazastreifen-angriffe-tote-100.html</id>
+      <link rel="alternate" href="https://www.tagesschau.de/ausland/asien/gazastreifen-angriffe-tote-100.html"/>
+      <updated>2027-01-01T13:02:27Z</updated>
+      <published>2027-01-01T13:02:27Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://images.tagesschau.de/image/b83a6ea9-0cee-420f-86eb-9dfb9ddf16b8/AAABotC35K4/AAABnSSvrFg/16x9-big/gaza-auto-zerstoert-100.jpg?width=1280"/>
+      <content type="html"><![CDATA[<img src="https://images.tagesschau.de/image/b83a6ea9-0cee-420f-86eb-9dfb9ddf16b8/AAABotC35K4/AAABnSSvrFg/16x9-big/gaza-auto-zerstoert-100.jpg?width=1280" alt="Gazastreifen: Mindestens 14 Tote bei israelischen Angriffen"/><p>Gazastreifen: Mindestens 14 Tote bei israelischen Angriffen</p>]]></content>
     </entry>
 </feed>
