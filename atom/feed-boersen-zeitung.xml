@@ -5,11 +5,20 @@
   <id>https://sjeap.github.io/web-feed/atom/feed-boersen-zeitung.xml</id>
   <link rel="alternate" href="https://www.boersen-zeitung.de/"/>
   <link rel="self" type="application/atom+xml" href="https://sjeap.github.io/web-feed/atom/feed-boersen-zeitung.xml"/>
-  <updated>2026-12-30T18:45:00Z</updated>
+  <updated>2027-01-01T19:26:37Z</updated>
   <author>
     <name>Börsen-Zeitung – Meinung &amp; Analyse</name>
   </author>
   <generator uri="https://github.com/sjeap/web-feed">web-feed</generator>
+    <entry>
+      <title>In Amerikas Mega Churches wird der Glaube zum Geschäft</title>
+      <id>bbcb0a1c-bede-4bfe-bf39-d6c5777c3b75</id>
+      <link rel="alternate" href="https://www.boersen-zeitung.de/news/bz-all-rss/meinung-analyse/in-amerikas-mega-churches-wird-der-glaube-zum-geschaeft"/>
+      <updated>2027-01-01T19:26:37Z</updated>
+      <published>2027-01-01T19:26:37Z</published>
+      <link rel="enclosure" type="image/jpeg" href="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/bbcb0a1c-bede-4bfe-bf39-d6c5777c3b75/thumbnails/2f668ac0-02db-443b-bee3-01fd267e12c2.jpeg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB"/>
+      <content type="html"><![CDATA[<img src="https://e-content.boersen-zeitung.de/boersenzeitung/3bb5104f-f2d6-4138-b889-ac5e5ca06778/82945faf-1a44-4f57-92dd-7acfa968f260/bbcb0a1c-bede-4bfe-bf39-d6c5777c3b75/thumbnails/2f668ac0-02db-443b-bee3-01fd267e12c2.jpeg?appId=a66e8a38-1467-4a51-a751-48c14cb861fc&amp;platform=WEB" alt="In Amerikas Mega Churches wird der Glaube zum Geschäft"/><p>In Amerikas Mega Churches wird der Glaube zum Geschäft</p>]]></content>
+    </entry>
     <entry>
       <title>Investitionen in Rohstoffe sind nach wie vor knapp</title>
       <id>9ecc341d-a1bb-4dd6-a4af-a66273572e05</id>
